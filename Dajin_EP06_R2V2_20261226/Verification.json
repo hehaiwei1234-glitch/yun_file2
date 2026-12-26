@@ -1,0 +1,20 @@
+{
+  "episode": 6,
+  "draft_modified": false,
+  "required_new_characters": 6,
+  "required_new_opening_frames": 49,
+  "new_images": 55,
+  "unique_new_sha256": 55,
+  "existing_character_references": 5,
+  "missing_new_images": [],
+  "original_file_sha256": {
+    "djr2_tone_out_pure.png": "7bc77b948575c603aa1016d423e06142af750b549b8e4c7853268fc89d88ff56",
+    "大晋篇_第06集_R2_图片清单_V2.md": "baf542dd04d8e125b6a59d32f78fcaff250cc7739220849a70a44d85c5ac5651",
+    "大晋篇_第06集_R2_V2_贴大晋篇那部剧_台词说法表.md": "c37fa660c2adb88c38d860c49de9442b8accf7891c9a78b13316110414ccbd0e",
+    "djr2_fm_fx_s11.png": "989fbc49fa7f0a4899025b5dcd1138f4296e5611af38b835b8bf3af641a2a9e0",
+    "大晋篇_第06集_R2_V2_贴大晋篇那部剧_剧情顺序表.md": "eea2544bb56231641aa95d436e74c3219893fc4a5911effca6bebdd6d931fcf6",
+    "大晋篇_第06集_R2_V2_贴大晋篇那部剧.json": "8c82530ee400739bd8f2ef3a9c6b5737c2390fe2116411b7f89f7c91d579d552"
+  },
+  "all_original_files_byte_identical": true,
+  "video_tested": false
+}
