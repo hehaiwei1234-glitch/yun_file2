@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 18,
+  "completed_scene_count": 19,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -279,6 +279,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：左侧韩立腰部以上朝右，手抬肩前，石屋仍在掌心、右侧空地，尚未扔出。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "7f81aca9e32a9d2abeeb5db7e920c9fae58295b8"
+    },
+    "djr2_e09_house.png": {
+      "sha": "cd774ba350b6e3772fe1417955b1b366d41564eb",
+      "sha256": "af1988292305c0e96df4ae9f7231e9fc4473c29f55c15ba06da7ebe265e01c70",
+      "bytes": 2724494,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-0802905d-f269-4162-97f4-147b7241041b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-21d665d6-dd6f-4b2a-864b-df5cf1e3256d.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-ae9f05c0-1464-4f2c-a245-7099ef68d9b2.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：低角仰拍放大石屋，大小约两三人高、门闭、白光将散；左下两人抬头看屋。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
