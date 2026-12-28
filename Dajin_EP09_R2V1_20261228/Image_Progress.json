@@ -1,0 +1,22 @@
+{
+  "episode": 9,
+  "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
+  "required_scene_count": 43,
+  "completed_scene_count": 1,
+  "all_models_user_approved": true,
+  "files": {
+    "djr2_e09_bubble.png": {
+      "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
+      "sha256": "a8af0c7643ab52378f20042473a0f56b7ea75d4be4c1bc65b0bb9c4c9e86b83e",
+      "bytes": 2003034,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_tihun_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：单一透明金色拳大气泡、空心白玉盒、无多余人物或猴，灰蓝石室环境。",
+      "model": "image_gen",
+      "status": "uploaded_checked"
+    }
+  }
+}
