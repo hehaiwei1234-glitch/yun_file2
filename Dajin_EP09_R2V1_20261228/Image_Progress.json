@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 24,
+  "completed_scene_count": 25,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -372,6 +372,20 @@
         "/workspace/scratch/170ffca098d5/ep09/samples/djr2_tihun_look.png"
       ],
       "quality_check": "已看修正版：啼魂全身高度约为金光直径四分之一，黄绿毛蓝口鼻，蹲盒旁向右嗅；单颗壁上夜明珠，旧偏大版未上传。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a2ced816965fac774c833691222a2bf9e4d141b0"
+    },
+    "djr2_e09_coffin_l.png": {
+      "sha": "25e31f2ff49888dbb6fdc73de65a4f9354e1202d",
+      "sha256": "086c50a463c2362b138b21efb873fb3636292f206a59a82b221350b0f18df41b",
+      "bytes": 2238047,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-1e789656-9732-4a35-a39d-e29bb9afaddb.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3fd86c77-13b1-4e19-98c5-8ea67300eb64.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：低角左侧朴素石棺，棺盖仍合着、黑气从缝里渗出；无人物和提前飞盖。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
