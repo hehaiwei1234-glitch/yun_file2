@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 4,
+  "completed_scene_count": 5,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -59,6 +59,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：左门口韩立与金元、右远处女修蒲团打坐，共三人；空阔青石殿，冷日光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "d48d7d828d434a6769e387db7ea9a29238d2456c"
+    },
+    "djr2_e09_han_hall.png": {
+      "sha": "6547fd5c1b6d3c140e27b1df9d0281211b44bd3a",
+      "sha256": "eb256a565da7255130f6d48fd4b885189af12a61e48c1eb36d53bedb3d3ee872",
+      "bytes": 2125512,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e035d08a-a3aa-4c6a-b0af-d072d09ec3e0.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3ac1f08f-e5da-4e40-9b7b-40ff3e4bd621.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立本人儒衫、胸口以上向右看；天机殿窗光与墙面连续，无其他人。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
