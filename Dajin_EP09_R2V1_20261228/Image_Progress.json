@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 2,
+  "completed_scene_count": 3,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -28,6 +28,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：三棺闭合，左朴素、中最大、右云纹小棺并列低台；无人物，暗绿小石灯与黑雾。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "24e269f4ed42c5840d1cc97899be9ca583ea3d5b"
+    },
+    "djr2_e09_in.png": {
+      "sha": "a858f458af859ae96fd9b33f3fa9b6c62607ce13",
+      "sha256": "cc02e478b48703dcfffece9539ef2945fcd8db09b4a2e556d91764a601e6d00d",
+      "bytes": 2440004,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f0e4578c-e4dd-47ca-8a77-6ca0013c1db9.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：左韩立按墙，右金元靠近桌；二凳、石床、单颗冷白夜明珠，人物各一次。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
