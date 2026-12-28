@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 21,
+  "completed_scene_count": 22,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -327,6 +327,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：只见韩立腰和一只手，闭白玉盒放进储物袋，四只布袋齐，未出现人物头脸。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f61d13c7573841bf637497aebcb679cc58f492a7"
+    },
+    "djr2_e09_waist2.png": {
+      "sha": "5cb96db64aa79872f8b1595bf667ad30dd7b24e4",
+      "sha256": "0daa408d7d6cb9329168ebb2fda6bfbc0a5e204f2da3ffa4612725ad9f1adb71",
+      "bytes": 2815367,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-364eecfd-394b-4ca9-953a-718e246a59f6.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立腰与搭在膝上的单手、二储物袋二灵兽袋；未提前放出小兽，石屋光线连续。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
