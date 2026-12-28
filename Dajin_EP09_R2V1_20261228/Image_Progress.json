@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 20,
+  "completed_scene_count": 21,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -311,6 +311,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：金元本人朝左、手向身后石屋比划，偏殿日光，无其他人物。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "bed0c1088d51e678879a0d04f3fdea2c438b14ac"
+    },
+    "djr2_e09_waist.png": {
+      "sha": "d727b89f8ac5bdb473a4b415d9fbcad41e39a857",
+      "sha256": "cdab9e0bec0ba1e450a301376b2d436266da7981440fe9588d80d7e264731d0b",
+      "bytes": 2842229,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-68cc3f78-d185-441d-a69a-620445e8a876.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-e18b6d01-7414-4bef-a1c3-e92ead7e94ce.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：只见韩立腰和一只手，闭白玉盒放进储物袋，四只布袋齐，未出现人物头脸。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
