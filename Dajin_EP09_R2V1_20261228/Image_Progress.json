@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 12,
+  "completed_scene_count": 13,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -183,6 +183,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：大衍银发旧脸、蓝灰衣半透明灵体在桌右朝左，单颗夜明珠冷白光；无金元或韩立混入。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "98e94f07d8e09b7265904968ffc70e922d71896a"
+    },
+    "djr2_e09_poke.png": {
+      "sha": "e2bc5035f3b7152a0e8828b7a3e4ca1ffc7ba668",
+      "sha256": "15fe16436ca68c0f9bc0a00b151f146c0c2163ab751e2345cfb2fd11fd1ba8c7",
+      "bytes": 2160203,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-283e07ff-8784-4b95-a980-7ebddf53c335.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立袖口手指从左向右、指尖青光，指尖与透明金光间有空隙，尚未接触；同款白玉盒。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
