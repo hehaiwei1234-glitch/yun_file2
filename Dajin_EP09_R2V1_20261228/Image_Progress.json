@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 13,
+  "completed_scene_count": 14,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -199,6 +199,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立袖口手指从左向右、指尖青光，指尖与透明金光间有空隙，尚未接触；同款白玉盒。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "88a0e1f791dec93a94d12e3aaf5ecbe90bc407e5"
+    },
+    "djr2_e09_box.png": {
+      "sha": "5dfe976c61230150039b98d1ef4ddccc11853b54",
+      "sha256": "fd8cf954a43a5279b6a430061809d64f1bc694a854d4ea3868e2323480b1a526",
+      "bytes": 2670297,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e18b6d01-7414-4bef-a1c3-e92ead7e94ce.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：俯拍闭合白玉盒，金元两只老手和补衣袖口从右进入，盒盖尚未掀开。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
