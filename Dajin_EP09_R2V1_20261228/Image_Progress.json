@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 1,
+  "completed_scene_count": 2,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -15,6 +15,19 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：单一透明金色拳大气泡、空心白玉盒、无多余人物或猴，灰蓝石室环境。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "6dfc75c2f18b30e2cfc78d6064366a977a39af5c"
+    },
+    "djr2_e09_tomb.png": {
+      "sha": "9a42e386438cf46b0b4cb20bc25f5d3c302b4a1f",
+      "sha256": "c47bb7ac179a96eb3c3788c6dab76743d46467d7153b09dfef2077161b65d016",
+      "bytes": 2189191,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3fd86c77-13b1-4e19-98c5-8ea67300eb64.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：三棺闭合，左朴素、中最大、右云纹小棺并列低台；无人物，暗绿小石灯与黑雾。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
