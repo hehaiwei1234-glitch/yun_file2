@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 6,
+  "completed_scene_count": 7,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -89,6 +89,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：看殿女修宽脸低髻身份保留，胸口以上向左平静看，青石殿冷日光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "ce75c6d9ca1a302c1db08e50f38b049353932bd4"
+    },
+    "djr2_e09_palm.png": {
+      "sha": "7b970e17520379d43dac01519ade9b255d9dc40e",
+      "sha256": "c5e22b93230fb4530c588033c94675f9e03f704a7ef10ff662a2140244f0f5d1",
+      "bytes": 2444415,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-21d665d6-dd6f-4b2a-864b-df5cf1e3256d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_kdnx_face.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3ac1f08f-e5da-4e40-9b7b-40ff3e4bd621.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：俯拍单手与袖口，青石小屋在掌心，细小檐窗石门清楚，尚未投掷。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
