@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 15,
+  "completed_scene_count": 16,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -231,6 +231,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：旧竹筒前景横放桌角，粗筒箍、绳、绿珠与穗连续；后方白玉盒金光虚化，无人物。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9435e04ee7700a749b580bed8b98e0c35c08cb9a"
+    },
+    "djr2_e09_jin_try.png": {
+      "sha": "9869eac8b48135acce24d2f19c071b0b31a3783c",
+      "sha256": "1c91172e9f8510a86621549679704e0edb2b2927d810438fd81dbc67cd9150bb",
+      "bytes": 2268575,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b64f541c-e3dd-44a3-93d1-bb08c0064d84.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：金元在右朝左，双手虚捧金光两侧，汗珠可见、目光落在金光上；盒与气泡尺度正常。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
