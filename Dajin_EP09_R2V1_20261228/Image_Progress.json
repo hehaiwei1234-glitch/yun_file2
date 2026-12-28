@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 8,
+  "completed_scene_count": 9,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -121,6 +121,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立左、金元右隔桌对坐，旧竹筒在左桌角；单颗夜明珠冷白光、无提前出现的玉盒。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "b571e347447efe09b442e951050ea67ecf951fae"
+    },
+    "djr2_e09_side.png": {
+      "sha": "ee7dd45e65d4533ef08c962ab091792f50b58883",
+      "sha256": "e0adf548501c69b05c61ec510358c029a32bf9a76ec0a380aeb1eada318f5e58",
+      "bytes": 2626151,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-ae9f05c0-1464-4f2c-a245-7099ef68d9b2.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3ac1f08f-e5da-4e40-9b7b-40ff3e4bd621.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-21d665d6-dd6f-4b2a-864b-df5cf1e3256d.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：左韩立掌托同款小石屋、右金元向建筑比划；偏殿五六种石屋与右侧空地，二人各一次。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
