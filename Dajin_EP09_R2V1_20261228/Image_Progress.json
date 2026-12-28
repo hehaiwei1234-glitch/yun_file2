@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 26,
+  "completed_scene_count": 27,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -400,6 +400,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：最大中棺紧闭，古纹与薄黑气，暗绿石灯，炫烨王仍不出镜。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "d030db3b64ae58140f57e96c8339545cfc6daa1b"
+    },
+    "djr2_e09_coffin_r.png": {
+      "sha": "29975a1ab795545d33dc50afd6c5e6b11a0934f9",
+      "sha256": "41172e887150d39e010bda5e737285aebd58f91bb8f730ebb731c49e84fab930",
+      "bytes": 2328702,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3d26eb23-6674-449d-a82b-ca8729bf1867.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3fd86c77-13b1-4e19-98c5-8ea67300eb64.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：右侧小棺闭盖流云纹，暗绿灯光，未提前坐起爱妃。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
