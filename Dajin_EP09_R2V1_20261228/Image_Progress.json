@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 27,
+  "completed_scene_count": 28,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -414,6 +414,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：右侧小棺闭盖流云纹，暗绿灯光，未提前坐起爱妃。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "c357f02d679e3bc6702652296251817d2cd629ca"
+    },
+    "djr2_e09_lamp.png": {
+      "sha": "e3ec0404a22a34702b57990904f074ef19159848",
+      "sha256": "cad51f2b9e339754396307aa3caa52b87bdfa2c188d6482ddeea3bf5d354d845",
+      "bytes": 2360568,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-4afda885-c98a-4653-9716-4dac59314ce3.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3fd86c77-13b1-4e19-98c5-8ea67300eb64.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：单盏绿焰石灯、灯下古浮雕，暗石壁纹理清楚，无人物或棺材入镜。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
