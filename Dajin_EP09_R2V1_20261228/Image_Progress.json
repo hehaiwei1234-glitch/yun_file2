@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 3,
+  "completed_scene_count": 4,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -43,6 +43,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：左韩立按墙，右金元靠近桌；二凳、石床、单颗冷白夜明珠，人物各一次。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "143c4e64885884633c2716478b65eeb276240255"
+    },
+    "djr2_e09_hall.png": {
+      "sha": "6d78b18aecb4d210a8f9f8413824900e26ec4a37",
+      "sha256": "19d4111a75bac9c573cce57fec42ae6a1c8a10ea591c6120257aaeb26e063f84",
+      "bytes": 2306942,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3ac1f08f-e5da-4e40-9b7b-40ff3e4bd621.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_kdnx_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：左门口韩立与金元、右远处女修蒲团打坐，共三人；空阔青石殿，冷日光。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
