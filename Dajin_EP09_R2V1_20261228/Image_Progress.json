@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 11,
+  "completed_scene_count": 12,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -168,6 +168,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立儒衫坐左朝右看，旧竹筒桌角和石室连续；无多余人物。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "825f7e66e903d6671c40c0d84bab54fc451a2beb"
+    },
+    "djr2_e09_dayan.png": {
+      "sha": "4fb54581e8bcbcb2bace31a0888481dcccad3513",
+      "sha256": "0358763ad8872b375e8f0ab3d701d9726606ccc486ab4422cac84f01a2f0d74d",
+      "bytes": 2237268,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-90be72fc-def8-415a-a28b-b507ca45c805.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/dayan.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：大衍银发旧脸、蓝灰衣半透明灵体在桌右朝左，单颗夜明珠冷白光；无金元或韩立混入。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
