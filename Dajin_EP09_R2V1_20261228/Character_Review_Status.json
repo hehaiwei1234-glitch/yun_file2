@@ -12,6 +12,10 @@
     "djr2_wanger_face.png": {
       "sha": "0aa87c253cdb99d6505963248155cbed8c615858",
       "status": "pending_user_review"
+    },
+    "djr2_aifei_face.png": {
+      "sha": "e2bec9a28d38fc56fc32f6a65d3ef27df2a29921",
+      "status": "pending_user_review"
     }
   },
   "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde"
