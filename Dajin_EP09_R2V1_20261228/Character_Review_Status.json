@@ -1,0 +1,14 @@
+{
+  "episode": 9,
+  "status": "character_samples_pending_user_review",
+  "approved": false,
+  "scene_images_started": false,
+  "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
+  "files": {
+    "djr2_kdnx_face.png": {
+      "sha": "1959eabfc671ff362a346b33acfa0da0810694ec",
+      "status": "pending_user_review"
+    }
+  },
+  "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde"
+}
