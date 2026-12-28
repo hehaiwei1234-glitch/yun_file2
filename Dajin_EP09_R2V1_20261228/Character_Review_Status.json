@@ -20,9 +20,13 @@
     "djr2_xuanye_face.png": {
       "sha": "4262704a090ff0286083f014d9ae3692f198c8c4",
       "status": "pending_user_review"
+    },
+    "djr2_tihun_look.png": {
+      "sha": "dc53bf652321c82f9ccdb7072bb6ef31ca9936bf",
+      "status": "pending_user_review"
     }
   },
   "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde",
-  "samples_complete": false,
+  "samples_complete": true,
   "awaiting_user_approval": true
 }
