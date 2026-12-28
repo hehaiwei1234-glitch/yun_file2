@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 25,
+  "completed_scene_count": 26,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -386,6 +386,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：低角左侧朴素石棺，棺盖仍合着、黑气从缝里渗出；无人物和提前飞盖。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "022978f0e5461b076b1d977637c6cf301211d1b4"
+    },
+    "djr2_e09_coffin_m.png": {
+      "sha": "069ae470aa75cb3ab971c5c3789a8c29cd8fd28d",
+      "sha256": "d59fad24a0d4fff090566e1b611dccce9119b00678d1c786de97f268b8109ffb",
+      "bytes": 2379404,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-c3237ebf-b67e-43a1-b0cf-29068efc008e.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3fd86c77-13b1-4e19-98c5-8ea67300eb64.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：最大中棺紧闭，古纹与薄黑气，暗绿石灯，炫烨王仍不出镜。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
