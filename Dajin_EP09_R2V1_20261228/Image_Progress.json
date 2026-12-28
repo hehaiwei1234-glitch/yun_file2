@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 19,
+  "completed_scene_count": 20,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -296,6 +296,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：低角仰拍放大石屋，大小约两三人高、门闭、白光将散；左下两人抬头看屋。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f230646b951261ad34160d8404ec3ac4325067d7"
+    },
+    "djr2_e09_jin_side.png": {
+      "sha": "1ef6d0c967741c62dbefe42ca158119f9c1a59cc",
+      "sha256": "7e1c59ea9b27c2204201b91fe4769212f64737b08ccdaf0df1df18d861230f57",
+      "bytes": 2601950,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-07d7507b-7f1b-44f9-81b0-1fa48119080f.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-ae9f05c0-1464-4f2c-a245-7099ef68d9b2.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：金元本人朝左、手向身后石屋比划，偏殿日光，无其他人物。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
