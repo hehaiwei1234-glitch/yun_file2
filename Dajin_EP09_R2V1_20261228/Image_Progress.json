@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 16,
+  "completed_scene_count": 17,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -247,6 +247,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：金元在右朝左，双手虚捧金光两侧，汗珠可见、目光落在金光上；盒与气泡尺度正常。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "666ebeef430b30e533c665e383b38c96408637bf"
+    },
+    "djr2_e09_han_side.png": {
+      "sha": "88c37639bd6bd785008c68390f2d469e024c6fe6",
+      "sha256": "9d4ce5671df5d15f7da248835ea2eb520da278e7f6690b4ef6de5fce1698c611",
+      "bytes": 2323828,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-4240e691-2378-4b7c-b678-313731b091da.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-21d665d6-dd6f-4b2a-864b-df5cf1e3256d.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-ae9f05c0-1464-4f2c-a245-7099ef68d9b2.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立本人胸口以上朝右，掌心同款石屋，偏殿陈列建筑连续，无金元。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
