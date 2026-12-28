@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 22,
+  "completed_scene_count": 23,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -342,6 +342,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立腰与搭在膝上的单手、二储物袋二灵兽袋；未提前放出小兽，石屋光线连续。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a1bbe204fb5638be8ce5c4b9189209bf24df8435"
+    },
+    "djr2_e09_han_alone.png": {
+      "sha": "c34e9c8802fb6602dd917c05dd48ebc683cbfd96",
+      "sha256": "d20bfc57ddaf7655862bb216092ba040f3f6d581d81a3323d536477dd7cd0f67",
+      "bytes": 2425900,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e96715e7-0ac3-4b92-bd6c-5ba19c38c673.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立左侧独坐神色阴沉，右凳空、桌角旧竹筒；玉盒和大衍尚未出现。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
