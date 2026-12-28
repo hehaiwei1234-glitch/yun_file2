@@ -1,8 +1,8 @@
 {
   "episode": 9,
-  "status": "xuanye_revision_pending_user_review",
-  "approved": false,
-  "scene_images_started": false,
+  "status": "all_models_user_approved",
+  "approved": true,
+  "scene_images_started": true,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "files": {
     "djr2_kdnx_face.png": {
@@ -18,8 +18,10 @@
       "status": "user_approved"
     },
     "djr2_xuanye_face.png": {
-      "sha": "5a1f3d220c78059c9cbd9f44a8b6be294baf5b6f",
-      "status": "pending_user_review"
+      "sha": "cb7da16abbde12d06bed3bba802c00742baf7580",
+      "status": "user_approved",
+      "selected_library_file_id": "libfile_6ec6a4a95ed081918cf167a34194673a",
+      "selection": "用户最后三图中的图3，垂冕黑袍。"
     },
     "djr2_tihun_look.png": {
       "sha": "dc53bf652321c82f9ccdb7072bb6ef31ca9936bf",
@@ -28,6 +30,6 @@
   },
   "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde",
   "samples_complete": true,
-  "awaiting_user_approval": true,
-  "latest_user_feedback": "其他四张可以；炫烨王服饰要有僵尸电影感觉，但不能是清朝。"
+  "awaiting_user_approval": false,
+  "latest_user_feedback": "图1、图2加入总角色服饰参考；使用图3继续出稿子图。"
 }
