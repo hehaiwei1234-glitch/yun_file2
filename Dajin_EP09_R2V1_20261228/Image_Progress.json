@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 10,
+  "completed_scene_count": 11,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -153,6 +153,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：金元本人枯瘦老脸与补衣，坐在桌右朝左看；无韩立串脸，石屋夜明珠冷白光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "8ba53781327d6d3a2396de1f64e3cdbbcb84cde1"
+    },
+    "djr2_e09_han_in.png": {
+      "sha": "2ddd9318821b8ea8d93d982a665f9d4f5535c6b9",
+      "sha256": "ab3cd3fd24f9b934d36c3343c9f1f7b73a714a41beb8e26ab5824876e342a51e",
+      "bytes": 2196914,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-47ad1563-ff7c-4a72-a3b2-7eba54a7b5fa.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立儒衫坐左朝右看，旧竹筒桌角和石室连续；无多余人物。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
