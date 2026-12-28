@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 7,
+  "completed_scene_count": 8,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -104,6 +104,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：俯拍单手与袖口，青石小屋在掌心，细小檐窗石门清楚，尚未投掷。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "59c45e2c35799b5c2dd8e88d3e0bb3dd7617992c"
+    },
+    "djr2_e09_table.png": {
+      "sha": "bb59cb6f2bc9e19e23de715c126a26f9b4cf18d2",
+      "sha256": "7415dc98103b6203e38df07806b26d613ca8ba70f8776bf5d7544ea29c3ead91",
+      "bytes": 2559245,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f0e4578c-e4dd-47ca-8a77-6ca0013c1db9.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：韩立左、金元右隔桌对坐，旧竹筒在左桌角；单颗夜明珠冷白光、无提前出现的玉盒。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
