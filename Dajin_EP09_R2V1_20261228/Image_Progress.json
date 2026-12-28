@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 5,
+  "completed_scene_count": 6,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -74,6 +74,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立本人儒衫、胸口以上向右看；天机殿窗光与墙面连续，无其他人。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5db2c662773ba1fea2b26e610779ae981c953246"
+    },
+    "djr2_e09_nv.png": {
+      "sha": "6d9dde2b0558b0e18bbaedd6b06fa0a2c4291894",
+      "sha256": "8db913be51f9cae5abd9e0591b79bb06facda12037fcae1293b5ef363a1220f4",
+      "bytes": 2191588,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-89f65f19-eb01-450b-aaa4-a42a74bce738.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_kdnx_face.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3ac1f08f-e5da-4e40-9b7b-40ff3e4bd621.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：看殿女修宽脸低髻身份保留，胸口以上向左平静看，青石殿冷日光。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
