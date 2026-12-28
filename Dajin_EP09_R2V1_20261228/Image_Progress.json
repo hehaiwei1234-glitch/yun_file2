@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 14,
+  "completed_scene_count": 15,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -215,6 +215,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：俯拍闭合白玉盒，金元两只老手和补衣袖口从右进入，盒盖尚未掀开。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5d98ae5bb71cdcecadf44202e735f573f5a1a1d9"
+    },
+    "djr2_e09_tube.png": {
+      "sha": "51e08d3fdba66f54588124b2ab925a556bfeedec",
+      "sha256": "7777e49d773e9357ccd4b6a3e360ddb126c4fb923aa25f7844e9637782e6f294",
+      "bytes": 2029391,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8dea45dd-5e67-43c5-9b17-ef905b660b0b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：旧竹筒前景横放桌角，粗筒箍、绳、绿珠与穗连续；后方白玉盒金光虚化，无人物。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
