@@ -16,7 +16,13 @@
     "djr2_aifei_face.png": {
       "sha": "e2bec9a28d38fc56fc32f6a65d3ef27df2a29921",
       "status": "pending_user_review"
+    },
+    "djr2_xuanye_face.png": {
+      "sha": "4262704a090ff0286083f014d9ae3692f198c8c4",
+      "status": "pending_user_review"
     }
   },
-  "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde"
+  "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde",
+  "samples_complete": false,
+  "awaiting_user_approval": true
 }
