@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 23,
+  "completed_scene_count": 24,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -358,6 +358,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立左侧独坐神色阴沉，右凳空、桌角旧竹筒；玉盒和大衍尚未出现。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "0ca0139360b52a4ffe1aed7ce571ef7ff484cbc7"
+    },
+    "djr2_e09_beast.png": {
+      "sha": "174a71b5923d140a5027d5da180a996207689e2a",
+      "sha256": "bc36e326d83340579e1000df9fdbdc92e5de2567e433023a81b356be7ced50c0",
+      "bytes": 2146194,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-6f61d109-81b8-4f55-b3b2-32708dca086b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-db5848e0-bcc5-4e6a-b972-5f9a3dd8ec3f.png",
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_tihun_look.png"
+      ],
+      "quality_check": "已看修正版：啼魂全身高度约为金光直径四分之一，黄绿毛蓝口鼻，蹲盒旁向右嗅；单颗壁上夜明珠，旧偏大版未上传。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
