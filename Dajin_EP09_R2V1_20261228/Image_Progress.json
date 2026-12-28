@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 17,
+  "completed_scene_count": 18,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -263,6 +263,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：韩立本人胸口以上朝右，掌心同款石屋，偏殿陈列建筑连续，无金元。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "e7c216c9fae4ef0fd7be0e0eff36e6efe3950630"
+    },
+    "djr2_e09_toss.png": {
+      "sha": "15e7739e3ccd022166832b38e30d92816d492014",
+      "sha256": "b2573a3597cf03950455bb01b190e9cbf385e198e74241aec16cbf506b70aded",
+      "bytes": 2274894,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-47d1290c-431f-4e60-b79b-a717ce4b2527.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-21d665d6-dd6f-4b2a-864b-df5cf1e3256d.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-ae9f05c0-1464-4f2c-a245-7099ef68d9b2.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：左侧韩立腰部以上朝右，手抬肩前，石屋仍在掌心、右侧空地，尚未扔出。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
