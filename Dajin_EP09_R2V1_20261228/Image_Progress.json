@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 9,
+  "completed_scene_count": 10,
   "all_models_user_approved": true,
   "files": {
     "djr2_e09_bubble.png": {
@@ -138,6 +138,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：左韩立掌托同款小石屋、右金元向建筑比划；偏殿五六种石屋与右侧空地，二人各一次。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a59347b9a7484b4a28bcade338eb6f1affff0e83"
+    },
+    "djr2_e09_jin_in.png": {
+      "sha": "f158e4eda415ffa5798ca5f5b2489a79be36489a",
+      "sha256": "47268fb44c97f1c27064aa333b12db43cae4eaab390396b4ac435423595a126f",
+      "bytes": 2287085,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-753c890b-c430-4b94-a038-547acfe9bf78.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：金元本人枯瘦老脸与补衣，坐在桌右朝左看；无韩立串脸，石屋夜明珠冷白光。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
