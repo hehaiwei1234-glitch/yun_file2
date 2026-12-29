@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 50,
+  "completed_scene_count": 51,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -743,6 +743,20 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_青03_光网漏斗.jpg"
       ],
       "quality_check": "桌面低处正对气泡，啼魂仰头鼻喷巨大黄霞漏斗，占上方两三分之一；绿光下落尾在上，尚未入霞。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "8e2fb2ed58be978d673e6180c91e6d46fda4e434"
+    },
+    "djr2_e09_f_swallow.png": {
+      "sha": "728a54fd6d5dbcfe75312f427fbbf356a55f4d16",
+      "sha256": "558d95fe1b39dad8eba45984ddfb2ad7d7bea9acb08cad28f7af316277c15eb3",
+      "bytes": 2310763,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9fe5ac3d-6117-453e-8e9d-4f20b2fe889b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_tihun_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_beast_in.png"
+      ],
+      "quality_check": "啼魂宏观近脸仰鼻，黄霞由上入鼻，绿粒尚距鼻孔一小段；沿用黄绿毛蓝口鼻。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
