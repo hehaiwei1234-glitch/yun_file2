@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 48,
+  "completed_scene_count": 49,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -713,6 +713,21 @@
         "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_in.png"
       ],
       "quality_check": "桌面低机位，右手左下前景食中指并拢竖起，韩立脸后方朝右、皱眉看金光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "00da8b5ac14a8e82497d649202a6b21f655eed8a"
+    },
+    "djr2_e09_f_wall.png": {
+      "sha": "adda5246f2caae411f51c08d68f3a744079d7268",
+      "sha256": "0719c363f6a0ba5c8bdf515e651736c76d77d27c2ba708a5cf1aed320325336d",
+      "bytes": 2139406,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b1fde30a-82eb-4062-b4fc-d863f78128f4.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_up.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_遁01_一点光拖短尾.jpg"
+      ],
+      "quality_check": "韩立后脑及肩在左下，米粒绿光向上、短尾在下，屋顶下空气清楚，无提前画出波纹。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
