@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 79,
+  "completed_scene_count": 80,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1183,6 +1183,20 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-818da689-766f-4509-8ad6-3885a16d4d7f.png"
       ],
       "quality_check": "寸长金剑刃尖对准殷老魔左肩，金尾拖在后方；尚未削破衣袖、未贴符。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5a08bf240c4d7db443ad25ffaecbf23c3b444ebf"
+    },
+    "djr2_e09t_net.png": {
+      "sha": "7c72309c6ff52c7369180124e8e7daf1841eb627",
+      "sha256": "1c967b468fc67ee54c923380121aa2288cea5a40184a2415213375c1acc7c970",
+      "bytes": 2323537,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-6d5c94ea-6fb4-4c7b-bfc4-ca1d6efd3e50.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-24b8a18b-3e65-4384-87f0-06ab96ea3d77.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9701697b-f404-4df3-8a6d-362229993060.png"
+      ],
+      "quality_check": "殷老魔冰封内保持左肩破袖黄符，双手惊抓、瞪眼张嘴；韩立袖袍已扬起，电网尚未撒出。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
