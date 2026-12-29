@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 74,
+  "completed_scene_count": 75,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1108,6 +1108,22 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
       ],
       "quality_check": "殷老魔左袖破、右手按左肩黄符，向左搜寻空处，韩立未现身。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9f9898dab05135beb5efe67aa11af5b049edb24a"
+    },
+    "djr2_e09t_palm.png": {
+      "sha": "ae0e9eba6988a1f77db4e7317d264e08be95ed4b",
+      "sha256": "b6c0228d27014e6ad3745394c84e9ba83b90c0072225be5b496504f54d4af5c8",
+      "bytes": 2045633,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2b78aa0d-2c22-4c1d-b67b-87bfbd9660f1.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s04-violet-crop.png"
+      ],
+      "quality_check": "殷老魔正面、左肩黄符破袖；韩立紧贴背后，仅露半脸一肩，右掌紫焰尚差一寸未触。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
