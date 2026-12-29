@@ -380,9 +380,9 @@
       "name": "djr2_e09_lid.png",
       "width": 1672,
       "height": 941,
-      "bytes": 2176411,
-      "sha256": "6bd479553caeb7023b51310842f2aea9ce678640044e7af4a0cf0d9401be546c",
-      "git_blob_sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
+      "bytes": 2188031,
+      "sha256": "f63eab7d63aab593a643a717b5124a63418cfcd57801fa35717ee747333fcc62",
+      "git_blob_sha": "75e28f070b6172b0b8249afc4a848b2389cec1e0",
       "reused_from_unchanged_script": false
     },
     {

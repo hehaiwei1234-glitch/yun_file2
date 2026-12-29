@@ -14,8 +14,8 @@
   "new_pngs": 57,
   "reused_unchanged_pngs": 37,
   "validation": {
-    "output": "71df8c7e52400fdcc6ced4f4d01d05aa50941721",
-    "core": "a6aa71ee2c419632fc814f771e3c6681830ade90",
+    "output": "f523d07c2f56fae048b1d6ca44e2ae19c415e8d7",
+    "core": "116bc08cfd8b319a52ff1d572afe8b0b55e2b515",
     "all_94_png_hashes_match": true,
     "source_files_unchanged": true,
     "current_old_models_absent": true
@@ -1388,37 +1388,39 @@
       "name": "djr2_e09_lid.png",
       "width": 1672,
       "height": 941,
-      "bytes": 2176411,
-      "sha256": "6bd479553caeb7023b51310842f2aea9ce678640044e7af4a0cf0d9401be546c",
-      "git_blob_sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
+      "bytes": 2188031,
+      "sha256": "f63eab7d63aab593a643a717b5124a63418cfcd57801fa35717ee747333fcc62",
+      "git_blob_sha": "75e28f070b6172b0b8249afc4a848b2389cec1e0",
       "reused_from_unchanged_script": false,
       "source_prompt": "One coherent 16:9 frame of the supplied Chinese xianxia CGI film, filling the whole frame. Picture 1 is the reference portrait of the corpse prince. Each named person keeps exactly the face, hairstyle, ornaments and costume colors of their own picture, appears once, and has closed lips. A clean film frame with natural surfaces and crisp fine detail. An eye-level medium shot in the ancient tomb chamber deep underground: the corpse prince stands in the coffin at the left, seen from the waist up, turned three-quarters toward frame right, his lips pushed out sulkily; on the floor at the right the coffin lid that was blasted off leans on its edge. Exactly one person is in the frame. Very dim ghostly green light from the lamps, deep black shadows, rich detail, cinematic light.",
       "final_generation": {
         "name": "djr2_e09_lid.png",
-        "path": "/workspace/scratch/170ffca098d5/generated_images/exec-a05049b3-6307-4973-8b2e-d4eade29c5b2.png",
-        "prompt": "One coherent 16:9 frame of the supplied Chinese xianxia CGI film, filling the whole frame. Picture 1 is the reference portrait of the corpse prince. Each named person keeps exactly the face, hairstyle, ornaments and costume colors of their own picture, appears once, and has closed lips. A clean film frame with natural surfaces and crisp fine detail. An eye-level medium shot in the ancient tomb chamber deep underground: the corpse prince stands in the coffin at the left, seen from the waist up, turned three-quarters toward frame right, his lips pushed out sulkily; on the floor at the right the coffin lid that was blasted off leans on its edge. Exactly one person is in the frame. Very dim ghostly green light from the lamps, deep black shadows, rich detail, cinematic light.\nUse the CURRENT lean blue-grey undead human prince from picture1, with bronze brow crest, ancient decayed breastplate and long dull beads; no green-furred gorilla model, no Qing clothing. Exact identity and tomb lighting match picture2; change camera/action only per source. Dim green small lamps, grey-black natural stone, no daylight. 16:9.\nMedium wider waist-up, include lid clearly leaning at a diagonal ON THE GROUND to RIGHT of his plain LEFT coffin, lid NOT floating or flying yet. His lips protrude slightly sulking, not a scream. Rest of chamber from picture3.",
+        "path": "/workspace/scratch/170ffca098d5/generated_images/exec-d0e65ca4-5145-4f35-9733-6a15877108ff.png",
+        "prompt": "Edit IMAGE1, the exact user-selected tomb/coffin film frame. IMAGE1 is the edit source: preserve its camera, shot size, stone coffin at LEFT, detached plain lid leaning on the FLOOR at RIGHT, wall reliefs, green lamps, black mist and the entire composition. Replace ONLY the obsolete hulking green-furred gorilla-like corpse prince with the CURRENT prince in IMAGE2. Exact new identity: lean HUMAN blue-grey bloodless face with hollow cheeks, clouded white eyes, swept-back dark hair, small worn ancient bronze brow crest/circlet, long dull bead necklace, thin decayed dark bronze breastplate with worn beast relief over black cross-collared ancient burial robe, wide patterned sleeves, blue-grey human hands with long black nails. Match IMAGE2 face/skull, hairstyle, ornaments and costume precisely. REMOVE ALL coarse green fur, bulky gorilla skull, heavy brown armour and old high hair ornament from image1. His lips are pushed out slightly in a displeased pout, eyes looking RIGHT, body three-quarters toward RIGHT, standing waist-up inside LEFT open coffin, hands still down near rim; lid remains on floor, not yet flying. Do not make him Han Li or an alive handsome man. No Qing official hat/rank badge, no yellow talismans. Only ONE person. IMAGE3 is a neutral grey surface palette only, not an alternative scene. Retain IMAGE1 subdued slate-grey cold stone and dim GREEN lamplight, green-light shadow balance, realistic cinematic Chinese xianxia CGI, sharp natural surfaces, exact 16:9. Do not change any environment object, do not add coffins, daylight, captions, borders or watermarks.",
         "refs": [
+          "/workspace/scratch/170ffca098d5/upload/image-edit-target-34fbc5bdbead7020.png",
           "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
-          "/workspace/scratch/170ffca098d5/generated_images/exec-ce54282f-e75c-471a-b06a-e3ff1dec4d6e.png",
-          "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png"
+          "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
         ],
         "source_script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
-        "review_status": "awaiting_visual_check"
+        "review_status": "awaiting_visual_check",
+        "edit_reason": "用户选中旧版预览要求核对；以精确选中图作底图，仅替换当前新版尸相",
+        "selected_source_sha256": "a46c790793d40e0b5c6800b9aac514d995ecf011a45700d34587c70297335ec1"
       },
       "delivery": {
-        "sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
-        "sha256": "6bd479553caeb7023b51310842f2aea9ce678640044e7af4a0cf0d9401be546c",
-        "bytes": 2176411,
-        "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a05049b3-6307-4973-8b2e-d4eade29c5b2.png",
+        "sha": "75e28f070b6172b0b8249afc4a848b2389cec1e0",
+        "sha256": "f63eab7d63aab593a643a717b5124a63418cfcd57801fa35717ee747333fcc62",
+        "bytes": 2188031,
+        "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-d0e65ca4-5145-4f35-9733-6a15877108ff.png",
         "refs": [
+          "/workspace/scratch/170ffca098d5/upload/image-edit-target-34fbc5bdbead7020.png",
           "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
-          "/workspace/scratch/170ffca098d5/generated_images/exec-ce54282f-e75c-471a-b06a-e3ff1dec4d6e.png",
-          "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png"
+          "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
         ],
-        "quality_check": "新版尸相，左棺腰上朝右，棺盖斜立在右侧地面尚未飞回。",
+        "quality_check": "选中旧图作精确底图；只换新版青灰瘦削尸相、黑袍胸甲珠串；王儿在左棺朝右略撅嘴，右侧棺盖仍斜立地面，石屋绿灯与机位保留。",
         "model": "image_gen",
         "status": "uploaded_checked",
-        "commit": "cd2a04ec44f30cd3cb714025376c3aa9e2d14dd2"
+        "commit": "f523d07c2f56fae048b1d6ca44e2ae19c415e8d7"
       }
     },
     {
@@ -3357,5 +3359,15 @@
       }
     }
   ],
-  "scope_note": "原稿与清单原字节未改；用户新尸相优先，上古服饰按V3；未改变素材键、不减张、不用同图改名充数。37张沿用清单明确未变项。新渲染已视觉检查，不冒称用户逐张认可。H3视频验证不在本次图片交付内。"
+  "scope_note": "原稿与清单原字节未改；用户新尸相优先，上古服饰按V3；未改变素材键、不减张、不用同图改名充数。37张沿用清单明确未变项。新渲染已视觉检查，不冒称用户逐张认可。H3视频验证不在本次图片交付内。",
+  "latest_single_frame_revision": {
+    "date": "2026-12-29",
+    "file": "djr2_e09_lid.png",
+    "selected_image_status": "discarded_V1_preview_not_current_official",
+    "selected_source_sha256": "a46c790793d40e0b5c6800b9aac514d995ecf011a45700d34587c70297335ec1",
+    "previous_official_sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
+    "new_official_sha": "75e28f070b6172b0b8249afc4a848b2389cec1e0",
+    "change": "在用户精确选中的旧图上只替换当前尸王子模型，保留其原机位、左棺与地面右棺盖；覆盖同名正式图。",
+    "other_93_pngs_unchanged": true
+  }
 }
