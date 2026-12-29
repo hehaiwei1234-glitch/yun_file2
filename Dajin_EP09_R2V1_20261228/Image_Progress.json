@@ -2,8 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 28,
-  "all_models_user_approved": true,
+  "completed_scene_count": 29,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -428,6 +427,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：单盏绿焰石灯、灯下古浮雕，暗石壁纹理清楚，无人物或棺材入镜。",
+      "model": "image_gen",
+      "status": "uploaded_checked"
+    },
+    "djr2_e09_aifei.png": {
+      "sha": "e8a07ece40dd16bce42c57d7fc99befe78ae7735",
+      "sha256": "a5f99009c92bbd4379535e0bd25987e3f6d276223a4897e80b4256057c1ac7e4",
+      "bytes": 2011797,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2ca101d1-78cd-4ebe-b7a6-ae1a3555e023.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-6de1534a-1973-43e6-86de-87b4664aa1fd.png",
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_aifei_face.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9ab9e3e0-c4fe-42e4-9b7e-cffea0fbfb9c.png"
+      ],
+      "quality_check": "已看修正版：爱妃在右侧开棺内坐起，脸和肩三分之四朝左，目光朝中棺；只见本人，暗绿灯光半明半暗。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
