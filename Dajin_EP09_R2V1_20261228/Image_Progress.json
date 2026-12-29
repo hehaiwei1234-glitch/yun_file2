@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 78,
+  "completed_scene_count": 79,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1170,6 +1170,19 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-93b6380b-41d2-45ac-90b4-7ebd1847e324.png"
       ],
       "quality_check": "已修正戈头向左、长柄与红尾在右；空处无人物、无提前出现雷遁圈。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5ac9b26b0c32dcf96ca4d168c7f85c96a955ef68"
+    },
+    "djr2_e09t_yin_cut.png": {
+      "sha": "43db0b27deeed27e3ca9372f2ae10759efde3119",
+      "sha256": "99d98e1409cc9318b99b2a3f499a42601cb4701dbb9557f98e6a3c5dcae23173",
+      "bytes": 1971955,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-d09205f3-5b39-4768-85c3-a561d0b1448f.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-818da689-766f-4509-8ad6-3885a16d4d7f.png"
+      ],
+      "quality_check": "寸长金剑刃尖对准殷老魔左肩，金尾拖在后方；尚未削破衣袖、未贴符。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
