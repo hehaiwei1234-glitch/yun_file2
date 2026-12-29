@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 45,
+  "completed_scene_count": 46,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -668,6 +668,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "天将亮满月低淡，尸兵背向镜头并脚跳回同一墓门。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "b5b75e35fc53886db3bba45b59047281a728f153"
+    },
+    "djr2_e09_lid.png": {
+      "sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
+      "sha256": "6bd479553caeb7023b51310842f2aea9ce678640044e7af4a0cf0d9401be546c",
+      "bytes": 2176411,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a05049b3-6307-4973-8b2e-d4eade29c5b2.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-ce54282f-e75c-471a-b06a-e3ff1dec4d6e.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png"
+      ],
+      "quality_check": "新版尸相，左棺腰上朝右，棺盖斜立在右侧地面尚未飞回。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
