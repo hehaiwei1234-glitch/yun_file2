@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 34,
+  "completed_scene_count": 35,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -511,6 +511,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：寸许高啼魂在拳大透明金光内部，体高不超过气泡直径三分之一，灰焰缠身、表情痛苦，同款玉盒。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f034af21f8c286c091b2393e2f368ad1cce33c4c"
+    },
+    "djr2_e09_up.png": {
+      "sha": "db2602803ad98d78505e4a58dc4f07aa514dd0ce",
+      "sha256": "854476dc2688e85b6d00b205026996c3ea105af29b2c9237ec3acf02ca92347b",
+      "bytes": 2024427,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3089224c-4b6b-4ef8-8b33-7841db8ab99b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-4d3a4bfd-a47a-4e53-a74e-8835733102e3.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5c95e472-171e-4d94-acec-58747f8a0e3f.png"
+      ],
+      "quality_check": "已看尺寸修正版：从桌边向上看，金光与小啼魂在下方、屋顶在上方，中间空气空白；小兽与金光尺寸延续特写。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
