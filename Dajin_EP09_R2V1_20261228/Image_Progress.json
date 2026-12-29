@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 63,
+  "completed_scene_count": 64,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -936,6 +936,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png"
       ],
       "quality_check": "殷老魔肩后右前景，韩立小人影在左远处，半收翅有金弧，中间空。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "2494ea8c488da10fb4088daed8377e66f0b468e4"
+    },
+    "djr2_e09t_armor.png": {
+      "sha": "56bfa9f629c4185af8061f5c445330b44d915bf8",
+      "sha256": "15809e0b54a04279caf2cacac201f2b1541184c776fd2598cbf680fd786f37b5",
+      "bytes": 2116528,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-749d144b-2010-4c20-8a73-acea485b2997.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png"
+      ],
+      "quality_check": "正前低处腰上仰拍，韩立朝右、双手垂侧、半收实体羽翅；尚未结成雷衣。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
