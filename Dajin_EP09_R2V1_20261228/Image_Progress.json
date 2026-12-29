@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 65,
+  "completed_scene_count": 66,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -967,6 +967,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/s22-eyes-crop.png"
       ],
       "quality_check": "韩立胸上朝右，蓝色细环仅在瞳内，闭唇，翅根在后。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "3f809644b4794db04e7b5e21f3ae0b81367eb955"
+    },
+    "djr2_e09t_yin_reach.png": {
+      "sha": "cca156ad6e08102aeacbc74cf08fb79b03707a70",
+      "sha256": "0b1857476f4373c2ca4054a14ea314331be6c365724dc4791ad26817eac944d9",
+      "bytes": 2215741,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-ad5456e4-a6c8-46f7-97f1-d6d6e278eb5b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
+      ],
+      "quality_check": "殷老魔朝左，手伸腰间袋，身前古盾已恢复大尺寸，无光墙冰封。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
