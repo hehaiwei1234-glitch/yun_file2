@@ -69,6 +69,18 @@
       "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
       "status": "generated_checked",
       "user_approved": false,
+      "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+      "commit": "076cccbe8e551dd620980b6041fb38ccbeb90b47"
+    },
+    "djr2_e09t_cloud_look.png": {
+      "sha": "405bb104792a7341913620348b7958320c3459b7",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a252ef33-683d-4e25-8f3e-89dc51bc5d53.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
+      "status": "generated_checked",
+      "user_approved": false,
       "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff"
     }
   }
