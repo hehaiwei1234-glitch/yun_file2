@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 36,
+  "completed_scene_count": 37,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -540,6 +540,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：小米粒绿光向上、短尾在下；仅接触点出现透明水波，未画可见整面神念墙或发光法阵。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "4581d9cb445d4101f4dd9dca2b8cc93db22dbb12"
+    },
+    "djr2_e09_coffin_m2.png": {
+      "sha": "f86cfc4de853c0f189dc2f40de8a830baf3bbeea",
+      "sha256": "d1760089a83c0648f5762b755e98278d90a201d8ff122f9b1f5777d7d04067a6",
+      "bytes": 2750392,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e8f42e2b-2894-4c71-9ccb-6da0ca923d83.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-c3237ebf-b67e-43a1-b0cf-29068efc008e.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：俯拍中棺闭合古纹棺盖、灰尘和棺缝黑气；炫烨王未出镜。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
