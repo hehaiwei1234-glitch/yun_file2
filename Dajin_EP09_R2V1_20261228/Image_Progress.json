@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 59,
+  "completed_scene_count": 60,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -697,7 +697,7 @@
         "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_bubble.png",
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_青01_指尖青光.jpg"
       ],
-      "quality_check": "指尖青绿光球约金球半径比例的一半直径，与拳头大金球尚留间隙，单一韩立。",
+      "quality_check": "指尖青绿光球直径约为金球一半，离金球尚有空隙；原白玉盒与冷灰石屋。",
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "f47d1d09e939b21d9bd2f2b62dc45a9b41ad0e2b"
@@ -742,7 +742,7 @@
         "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_up.png",
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_青03_光网漏斗.jpg"
       ],
-      "quality_check": "桌面低处正对气泡，啼魂仰头鼻喷巨大黄霞漏斗，占上方两三分之一；绿光下落尾在上，尚未入霞。",
+      "quality_check": "桌面低处正对气泡，啼魂仰头鼻喷巨大黄霞漏斗，占画面上方三分之二；绿光下落尾在上，尚未入霞。",
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "8e2fb2ed58be978d673e6180c91e6d46fda4e434"
@@ -876,6 +876,21 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-03ec0509-6e34-4c40-869c-3f04c49d345a.png"
       ],
       "quality_check": "王儿背影在队首，尸兵抬头张嘴双臂前伸，巨大满月宽过尸兵群，低处仰拍。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "48c757da62c78826e26afe48d00d59c4c86720b2"
+    },
+    "djr2_e09t_halberd_out.png": {
+      "sha": "358a6b440cb328c421eba9a31278e518a0b61899",
+      "sha256": "b729cd0901ee3c5972be4eae52ab67d0641250755017f3facbba5a873725cc2c",
+      "bytes": 1780354,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-93b6380b-41d2-45ac-90b4-7ebd1847e324.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_halberd_look.png"
+      ],
+      "quality_check": "魔云右缘戈头刚伸出向左指韩立，红尾在右，韩立远在左侧。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
