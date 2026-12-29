@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 38,
+  "completed_scene_count": 39,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -566,6 +566,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "俯视荒山石台、敞开的双石墓门；尸兵并脚双臂前伸跳出，冷银蓝月夜。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "8ccc799e6353bcf46f913587d28827726e354e85"
+    },
+    "djr2_e09_moon_rows.png": {
+      "sha": "73fd86937211e62a876f4a2f0295d18b2e327386",
+      "sha256": "cbe64e067968a46fe1c25e603a0924758013ce374e1deeef192f71d4a99425ce",
+      "bytes": 2772785,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a6944d29-dd25-462a-b493-acfcb9097399.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_shibing_look.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-03ec0509-6e34-4c40-869c-3f04c49d345a.png"
+      ],
+      "quality_check": "低处正面仰拍尸兵队列，双臂向前、并脚，明月在后。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
