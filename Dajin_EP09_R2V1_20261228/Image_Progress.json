@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 33,
+  "completed_scene_count": 34,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -496,6 +496,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "已看成图：高空俯瞰雪峰殿阁与小人群广场；小光从右侧木楼窗户向远处雪峰飞出。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "1ba6c8ffd92cd8fa32956b65500e536849866df7"
+    },
+    "djr2_e09_beast_in.png": {
+      "sha": "7aaaf0b3f58d831207d5cdf2e56d7c4a4f7b3ac7",
+      "sha256": "386a8c625b026badea361c0a09d71cad393073d4bc5d1f78ccc2361562b6c95f",
+      "bytes": 2110450,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-5c95e472-171e-4d94-acec-58747f8a0e3f.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-6f61d109-81b8-4f55-b3b2-32708dca086b.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：寸许高啼魂在拳大透明金光内部，体高不超过气泡直径三分之一，灰焰缠身、表情痛苦，同款玉盒。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
