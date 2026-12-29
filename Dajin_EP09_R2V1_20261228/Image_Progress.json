@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 82,
+  "completed_scene_count": 83,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1223,6 +1223,20 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-7028f11e-1eac-43db-aac8-38ca75465fc0.png"
       ],
       "quality_check": "戈头与主矛尖左向瞄准胸口，柄和红尾在右后，韩立背影悬空，人与戈之间尚有明显空隙。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "46ab931a33a87a318b76ac8a922ac8b5bd6f67c6"
+    },
+    "djr2_e09t_burst.png": {
+      "sha": "6a9b61be947abe0442d25ecde60ce2d7d78c8bdd",
+      "sha256": "e468eab94b0d89f56433c487a2821fad73a6e5b3b28ca71e959628d5096b1b9a",
+      "bytes": 2053650,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-17c69af3-6097-427b-a94c-8107d21f77f1.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-860f72f5-3ebc-44ff-8356-a6353bcfe77a.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s03-lightning-crop.png"
+      ],
+      "quality_check": "金色分叉电弧织成闭合立体球网，微小黑光元婴在内部，小于网球半径尺度，尚未爆开。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
