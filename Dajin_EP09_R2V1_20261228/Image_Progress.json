@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 72,
+  "completed_scene_count": 73,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1078,6 +1078,22 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/s04-violet-crop.png"
       ],
       "quality_check": "古盾及光墙已封在前方透明紫冰中，殷老魔本人仍在冰后未冻。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "b7becf33978441b7e723f3041e2d18ee6cbbef6a"
+    },
+    "djr2_e09t_pierce.png": {
+      "sha": "d18a80f91a19706e1177937ba4b21dd98ed447ce",
+      "sha256": "9151b1b815d96c06cf3253a6b7a3fd1b1080dcc229b78a143f1dcdc95037a327",
+      "bytes": 2828168,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-28df3efc-7d43-40cd-8c17-20e5a43bcf68.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s04-violet-crop.png"
+      ],
+      "quality_check": "金光与寸长小剑从左触紫冰，盾在冰内，人半身在右后；尚未贯穿。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
