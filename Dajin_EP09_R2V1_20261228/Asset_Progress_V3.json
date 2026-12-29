@@ -105,6 +105,18 @@
       "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
       "status": "generated_checked",
       "user_approved": false,
+      "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+      "commit": "84f8a3b61b1fd1f391ce6f92177fe81dd7b7950a"
+    },
+    "djr2_e09t_soul_look.png": {
+      "sha": "716e89c8344cf5ee0a5d9e87905cec55f61b39a4",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-732d0ac9-decf-434e-a23f-22f75d8fab44.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png"
+      ],
+      "quality_check": "黑光包裹的缩小老人元神；殷老魔脸型独立，腰腹由不透明黑气遮蔽；悬空黄沙背景。",
+      "status": "generated_checked",
+      "user_approved": false,
       "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff"
     }
   }
