@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 68,
+  "completed_scene_count": 69,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1014,6 +1014,23 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
       ],
       "quality_check": "殷老魔胸上朝左、瞪眼脸白，古盾前景，未受伤未冰封。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "0c5d2906efe87589fe6eeedb360786e0ae7d4667"
+    },
+    "djr2_e09t_han_cast.png": {
+      "sha": "594ec10980f2be0927b836850dd0cbd2f1086d99",
+      "sha256": "c6d494870ec57b11c5e59623ccc8d7f21b64f7dbaf941aabf6cb7f08174c116d",
+      "bytes": 2139273,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-279c2d03-f256-4fb2-8927-13545f5e28ed.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s04-violet-crop.png"
+      ],
+      "quality_check": "韩立在左朝右，左掌紫冷焰、右指尖金光均尚在手上；殷老魔与古盾在右后方。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
