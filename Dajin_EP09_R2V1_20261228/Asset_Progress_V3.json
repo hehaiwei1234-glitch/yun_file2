@@ -81,6 +81,18 @@
       "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
       "status": "generated_checked",
       "user_approved": false,
+      "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+      "commit": "985107f8cda10270a014157c88530e8316ae85b3"
+    },
+    "djr2_e09t_halberd_look.png": {
+      "sha": "e6c5a37cc050d5efdfd78031708aebef1d41e409",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-33966be5-d960-41f1-b710-fcd2460ed3dc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
+      "status": "generated_checked",
+      "user_approved": false,
       "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff"
     }
   }
