@@ -1,15 +1,8 @@
 {
   "episode": 9,
-  "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
-  "required_scene_count": 43,
-  "completed_scene_count": 38,
-  "held_scene_keys": [
-    "djr2_e09_wanger",
-    "djr2_e09_wanger2",
-    "djr2_e09_tomb2",
-    "djr2_e09_lid",
-    "djr2_e09_eyes"
-  ],
+  "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+  "required_scene_count": 83,
+  "completed_scene_count": 35,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -192,22 +185,6 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "98e94f07d8e09b7265904968ffc70e922d71896a"
-    },
-    "djr2_e09_poke.png": {
-      "sha": "e2bc5035f3b7152a0e8828b7a3e4ca1ffc7ba668",
-      "sha256": "15fe16436ca68c0f9bc0a00b151f146c0c2163ab751e2345cfb2fd11fd1ba8c7",
-      "bytes": 2160203,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-283e07ff-8784-4b95-a980-7ebddf53c335.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-7f8566ed-f159-4aa3-9643-ce5eedbbc47c.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "已看成图：韩立袖口手指从左向右、指尖青光，指尖与透明金光间有空隙，尚未接触；同款白玉盒。",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "88a0e1f791dec93a94d12e3aaf5ecbe90bc407e5"
     },
     "djr2_e09_box.png": {
       "sha": "5dfe976c61230150039b98d1ef4ddccc11853b54",
@@ -437,21 +414,6 @@
       "model": "image_gen",
       "status": "uploaded_checked"
     },
-    "djr2_e09_aifei.png": {
-      "sha": "e8a07ece40dd16bce42c57d7fc99befe78ae7735",
-      "sha256": "a5f99009c92bbd4379535e0bd25987e3f6d276223a4897e80b4256057c1ac7e4",
-      "bytes": 2011797,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2ca101d1-78cd-4ebe-b7a6-ae1a3555e023.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-6de1534a-1973-43e6-86de-87b4664aa1fd.png",
-        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_aifei_face.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9ab9e3e0-c4fe-42e4-9b7e-cffea0fbfb9c.png"
-      ],
-      "quality_check": "已看修正版：爱妃在右侧开棺内坐起，脸和肩三分之四朝左，目光朝中棺；只见本人，暗绿灯光半明半暗。",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "bfc610a9ca84e54c3618dd4b39980aa13e824779"
-    },
     "djr2_e09_jin_room.png": {
       "sha": "0354ec3177567a2eabbbded4d90631f6719e0655",
       "sha256": "d099f77c9a5e6b0749cd73557f6c19125c370b779c820090fb1cb5c710e89136",
@@ -535,21 +497,6 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "69a76237140c5825bc6260122848aa32f82e8cfd"
-    },
-    "djr2_e09_roof.png": {
-      "sha": "a607c1c56feb9e5e9c8521f358c847d22ba22aec",
-      "sha256": "418acbb1b1ec8b472964cc3aec72a175f5f62766a6f323559e65c267ee01051f",
-      "bytes": 2263587,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9c1f928b-f614-4248-9eba-cf880c44e28f.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-f0e4578c-e4dd-47ca-8a77-6ca0013c1db9.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/s23-contact.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "已看成图：小米粒绿光向上、短尾在下；仅接触点出现透明水波，未画可见整面神念墙或发光法阵。",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "4581d9cb445d4101f4dd9dca2b8cc93db22dbb12"
     },
     "djr2_e09_coffin_m2.png": {
       "sha": "f86cfc4de853c0f189dc2f40de8a830baf3bbeea",
