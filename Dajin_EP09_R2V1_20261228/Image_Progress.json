@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 31,
+  "completed_scene_count": 32,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -469,6 +469,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：回忆主墓室只有一口巨大主棺，棺盖上单一小金光；法器材料陪葬物，无玉盒或人物。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5744d3ce9f3305b7a9282bfb085681b3f8667b35"
+    },
+    "djr2_e09_waste.png": {
+      "sha": "39d6cd271f5af52599bbaf99324e05ccc5935c35",
+      "sha256": "96b36dd6788896cfd22bccc50fe9eb0468a1dcf51a3a20d07c1b85a0d542e62c",
+      "bytes": 2512810,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-693d7bf5-d9fb-42c4-a377-b0508b5cc024.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-e9bfc109-185e-4113-a67c-24779c09c301.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "已看修正版：高空俯拍雪原，无地平线；中央小歪石，四周雪山，荒野空无人。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
