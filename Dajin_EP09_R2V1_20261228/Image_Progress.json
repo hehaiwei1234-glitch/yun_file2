@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 60,
+  "completed_scene_count": 61,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -891,6 +891,19 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_halberd_look.png"
       ],
       "quality_check": "魔云右缘戈头刚伸出向左指韩立，红尾在右，韩立远在左侧。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "156910f9acd3016502d6e5465772d9b347db417d"
+    },
+    "djr2_e09t_edge.png": {
+      "sha": "8c5e3834e14bbe642652a10c74ddcd7bfd09b0be",
+      "sha256": "4115396209c0dd84d32500d08471c6d913483eafa2445a8baee1274aeb04728e",
+      "bytes": 1840457,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2f6f0b8e-aeda-4da9-8f01-541f1abca34a.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
+      ],
+      "quality_check": "右侧大魔云，左缘外空黄雾；尚无人或雷闪现身。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
