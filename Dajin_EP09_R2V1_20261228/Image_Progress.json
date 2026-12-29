@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 58,
+  "completed_scene_count": 59,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -861,6 +861,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
       ],
       "quality_check": "殷老魔朝左，手在腰间袋，古盾刚出袋掌心大浮胸前，尚非全尺寸。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9344349f8bf58602d4d11d4c55fb49b20985ddfa"
+    },
+    "djr2_e09_moon_horde.png": {
+      "sha": "5bae0e5955c0b04caeebd8579d344244c0bb9a13",
+      "sha256": "fc3d9fc1a7e19893977b034b0bdafcee81ee2d679571f805d4b4b8055dd49a2f",
+      "bytes": 2495962,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b915d780-ea03-4bbf-a9ce-0dbe2ab9f03e.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_shibing_look.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-03ec0509-6e34-4c40-869c-3f04c49d345a.png"
+      ],
+      "quality_check": "王儿背影在队首，尸兵抬头张嘴双臂前伸，巨大满月宽过尸兵群，低处仰拍。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
