@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 40,
+  "completed_scene_count": 41,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -596,6 +596,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "全景只两名人物：左棺王儿站立、右棺尸妃坐起、中棺闭合，脸模均新版。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "e8715ac4183c12d59ba1312416cf6e7c02cb9ee3"
+    },
+    "djr2_e09_moon_door.png": {
+      "sha": "1017619e26ca4771ba399e286d048078f770d2e2",
+      "sha256": "79b7721cb86f7af48376848658f1ce38e2668dcb368dd075ded7e7a40a2a6d24",
+      "bytes": 2786645,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-de869809-7dd9-4c42-a2bb-f0dba7578ebc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_shibing_look.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-03ec0509-6e34-4c40-869c-3f04c49d345a.png"
+      ],
+      "quality_check": "灰白将晓，最后一名尸兵背对镜头跳入敞开的黑墓门。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
