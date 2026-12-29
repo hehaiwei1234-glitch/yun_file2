@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 57,
+  "completed_scene_count": 58,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -846,6 +846,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
       ],
       "quality_check": "前方低机位腰上三分之四朝右，巨大蓝金羽翅、暗红羽纹，金白电弧，不套其他脸。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "05a864ac2f222342e0ed81117f7ed68e99c7d593"
+    },
+    "djr2_e09t_yin_bag.png": {
+      "sha": "7420e1039b9becfd26f82768359af22175422a29",
+      "sha256": "2c89cca4d0844efb9b410b96937a5a21bd6c73ef6437bcec46177f625e5370f3",
+      "bytes": 2060337,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-1ceff46f-68d5-4536-8045-26d66bbb480b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
+      ],
+      "quality_check": "殷老魔朝左，手在腰间袋，古盾刚出袋掌心大浮胸前，尚非全尺寸。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
