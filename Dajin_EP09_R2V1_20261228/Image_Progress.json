@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 80,
+  "completed_scene_count": 81,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1197,6 +1197,19 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-9701697b-f404-4df3-8a6d-362229993060.png"
       ],
       "quality_check": "殷老魔冰封内保持左肩破袖黄符，双手惊抓、瞪眼张嘴；韩立袖袍已扬起，电网尚未撒出。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f254f82a5b81f3e80eff8469af9b60847fafb20d"
+    },
+    "djr2_e09t_soul.png": {
+      "sha": "83aaea492d3b8cae885b1a7a9e0463852ddc79f2",
+      "sha256": "1a889bafe518f21d4b4a559f97bb970385d13ae2201506db37ea6ef6eff28033",
+      "bytes": 2028391,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9180643e-570b-43d4-ac51-90a3dafae324.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-337c329b-6e49-4ae3-b935-9d784a62e3fe.png"
+      ],
+      "quality_check": "元婴已缩至很小，黑光包裹下半身；上方金色分叉电网远大于冰块，紫冰碎片飞散，元婴未碰网。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
