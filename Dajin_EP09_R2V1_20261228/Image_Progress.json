@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 35,
+  "completed_scene_count": 36,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -525,6 +525,21 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-5c95e472-171e-4d94-acec-58747f8a0e3f.png"
       ],
       "quality_check": "已看尺寸修正版：从桌边向上看，金光与小啼魂在下方、屋顶在上方，中间空气空白；小兽与金光尺寸延续特写。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "69a76237140c5825bc6260122848aa32f82e8cfd"
+    },
+    "djr2_e09_roof.png": {
+      "sha": "a607c1c56feb9e5e9c8521f358c847d22ba22aec",
+      "sha256": "418acbb1b1ec8b472964cc3aec72a175f5f62766a6f323559e65c267ee01051f",
+      "bytes": 2263587,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9c1f928b-f614-4248-9eba-cf880c44e28f.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f0e4578c-e4dd-47ca-8a77-6ca0013c1db9.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/s23-contact.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：小米粒绿光向上、短尾在下；仅接触点出现透明水波，未画可见整面神念墙或发光法阵。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
