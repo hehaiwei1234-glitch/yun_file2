@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 67,
+  "completed_scene_count": 68,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -999,6 +999,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_雷01_头顶聚雷.jpg"
       ],
       "quality_check": "正前低处全身悬空，巨大金色分叉雷弧充满上半幅，实体羽翅与黑雾墙。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "7ffd8d893c4ad11bb549df61e4fd1599c585879f"
+    },
+    "djr2_e09t_yin_shock.png": {
+      "sha": "4bd0bfe606229b339f0292d2f85d0a0bbc26f5c3",
+      "sha256": "1657e8858b7a2f0f88b5d6c2d211101660b15206b13144276c96cd179c2ccd92",
+      "bytes": 2417216,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-ceeabb15-3bbf-4512-af82-a5224af71218.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
+      ],
+      "quality_check": "殷老魔胸上朝左、瞪眼脸白，古盾前景，未受伤未冰封。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
