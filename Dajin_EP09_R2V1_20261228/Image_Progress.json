@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 55,
+  "completed_scene_count": 56,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -815,6 +815,22 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
       ],
       "quality_check": "殷老魔独立老脸，云内半空盘坐，朝左半闭眼、手印在膝。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "024078cbca1572705a5f1bbb0ca0acf8d84d918a"
+    },
+    "djr2_e09t_han_front.png": {
+      "sha": "5d7b5349a9e512c4ed0aee85ef54285e8bb32b8b",
+      "sha256": "b7cae7ef99a876001345a76c165141f842e248620cb487210f3942cea64d122c",
+      "bytes": 2092212,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3b7521ac-1bea-478b-8fad-beb60ed49e61.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_翅01_风雷翅展开.jpg",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
+      ],
+      "quality_check": "正前方低机位全身悬空，双手垂侧；巨大实体蓝金风雷翅及电弧铺满上半幅。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
