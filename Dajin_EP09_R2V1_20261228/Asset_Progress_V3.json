@@ -1,0 +1,22 @@
+{
+  "version": "R2V3",
+  "required_non_scene_count": 11,
+  "reused_names": [
+    "djr2_kdnx_face.png",
+    "djr2_tihun_look.png"
+  ],
+  "generated_files": {
+    "djr2_wanger_face_v2.png": {
+      "sha": "ae2e49dbaae3eabcd3d70deff2eeb3a356800a29",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-88eed864-f2f9-4779-8d24-6d3600aa0eb7.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-444aff64-5bd4-4152-b00f-1b291658795b.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
+      "status": "generated_checked",
+      "user_approved": false,
+      "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff"
+    }
+  }
+}
