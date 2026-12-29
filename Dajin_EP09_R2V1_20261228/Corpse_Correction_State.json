@@ -1,21 +1,23 @@
 {
   "episode": 9,
+  "date": "2026-12-29",
   "version": "R2V3",
-  "script_path": "交付成果/大晋篇/第09集_R2_V3_Claude稿_待GPT画图_20261229",
-  "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
-  "user_instruction": "全部替换。旧的彻底删除。然后重改开场图",
-  "identity_mapping": "王儿与炫烨王均采用用户新尸相参考；爱妃按V3换为尸相；服饰上古，不用清朝官服",
-  "status": "redrawing_latest_script",
-  "obsolete_keys_removed": [
+  "status": "completed_uploaded_verified",
+  "source_directory": "交付成果/大晋篇/第09集_R2_V3_Claude稿_待GPT画图_20261229",
+  "source_script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+  "required_png_count": 94,
+  "delivered_png_count": 94,
+  "required_scene_count": 83,
+  "delivered_scene_count": 83,
+  "current_reference_board_count": 50,
+  "corpse_identity_mapping": "王儿、炫烨王均已按用户新尸相替换；爱妃同时改为V3尸相。服饰上古，无清朝官服或黄符。",
+  "removed_current_assets": [
     "djr2_wanger_face.png",
     "djr2_aifei_face.png",
     "djr2_xuanye_face.png",
     "djr2_e09_poke.png",
-    "djr2_e09_roof.png",
-    "djr2_e09_aifei.png"
+    "djr2_e09_roof.png"
   ],
-  "current_scene_count": 35,
-  "required_scene_count": 83,
-  "required_png_count": 94,
-  "delete_scope": "当前交付与固定参考；不改写Git历史"
+  "all_94_file_hashes_match": true,
+  "source_files_unchanged": true
 }

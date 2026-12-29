@@ -1,56 +1,51 @@
 {
-  "episode": 9,
-  "status": "corpse_identity_mapping_required",
-  "approved": false,
-  "scene_images_started": true,
-  "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
-  "files": {
-    "djr2_kdnx_face.png": {
-      "sha": "1959eabfc671ff362a346b33acfa0da0810694ec",
-      "status": "user_approved"
+  "version": "R2V3",
+  "date": "2026-12-29",
+  "status": "current_models_delivered",
+  "models": [
+    {
+      "name": "djr2_kdnx_face.png",
+      "status": "reused_user_approved",
+      "user_approved": true,
+      "sha": "1959eabfc671ff362a346b33acfa0da0810694ec"
     },
-    "djr2_wanger_face.png": {
-      "sha": "0aa87c253cdb99d6505963248155cbed8c615858",
-      "status": "user_approved"
+    {
+      "name": "djr2_wanger_face_v2.png",
+      "status": "generated_checked_user_reference_applied",
+      "user_approved": false,
+      "sha": "ae2e49dbaae3eabcd3d70deff2eeb3a356800a29"
     },
-    "djr2_aifei_face.png": {
-      "sha": "e2bec9a28d38fc56fc32f6a65d3ef27df2a29921",
-      "status": "user_approved"
+    {
+      "name": "djr2_aifei_face_v2.png",
+      "status": "generated_checked_user_reference_applied",
+      "user_approved": false,
+      "sha": "819b7d05f606adcfc0565f9ec7b522299c42c659"
     },
-    "djr2_xuanye_face.png": {
-      "sha": "cb7da16abbde12d06bed3bba802c00742baf7580",
-      "status": "user_approved",
-      "selected_library_file_id": "libfile_6ec6a4a95ed081918cf167a34194673a",
-      "selection": "用户最后三图中的图3，垂冕黑袍。"
+    {
+      "name": "djr2_xuanye_face_v2.png",
+      "status": "generated_checked_user_reference_applied",
+      "user_approved": false,
+      "sha": "dde62b04e9ebf7522f0856271991339646802fc7"
     },
-    "djr2_tihun_look.png": {
-      "sha": "dc53bf652321c82f9ccdb7072bb6ef31ca9936bf",
-      "status": "user_approved"
+    {
+      "name": "djr2_yin_face.png",
+      "status": "generated_checked_user_reference_applied",
+      "user_approved": false,
+      "sha": "3f0c740acfce4e28b43926c154cd5a98e6effed1"
+    },
+    {
+      "name": "djr2_tihun_look.png",
+      "status": "reused_user_approved",
+      "user_approved": true,
+      "sha": "dc53bf652321c82f9ccdb7072bb6ef31ca9936bf"
+    },
+    {
+      "name": "djr2_shibing_look.png",
+      "status": "generated_checked_user_reference_applied",
+      "user_approved": false,
+      "sha": "c2c1442cce5dccb8218132901dc37312b3d49552"
     }
-  },
-  "tihun_latest_user_reference": "libfile_ab04846089248191b0e7fd553cb4cbde",
-  "samples_complete": true,
-  "awaiting_user_approval": false,
-  "latest_user_feedback": "用新图片替换尸王，并重画涉及他的开场图，旧模型停用。",
-  "awaiting_user_identity_mapping": true,
-  "pending_correction": {
-    "episode": 9,
-    "date": "2026-12-29",
-    "status": "corpse_identity_mapping_required",
-    "new_reference_library_file_id": "libfile_ef5c5ce50aec8191aa90d82c6cddbddc",
-    "new_reference_path": "00_绘图必读参考/角色原图/尸王_用户新参考_20261229.webp",
-    "user_instruction": "用新图片替换尸王，并重画涉及他的开场图，旧模型停用。",
-    "mapping_question": "指王儿（开棺站起，旧灰脸绿毛）还是炫烨王（中间闭棺，未出镜）？",
-    "pending_scene_keys": [
-      "djr2_e09_wanger",
-      "djr2_e09_wanger2",
-      "djr2_e09_tomb2",
-      "djr2_e09_lid",
-      "djr2_e09_eyes"
-    ],
-    "uploaded_scene_count": 38,
-    "total_scene_count": 43,
-    "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
-    "no_old_corpse_scene_uploaded": true
-  }
+  ],
+  "latest_user_reference": "00_绘图必读参考/角色原图/尸王_用户新参考_20261229.webp",
+  "note": "旧三尸选择记录不代表当前版本。新渲染已检查并交付；未冒称用户逐张确认。"
 }

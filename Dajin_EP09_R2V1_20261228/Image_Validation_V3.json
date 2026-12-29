@@ -1,0 +1,866 @@
+{
+  "version": "R2V3",
+  "source_script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+  "required_png_count": 94,
+  "scene_count": 83,
+  "portrait_count": 5,
+  "look_count": 6,
+  "unique_png_hashes": 94,
+  "all_native_16_9": true,
+  "source_files_unchanged": true,
+  "obsolete_keys_excluded": [
+    "djr2_aifei_face.png",
+    "djr2_e09_poke.png",
+    "djr2_e09_roof.png",
+    "djr2_wanger_face.png",
+    "djr2_xuanye_face.png"
+  ],
+  "files": [
+    {
+      "name": "djr2_kdnx_face.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2001134,
+      "sha256": "dadaac91e1ac6f8180698892ec4b0f90253f550a717eadeee33fa6caeff753a0",
+      "git_blob_sha": "1959eabfc671ff362a346b33acfa0da0810694ec",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_wanger_face_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1770773,
+      "sha256": "1bb7db3f719ecabacda26d086723e9903b12ea91f10867d9bb220a65f04c8482",
+      "git_blob_sha": "ae2e49dbaae3eabcd3d70deff2eeb3a356800a29",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_aifei_face_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1970493,
+      "sha256": "e6942b80740be1109b4a7a3710d0754a46d44b4050c48f6ff844729c7b35a228",
+      "git_blob_sha": "819b7d05f606adcfc0565f9ec7b522299c42c659",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_xuanye_face_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1880172,
+      "sha256": "41fa1eccb7f305dd571439a3a7225dc1ca8347308593ef00bed8087f232d7354",
+      "git_blob_sha": "dde62b04e9ebf7522f0856271991339646802fc7",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_yin_face.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1917132,
+      "sha256": "fc529e91d8aa15570bc83e4cf54ba8989960089a36977cbd627cd218a77fd94a",
+      "git_blob_sha": "3f0c740acfce4e28b43926c154cd5a98e6effed1",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_tihun_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1794791,
+      "sha256": "efeaf40dde17e913ca07fb9ae18e4bf6e83f078335cbce1c10b770bb36982b07",
+      "git_blob_sha": "dc53bf652321c82f9ccdb7072bb6ef31ca9936bf",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_shibing_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2484130,
+      "sha256": "c8d0faf81ba93619f442677e2a32b35efd68234efaded8072b8695d997e1a098",
+      "git_blob_sha": "c2c1442cce5dccb8218132901dc37312b3d49552",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_cloud_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1692309,
+      "sha256": "583491f90bad62ddc7e8e7ba8fb5938cbe26aab64851c712c63dfbe1d86b2ea4",
+      "git_blob_sha": "405bb104792a7341913620348b7958320c3459b7",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_halberd_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1843567,
+      "sha256": "4ab957983b21944bc081e17581ca444c1dcae320b9eacc9885919ca6800d599c",
+      "git_blob_sha": "e6c5a37cc050d5efdfd78031708aebef1d41e409",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_shield_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2473403,
+      "sha256": "279e81f3aaf975766502ef97a564bd8dbf487503b9fea2060b629b882e9ef581",
+      "git_blob_sha": "09ce503137895c1567260eec286f05bb5f422288",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_soul_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2127684,
+      "sha256": "5a5d0217f2dcf5e54dc6c35ce0557106e559f2cb9692aadefd15c7fd28a71472",
+      "git_blob_sha": "716e89c8344cf5ee0a5d9e87905cec55f61b39a4",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_hall.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2306942,
+      "sha256": "19d4111a75bac9c573cce57fec42ae6a1c8a10ea591c6120257aaeb26e063f84",
+      "git_blob_sha": "6d78b18aecb4d210a8f9f8413824900e26ec4a37",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_han_hall.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2125512,
+      "sha256": "eb256a565da7255130f6d48fd4b885189af12a61e48c1eb36d53bedb3d3ee872",
+      "git_blob_sha": "6547fd5c1b6d3c140e27b1df9d0281211b44bd3a",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_nv.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2191588,
+      "sha256": "8db913be51f9cae5abd9e0591b79bb06facda12037fcae1293b5ef363a1220f4",
+      "git_blob_sha": "6d9dde2b0558b0e18bbaedd6b06fa0a2c4291894",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_palm.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2444415,
+      "sha256": "c5e22b93230fb4530c588033c94675f9e03f704a7ef10ff662a2140244f0f5d1",
+      "git_blob_sha": "7b970e17520379d43dac01519ade9b255d9dc40e",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_side.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2626151,
+      "sha256": "e0adf548501c69b05c61ec510358c029a32bf9a76ec0a380aeb1eada318f5e58",
+      "git_blob_sha": "ee7dd45e65d4533ef08c962ab091792f50b58883",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_han_side.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2323828,
+      "sha256": "9d4ce5671df5d15f7da248835ea2eb520da278e7f6690b4ef6de5fce1698c611",
+      "git_blob_sha": "88c37639bd6bd785008c68390f2d469e024c6fe6",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_toss.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2274894,
+      "sha256": "b2573a3597cf03950455bb01b190e9cbf385e198e74241aec16cbf506b70aded",
+      "git_blob_sha": "15e7739e3ccd022166832b38e30d92816d492014",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_in.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2440004,
+      "sha256": "cc02e478b48703dcfffece9539ef2945fcd8db09b4a2e556d91764a601e6d00d",
+      "git_blob_sha": "a858f458af859ae96fd9b33f3fa9b6c62607ce13",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_jin_in.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2287085,
+      "sha256": "47268fb44c97f1c27064aa333b12db43cae4eaab390396b4ac435423595a126f",
+      "git_blob_sha": "f158e4eda415ffa5798ca5f5b2489a79be36489a",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_han_in.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2196914,
+      "sha256": "ab3cd3fd24f9b934d36c3343c9f1f7b73a714a41beb8e26ab5824876e342a51e",
+      "git_blob_sha": "2ddd9318821b8ea8d93d982a665f9d4f5535c6b9",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_poke_v2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2161878,
+      "sha256": "c64c94630e17e6aac12c4af3b318f564411469406ce99af6f8c5b012367c96db",
+      "git_blob_sha": "e3da481aaaf6df84a5a0589ffc41982cb1d23584",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_jin_try.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2268575,
+      "sha256": "1c91172e9f8510a86621549679704e0edb2b2927d810438fd81dbc67cd9150bb",
+      "git_blob_sha": "9869eac8b48135acce24d2f19c071b0b31a3783c",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_bubble.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2003034,
+      "sha256": "a8af0c7643ab52378f20042473a0f56b7ea75d4be4c1bc65b0bb9c4c9e86b83e",
+      "git_blob_sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_waist.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2842229,
+      "sha256": "cdab9e0bec0ba1e450a301376b2d436266da7981440fe9588d80d7e264731d0b",
+      "git_blob_sha": "d727b89f8ac5bdb473a4b415d9fbcad41e39a857",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_dayan.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2237268,
+      "sha256": "0358763ad8872b375e8f0ab3d701d9726606ccc486ab4422cac84f01a2f0d74d",
+      "git_blob_sha": "4fb54581e8bcbcb2bace31a0888481dcccad3513",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_waist2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2815367,
+      "sha256": "0daa408d7d6cb9329168ebb2fda6bfbc0a5e204f2da3ffa4612725ad9f1adb71",
+      "git_blob_sha": "5cb96db64aa79872f8b1595bf667ad30dd7b24e4",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_beast_in.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2110450,
+      "sha256": "386a8c625b026badea361c0a09d71cad393073d4bc5d1f78ccc2361562b6c95f",
+      "git_blob_sha": "7aaaf0b3f58d831207d5cdf2e56d7c4a4f7b3ac7",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_up.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2024427,
+      "sha256": "854476dc2688e85b6d00b205026996c3ea105af29b2c9237ec3acf02ca92347b",
+      "git_blob_sha": "db2602803ad98d78505e4a58dc4f07aa514dd0ce",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_moon_far.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2734823,
+      "sha256": "b6af74a89bfdb1a3f549a04298d01b1f310c39d61c0acd101234076d89271771",
+      "git_blob_sha": "b113cb64f36fed4910f1d210d5d900f2f412f286",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_moon_wanger.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2466091,
+      "sha256": "dab2965ae4c6a6de561908979c7e1ae90a25ba244294c604019de81043ed45ae",
+      "git_blob_sha": "2fa5fa6bed76ba5b1c37ed8ac34ed992e1fbb24f",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_moon_dawn.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2704309,
+      "sha256": "31daa36d3c17f16495ef89385ccb2401ce51d009ae70f0c18d99432963bd2462",
+      "git_blob_sha": "4995e66c34399998f4d4873585f197330501928b",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_tomb.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2189191,
+      "sha256": "c47bb7ac179a96eb3c3788c6dab76743d46467d7153b09dfef2077161b65d016",
+      "git_blob_sha": "9a42e386438cf46b0b4cb20bc25f5d3c302b4a1f",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_wanger.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1949779,
+      "sha256": "b142f0c23abe3462e3e937ad23c41a2d8fc74557132658a23e7f37de031046db",
+      "git_blob_sha": "ded2c31fff71a0edaf48766f7ec03bbea8e72518",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_wanger2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2010927,
+      "sha256": "614d59da70cd2f09358a24fb1a45f417653edb84213711e8c96c94a7a93561f1",
+      "git_blob_sha": "9fee8d9b9dca5f579ced49d609dd5252c178f34c",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_lamp.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2360568,
+      "sha256": "cad51f2b9e339754396307aa3caa52b87bdfa2c188d6482ddeea3bf5d354d845",
+      "git_blob_sha": "e3ec0404a22a34702b57990904f074ef19159848",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_coffin_r.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2328702,
+      "sha256": "41172e887150d39e010bda5e737285aebd58f91bb8f730ebb731c49e84fab930",
+      "git_blob_sha": "29975a1ab795545d33dc50afd6c5e6b11a0934f9",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_tomb2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2114916,
+      "sha256": "1865bd7a5c3d4bbbfd9e870b55768245e3a34127af3b6a77a5d20381762d915a",
+      "git_blob_sha": "8e0b4113beb70047e808d94d8a89f76b5abba965",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_aifei.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2104216,
+      "sha256": "13c14f1f1495085a49594ea9324dee55512a277397897244800aa1cde105b58a",
+      "git_blob_sha": "e09d2006f52dc0ca3cacb4485c09544cda301e99",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_coffin_m2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2750392,
+      "sha256": "d1760089a83c0648f5762b755e98278d90a201d8ff122f9b1f5777d7d04067a6",
+      "git_blob_sha": "f86cfc4de853c0f189dc2f40de8a830baf3bbeea",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_lid.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2176411,
+      "sha256": "6bd479553caeb7023b51310842f2aea9ce678640044e7af4a0cf0d9401be546c",
+      "git_blob_sha": "fb13ffc6d50a78f1b90d4efbd84b9d0499b4afc1",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_jin_room.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2432634,
+      "sha256": "d099f77c9a5e6b0749cd73557f6c19125c370b779c820090fb1cb5c710e89136",
+      "git_blob_sha": "0354ec3177567a2eabbbded4d90631f6719e0655",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_window.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2226120,
+      "sha256": "a0845f1a13b62e7b6a4fe89828ece1f0944b065082c6c4a0b4888fdf971ffb18",
+      "git_blob_sha": "3cc88e27260c6bcf1190f89fda4687b3c3a599d6",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09t_wide.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1793506,
+      "sha256": "259b39820eda43ea7741a68d4dc4c94134f3515f37020d037ab96b6b0d4f5261",
+      "git_blob_sha": "4a4bf5cc27ff8f88fd9331cf01051cd6cba068bf",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_dodge.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1806206,
+      "sha256": "a6696a9d7f771d03b8e727b8c538efc72908e062a81ffa7a4e1a6f7a31503be8",
+      "git_blob_sha": "09aa82f77adc392f31c6866fd6613b210a3e27bf",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_eyes.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2347840,
+      "sha256": "910fd04ae49e6d0460d64839f18d545c6d0f6068d465bc7a8c1afa7f7b7e24b3",
+      "git_blob_sha": "1d31ddb8c1a76f7fc7d846e07f3bd2eb48b65eaa",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_front.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2092212,
+      "sha256": "b7cae7ef99a876001345a76c165141f842e248620cb487210f3942cea64d122c",
+      "git_blob_sha": "5d7b5349a9e512c4ed0aee85ef54285e8bb32b8b",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_edge.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1840457,
+      "sha256": "4115396209c0dd84d32500d08471c6d913483eafa2445a8baee1274aeb04728e",
+      "git_blob_sha": "8c5e3834e14bbe642652a10c74ddcd7bfd09b0be",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_clear.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1960544,
+      "sha256": "5864e64c6b232158e7e474d7cb1f106ce51123a801601bb7137d7daa7ccd8710",
+      "git_blob_sha": "9c3e9d2c4453334cf9ad8f6c59ef8633d3a8e57b",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_rush.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2217004,
+      "sha256": "56733c4aeb6877914db52ab121063b31f0251937505b669ed41780a782576fdb",
+      "git_blob_sha": "0d5f8e955cd8ba7096286fee7f1f47abf7145654",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_freeze.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2156634,
+      "sha256": "63ee90553731b665b6ff237d78326faea818a964faaac9def35c3d79089ee961",
+      "git_blob_sha": "1ca437d74443806d0f43e85f8c0a7d55b81368c8",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_pierce.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2828168,
+      "sha256": "9151b1b815d96c06cf3253a6b7a3fd1b1080dcc229b78a143f1dcdc95037a327",
+      "git_blob_sha": "d18a80f91a19706e1177937ba4b21dd98ed447ce",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_palm.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2045633,
+      "sha256": "b6c0228d27014e6ad3745394c84e9ba83b90c0072225be5b496504f54d4af5c8",
+      "git_blob_sha": "ae0e9eba6988a1f77db4e7317d264e08be95ed4b",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_soul.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2028391,
+      "sha256": "1a889bafe518f21d4b4a559f97bb970385d13ae2201506db37ea6ef6eff28033",
+      "git_blob_sha": "83aaea492d3b8cae885b1a7a9e0463852ddc79f2",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_jin_side.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2601950,
+      "sha256": "7e1c59ea9b27c2204201b91fe4769212f64737b08ccdaf0df1df18d861230f57",
+      "git_blob_sha": "1ef6d0c967741c62dbefe42ca158119f9c1a59cc",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_house.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2724494,
+      "sha256": "af1988292305c0e96df4ae9f7231e9fc4473c29f55c15ba06da7ebe265e01c70",
+      "git_blob_sha": "cd774ba350b6e3772fe1417955b1b366d41564eb",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_table.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2559245,
+      "sha256": "7415dc98103b6203e38df07806b26d613ca8ba70f8776bf5d7544ea29c3ead91",
+      "git_blob_sha": "bb59cb6f2bc9e19e23de715c126a26f9b4cf18d2",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_box.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2670297,
+      "sha256": "fd8cf954a43a5279b6a430061809d64f1bc694a854d4ea3868e2323480b1a526",
+      "git_blob_sha": "5dfe976c61230150039b98d1ef4ddccc11853b54",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_tube.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2029391,
+      "sha256": "7777e49d773e9357ccd4b6a3e360ddb126c4fb923aa25f7844e9637782e6f294",
+      "git_blob_sha": "51e08d3fdba66f54588124b2ab925a556bfeedec",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_story.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2387788,
+      "sha256": "c153c74c16c5f8c10a3b2f166fad6d1108a06f1ffebda5ee078944e6ba9da2e3",
+      "git_blob_sha": "06027c09228a894087a3409f1c3b179b8a876ed9",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_waste.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2512810,
+      "sha256": "96b36dd6788896cfd22bccc50fe9eb0468a1dcf51a3a20d07c1b85a0d542e62c",
+      "git_blob_sha": "39d6cd271f5af52599bbaf99324e05ccc5935c35",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_han_alone.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2425900,
+      "sha256": "d20bfc57ddaf7655862bb216092ba040f3f6d581d81a3323d536477dd7cd0f67",
+      "git_blob_sha": "c34e9c8802fb6602dd917c05dd48ebc683cbfd96",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_beast.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2146194,
+      "sha256": "bc36e326d83340579e1000df9fdbdc92e5de2567e433023a81b356be7ced50c0",
+      "git_blob_sha": "174a71b5923d140a5027d5da180a996207689e2a",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_f_hand.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2307916,
+      "sha256": "28e8738f69afa78e80e30f51d376cea10697e4981634966efde3bb603476a128",
+      "git_blob_sha": "40b999781c8580ef8365789940dcaaca77ba295c",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_f_wall.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2139406,
+      "sha256": "0719c363f6a0ba5c8bdf515e651736c76d77d27c2ba708a5cf1aed320325336d",
+      "git_blob_sha": "adda5246f2caae411f51c08d68f3a744079d7268",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_f_haze.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2252989,
+      "sha256": "73d6366a1f49590073d7218e82b74e517c959ce89c0c97dcb5db71e8dded2e6a",
+      "git_blob_sha": "11477d4124e837b8123207e5d635d34d3ff3516f",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_f_swallow.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2310763,
+      "sha256": "558d95fe1b39dad8eba45984ddfb2ad7d7bea9acb08cad28f7af316277c15eb3",
+      "git_blob_sha": "728a54fd6d5dbcfe75312f427fbbf356a55f4d16",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_moon_rows.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2772785,
+      "sha256": "cbe64e067968a46fe1c25e603a0924758013ce374e1deeef192f71d4a99425ce",
+      "git_blob_sha": "73fd86937211e62a876f4a2f0295d18b2e327386",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_moon_horde.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2495962,
+      "sha256": "fc3d9fc1a7e19893977b034b0bdafcee81ee2d679571f805d4b4b8055dd49a2f",
+      "git_blob_sha": "5bae0e5955c0b04caeebd8579d344244c0bb9a13",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_moon_door.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2786645,
+      "sha256": "79b7721cb86f7af48376848658f1ce38e2668dcb368dd075ded7e7a40a2a6d24",
+      "git_blob_sha": "1017619e26ca4771ba399e286d048078f770d2e2",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_coffin_l.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2238047,
+      "sha256": "086c50a463c2362b138b21efb873fb3636292f206a59a82b221350b0f18df41b",
+      "git_blob_sha": "25e31f2ff49888dbb6fdc73de65a4f9354e1202d",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_coffin_m.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2379404,
+      "sha256": "d59fad24a0d4fff090566e1b611dccce9119b00678d1c786de97f268b8109ffb",
+      "git_blob_sha": "069ae470aa75cb3ab971c5c3789a8c29cd8fd28d",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09_eyes.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2283267,
+      "sha256": "fe4cf7438ee092830df48396e48afd5714b935f7f61644f80df42b4b0e792aff",
+      "git_blob_sha": "a48625ece03b7441a961d722f7b292e5a2672269",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09_summit.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 3199641,
+      "sha256": "2a6d912d804018759394557a75785804d3b6e31f28627800f50a3dda19d7f049",
+      "git_blob_sha": "0e93c4dd66a77ef74ff440f4de8f80612321968c",
+      "reused_from_unchanged_script": true
+    },
+    {
+      "name": "djr2_e09t_han_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2056951,
+      "sha256": "429745dfd308433b8ce635ce17a2b0c67ce78c0859b9c2e4fdc496ca71dc3a04",
+      "git_blob_sha": "3f36f975400bf4dfaef90a957b0447728bb230c1",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_halberd_out.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1780354,
+      "sha256": "b729cd0901ee3c5972be4eae52ab67d0641250755017f3facbba5a873725cc2c",
+      "git_blob_sha": "358a6b440cb328c421eba9a31278e518a0b61899",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_dodge_wide.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 1825729,
+      "sha256": "c22e44fdee992fc3e08673e81d3034eb02c16fbec1b03f992d7bcfcc3a86f24a",
+      "git_blob_sha": "736c40fa8e8ac33fc46d06d4bf819b91862787ff",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_wings.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2392981,
+      "sha256": "2829ee73b3ae1a4e7232a2cda66534db9c7180e4df2618f48f309dd25c9eb7f0",
+      "git_blob_sha": "c3e1f2753ec38ff9698b00dbba4509584f020db5",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_pov.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1875952,
+      "sha256": "752733ca0a491af615ff96839c606840b248be34becb57805273815c5f13ca48",
+      "git_blob_sha": "3dfac45c755b50e395d7a5c0cce383da4927e998",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_say.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2320383,
+      "sha256": "a756fa1861c3ef1d17e419fa30a4554fbeb1035dde9010c35896a9bd21f508d0",
+      "git_blob_sha": "d783a5c1a63739d7896e2fddd30dcb0e93c1153f",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_bag.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2060337,
+      "sha256": "2c89cca4d0844efb9b410b96937a5a21bd6c73ef6437bcec46177f625e5370f3",
+      "git_blob_sha": "7420e1039b9becfd26f82768359af22175422a29",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_armor.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2116528,
+      "sha256": "15809e0b54a04279caf2cacac201f2b1541184c776fd2598cbf680fd786f37b5",
+      "git_blob_sha": "56bfa9f629c4185af8061f5c445330b44d915bf8",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_reach.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2215741,
+      "sha256": "0b1857476f4373c2ca4054a14ea314331be6c365724dc4791ad26817eac944d9",
+      "git_blob_sha": "cca156ad6e08102aeacbc74cf08fb79b03707a70",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_god.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2099285,
+      "sha256": "629d30b785ddd282bf3fdc4fc504b64d9d70c0178d3e8d1d42b62d8311a79c4f",
+      "git_blob_sha": "9d705b394c79eceb76d5b5829731fa222c996636",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_shock.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2417216,
+      "sha256": "1657e8858b7a2f0f88b5d6c2d211101660b15206b13144276c96cd179c2ccd92",
+      "git_blob_sha": "4bd0bfe606229b339f0292d2f85d0a0bbc26f5c3",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_cast.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2139273,
+      "sha256": "c6d494870ec57b11c5e59623ccc8d7f21b64f7dbaf941aabf6cb7f08174c116d",
+      "git_blob_sha": "594ec10980f2be0927b836850dd0cbd2f1086d99",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_wall.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2466734,
+      "sha256": "c885ad78b7a808a657b8b7fdedbd07fa3bf73d7456dce7348d37b4faeff531c4",
+      "git_blob_sha": "94891a077b292014e8c42c8a5b2188e6ff63d804",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_say.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2721745,
+      "sha256": "957b679293b5261c84ca6b7bc55c9929de412139f0a0e36f2866ba6ad6da4be3",
+      "git_blob_sha": "3a6c42ad4db94e6b9a61431f23cec3fe8dca2291",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_cut.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 1971955,
+      "sha256": "99d98e1409cc9318b99b2a3f499a42601cb4701dbb9557f98e6a3c5dcae23173",
+      "git_blob_sha": "43db0b27deeed27e3ca9372f2ae10759efde3119",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_yin_say2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2097820,
+      "sha256": "d0664cf7c20452cb767a960594c85a03656f5f634b6ad8e20e57c3db61c05b49",
+      "git_blob_sha": "efa5f95138ac0905a86e900b2e4c4c91c4f2948b",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_net.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2323537,
+      "sha256": "1c967b468fc67ee54c923380121aa2288cea5a40184a2415213375c1acc7c970",
+      "git_blob_sha": "7c72309c6ff52c7369180124e8e7daf1841eb627",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_han_fist.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2301051,
+      "sha256": "44b2ab27ee24ea06b096a0834351d15b94fad9c7dc82cb055577dd272b48a0b5",
+      "git_blob_sha": "28c2cc3e4a5613867ad8531d0305f6e781e7c8c5",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_burst.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2053650,
+      "sha256": "e468eab94b0d89f56433c487a2821fad73a6e5b3b28ca71e959628d5096b1b9a",
+      "git_blob_sha": "6a9b61be947abe0442d25ecde60ce2d7d78c8bdd",
+      "reused_from_unchanged_script": false
+    },
+    {
+      "name": "djr2_e09t_end.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2249021,
+      "sha256": "47b9af7bbd966d43c2420ba212f869fd95244a3dcfb45b058f4e4ce6875e5f20",
+      "git_blob_sha": "ca203aaaafc3bed204ac9f618b4c142dc073ed7c",
+      "reused_from_unchanged_script": false
+    }
+  ]
+}
