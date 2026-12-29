@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 49,
+  "completed_scene_count": 50,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -728,6 +728,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_遁01_一点光拖短尾.jpg"
       ],
       "quality_check": "韩立后脑及肩在左下，米粒绿光向上、短尾在下，屋顶下空气清楚，无提前画出波纹。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f5de87f8525279b3412db2365fa2022e4402e69e"
+    },
+    "djr2_e09_f_haze.png": {
+      "sha": "11477d4124e837b8123207e5d635d34d3ff3516f",
+      "sha256": "73d6366a1f49590073d7218e82b74e517c959ce89c0c97dcb5db71e8dded2e6a",
+      "bytes": 2252989,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-58f9f5fc-1bbd-468f-a68e-65a84982b86d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/samples/djr2_tihun_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_up.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_青03_光网漏斗.jpg"
+      ],
+      "quality_check": "桌面低处正对气泡，啼魂仰头鼻喷巨大黄霞漏斗，占上方两三分之一；绿光下落尾在上，尚未入霞。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
