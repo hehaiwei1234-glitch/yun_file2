@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 51,
+  "completed_scene_count": 52,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -757,6 +757,21 @@
         "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_beast_in.png"
       ],
       "quality_check": "啼魂宏观近脸仰鼻，黄霞由上入鼻，绿粒尚距鼻孔一小段；沿用黄绿毛蓝口鼻。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5e7a50be7789e181c0248d04f1b89261759075a7"
+    },
+    "djr2_e09t_wide.png": {
+      "sha": "4a4bf5cc27ff8f88fd9331cf01051cd6cba068bf",
+      "sha256": "259b39820eda43ea7741a68d4dc4c94134f3515f37020d037ab96b6b0d4f5261",
+      "bytes": 1793506,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2b6ade03-48d4-4d37-99a5-98a9c7e2c354.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_yin_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
+      ],
+      "quality_check": "黄沙高空极远景，韩立小人影在左，巨大黑云与云内微小殷老魔在右，脚下空。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
