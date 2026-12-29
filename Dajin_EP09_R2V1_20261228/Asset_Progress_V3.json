@@ -30,6 +30,19 @@
       "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
       "status": "generated_checked",
       "user_approved": false,
+      "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
+      "commit": "dcae6e707771075a26f54bf9b9aaf57e793cb0e3"
+    },
+    "djr2_xuanye_face_v2.png": {
+      "sha": "dde62b04e9ebf7522f0856271991339646802fc7",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-2e8c1e3f-6be3-4d05-b847-a60c8664ca3e.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-2075f67b-6451-4b12-a99c-a98a4e0f3862.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已逐图检查：本人独立面孔或物件造型、上古服饰、无旧尸王脸模；夜色与黄沙按V3场景。",
+      "status": "generated_checked",
+      "user_approved": false,
       "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff"
     }
   }
