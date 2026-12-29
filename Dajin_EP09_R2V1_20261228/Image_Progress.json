@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 75,
+  "completed_scene_count": 76,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -1124,6 +1124,22 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/refs/s04-violet-crop.png"
       ],
       "quality_check": "殷老魔正面、左肩黄符破袖；韩立紧贴背后，仅露半脸一肩，右掌紫焰尚差一寸未触。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "cdbc5c772a1fefe62bf537a06d8d4cadf76dc46c"
+    },
+    "djr2_e09t_han_fist.png": {
+      "sha": "28c2cc3e4a5613867ad8531d0305f6e781e7c8c5",
+      "sha256": "44b2ab27ee24ea06b096a0834351d15b94fad9c7dc82cb055577dd272b48a0b5",
+      "bytes": 2301051,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-7319ab49-c3a6-46a2-baa0-41d5186375b0.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s03-lightning-crop.png"
+      ],
+      "quality_check": "韩立胸上朝右看右上，右手五指张开尚未握拳，肩上金弧翅根。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
