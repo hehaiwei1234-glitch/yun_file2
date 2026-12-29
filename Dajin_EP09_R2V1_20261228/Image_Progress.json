@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 30,
+  "completed_scene_count": 31,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -455,6 +455,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：木屋客房，金元半身朝左，手掂两块浅绿灵石、得意眯眼；身后纸窗冷日光，尚未起灰火。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f99ec180b721d87998edf4bddafbe0427e40c9f4"
+    },
+    "djr2_e09_story.png": {
+      "sha": "06027c09228a894087a3409f1c3b179b8a876ed9",
+      "sha256": "c153c74c16c5f8c10a3b2f166fad6d1108a06f1ffebda5ee078944e6ba9da2e3",
+      "bytes": 2387788,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3b804d06-eac6-4146-af58-ca136766a83e.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f7b217b5-6cdc-4388-a813-43a1c15e87eb.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：回忆主墓室只有一口巨大主棺，棺盖上单一小金光；法器材料陪葬物，无玉盒或人物。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
