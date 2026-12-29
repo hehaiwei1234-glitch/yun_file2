@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 29,
+  "completed_scene_count": 30,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -441,6 +441,20 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-9ab9e3e0-c4fe-42e4-9b7e-cffea0fbfb9c.png"
       ],
       "quality_check": "已看修正版：爱妃在右侧开棺内坐起，脸和肩三分之四朝左，目光朝中棺；只见本人，暗绿灯光半明半暗。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "bfc610a9ca84e54c3618dd4b39980aa13e824779"
+    },
+    "djr2_e09_jin_room.png": {
+      "sha": "0354ec3177567a2eabbbded4d90631f6719e0655",
+      "sha256": "d099f77c9a5e6b0749cd73557f6c19125c370b779c820090fb1cb5c710e89136",
+      "bytes": 2432634,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-08224d2c-0a9a-4cf8-ad42-a0ff45930a62.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/jin.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：木屋客房，金元半身朝左，手掂两块浅绿灵石、得意眯眼；身后纸窗冷日光，尚未起灰火。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
