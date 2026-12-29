@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 46,
+  "completed_scene_count": 47,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -683,6 +683,21 @@
         "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png"
       ],
       "quality_check": "新版尸相，左棺腰上朝右，棺盖斜立在右侧地面尚未飞回。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "cd2a04ec44f30cd3cb714025376c3aa9e2d14dd2"
+    },
+    "djr2_e09_poke_v2.png": {
+      "sha": "e3da481aaaf6df84a5a0589ffc41982cb1d23584",
+      "sha256": "c64c94630e17e6aac12c4af3b318f564411469406ce99af6f8c5b012367c96db",
+      "bytes": 2161878,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9b6545b4-0919-4ad4-8d2a-91c07c976d23.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_bubble.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_青01_指尖青光.jpg"
+      ],
+      "quality_check": "指尖青绿光球约金球半径比例的一半直径，与拳头大金球尚留间隙，单一韩立。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
