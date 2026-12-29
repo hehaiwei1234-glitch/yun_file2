@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 66,
+  "completed_scene_count": 67,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -982,6 +982,23 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_shield_look.png"
       ],
       "quality_check": "殷老魔朝左，手伸腰间袋，身前古盾已恢复大尺寸，无光墙冰封。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "08dde01b560e77c5272668dce7d9f45532e77f05"
+    },
+    "djr2_e09t_han_god.png": {
+      "sha": "9d705b394c79eceb76d5b5829731fa222c996636",
+      "sha256": "629d30b785ddd282bf3fdc4fc504b64d9d70c0178d3e8d1d42b62d8311a79c4f",
+      "bytes": 2099285,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-c004c949-ea1d-4033-b13e-b741fa2d87bc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s03-lightning-crop.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/参考_雷01_头顶聚雷.jpg"
+      ],
+      "quality_check": "正前低处全身悬空，巨大金色分叉雷弧充满上半幅，实体羽翅与黑雾墙。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
