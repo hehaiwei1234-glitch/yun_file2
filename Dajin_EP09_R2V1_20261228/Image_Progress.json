@@ -3,6 +3,13 @@
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
   "completed_scene_count": 38,
+  "held_scene_keys": [
+    "djr2_e09_wanger",
+    "djr2_e09_wanger2",
+    "djr2_e09_tomb2",
+    "djr2_e09_lid",
+    "djr2_e09_eyes"
+  ],
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -569,7 +576,8 @@
       ],
       "quality_check": "已看成图：同一木屋纸窗前空无人物，两块浅绿灵石落地，一缕青烟升起，窗纸仍完整，魂光未提前冲出。",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "13297d20e220a4f010d904d1aa50e6d368efea98"
     }
   }
 }
