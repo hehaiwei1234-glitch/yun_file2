@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 36,
+  "completed_scene_count": 37,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -537,6 +537,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "新版瘦削尸相；左棺内胸上低角度，朝右，拳压胸口，红眼黑气。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "70e816268c50a3673109f8ee39ec2cda95aaa9a5"
+    },
+    "djr2_e09_aifei.png": {
+      "sha": "e09d2006f52dc0ca3cacb4485c09544cda301e99",
+      "sha256": "13c14f1f1495085a49594ea9324dee55512a277397897244800aa1cde105b58a",
+      "bytes": 2104216,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f7a5502a-2d89-4aeb-8a59-436b36746343.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_aifei_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "新版尸妃，右侧小棺坐起，腰上朝左，绿光仅半脸；中间大棺闭合。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
