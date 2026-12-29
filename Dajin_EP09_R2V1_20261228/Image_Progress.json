@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 32,
+  "completed_scene_count": 33,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -483,6 +483,19 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "已看修正版：高空俯拍雪原，无地平线；中央小歪石，四周雪山，荒野空无人。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "82bc91fd93cbc894a2b8f6d0f75e1c2843db909c"
+    },
+    "djr2_e09_summit.png": {
+      "sha": "0e93c4dd66a77ef74ff440f4de8f80612321968c",
+      "sha256": "2a6d912d804018759394557a75785804d3b6e31f28627800f50a3dda19d7f049",
+      "bytes": 3199641,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-af895cee-c185-4157-b17d-682deeda22bc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "已看成图：高空俯瞰雪峰殿阁与小人群广场；小光从右侧木楼窗户向远处雪峰飞出。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
