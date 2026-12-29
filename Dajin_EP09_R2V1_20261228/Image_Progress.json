@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 53,
+  "completed_scene_count": 54,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -786,6 +786,21 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
       ],
       "quality_check": "韩立胸上朝右、皱眉，手垂身侧，无提前翅膀或施法。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "0a4c097df1d4960b575bc585270ad8a79a2d5e74"
+    },
+    "djr2_e09t_eyes.png": {
+      "sha": "1d31ddb8c1a76f7fc7d846e07f3bd2eb48b65eaa",
+      "sha256": "910fd04ae49e6d0460d64839f18d545c6d0f6068d465bc7a8c1afa7f7b7e24b3",
+      "bytes": 2347840,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-14ea978e-0eee-4f0f-8e28-bb616f421ecc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/refs/s06-wings-crop.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
+      ],
+      "quality_check": "胸上朝右，两指并于眉前，初始未亮蓝瞳环，身后仅翅根。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
