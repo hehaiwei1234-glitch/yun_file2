@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "4a68401f51d8cc0244c62a35062d7a0fb1420d65",
   "required_scene_count": 43,
-  "completed_scene_count": 37,
+  "completed_scene_count": 38,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -554,6 +554,20 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已看成图：俯拍中棺闭合古纹棺盖、灰尘和棺缝黑气；炫烨王未出镜。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "aa2a8a44370a1c24ec1977504c6e684563ff4ca7"
+    },
+    "djr2_e09_window.png": {
+      "sha": "3cc88e27260c6bcf1190f89fda4687b3c3a599d6",
+      "sha256": "a0845f1a13b62e7b6a4fe89828ece1f0944b065082c6c4a0b4888fdf971ffb18",
+      "bytes": 2226120,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-0dacc3e6-5612-4ce7-83b1-3e620a7e7a39.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-08224d2c-0a9a-4cf8-ad42-a0ff45930a62.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已看成图：同一木屋纸窗前空无人物，两块浅绿灵石落地，一缕青烟升起，窗纸仍完整，魂光未提前冲出。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
