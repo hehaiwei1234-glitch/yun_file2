@@ -2,7 +2,7 @@
   "episode": 9,
   "script_sha": "c008cd3979794a03cb21522b57fb8194130a90ff",
   "required_scene_count": 83,
-  "completed_scene_count": 52,
+  "completed_scene_count": 53,
   "files": {
     "djr2_e09_bubble.png": {
       "sha": "61210f749a679a987f6554fa3b5e9e3776b123a2",
@@ -772,6 +772,20 @@
         "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
       ],
       "quality_check": "黄沙高空极远景，韩立小人影在左，巨大黑云与云内微小殷老魔在右，脚下空。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "7aba9ac01333ae479f9d3815f945eef7467cf345"
+    },
+    "djr2_e09t_han_look.png": {
+      "sha": "3f36f975400bf4dfaef90a957b0447728bb230c1",
+      "sha256": "429745dfd308433b8ce635ce17a2b0c67ce78c0859b9c2e4fdc496ca71dc3a04",
+      "bytes": 2056951,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-98286d58-11de-4b2e-a9be-cab22bdacf77.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/looks/djr2_e09t_cloud_look.png"
+      ],
+      "quality_check": "韩立胸上朝右、皱眉，手垂身侧，无提前翅膀或施法。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
