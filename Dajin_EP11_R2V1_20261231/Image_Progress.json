@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 76,
+  "completed_png_count": 77,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -589,6 +589,19 @@
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_blood.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_sandE3.png": {
+      "bytes": 1701850,
+      "sha256": "b2cf8b8d19761e39c34e0baa60eb4a41df6c03ee6f772e6cd7d986512a3c88c3",
+      "blob_sha": "a2e1b6321231d2436da61454706a224a05174a03",
+      "width": 1672,
+      "height": 941,
+      "qc": "Replacement visually checked: high-angle empty aerial sand-fog void, distant snow ridges below, zero humans/gourds/creatures/weapons. Supersedes rejected unuploaded plate with a rider.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE3.png",
+      "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
