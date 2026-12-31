@@ -4,40 +4,8 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 37,
+  "completed_png_count": 14,
   "files": {
-    "dj_shoumen_face.png": {
-      "sha": "0224942113ea628b32323af09c543aa6f714cbda",
-      "sha256": "b60aef903d9a4da56599d1aa549b19f9b898f9bacca33031430a3fc24fe75d6e",
-      "bytes": 1891479,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-58c35fc2-71fc-4cb2-b4c9-3f1ebee80eaa.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "b631f4f583a28dbdbaf9f5e525de28c80da76db1"
-    },
-    "dj_paimai_face.png": {
-      "sha": "1bbdfaa05ba449c0e890d3ca7f9a3f1cc22088bf",
-      "sha256": "cca3c1098247ae1d9dd7bbbfe6e8471fa348874cbdcd65c30f37f61f0275429b",
-      "bytes": 1874945,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "4eb4753a238fc2889988ff4fd68afa7f2ae3c9b3"
-    },
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
       "sha256": "fb51f86ecf507c45ed6cc0cdde8f5fb0a404e4f27dc64aaf0fab270315c97179",
@@ -53,38 +21,6 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "f5b34ed13cb07e2f1c5d1512780db68a642fb3b5"
-    },
-    "dj_tuding_face.png": {
-      "sha": "85a69a136770e752cdcb1a805267fb36ca2ab079",
-      "sha256": "a65704c1dad72cfd61e2a496c4820133d3f6222fac36a6c41bb5d138d6ce6c23",
-      "bytes": 2127056,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "d293f1457edf73e38ac2bca6e774ff010fc230cc"
-    },
-    "dj_kongdou_face.png": {
-      "sha": "d879208cffe4320c169052f1d41ecbc5160b0f68",
-      "sha256": "a278722653b98bc547069c2f5ab55e1c5c0494f68de4bdc96259c70409ae5017",
-      "bytes": 2167031,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-eb7a132b-17fe-46d7-abaa-072300af582f.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Independent face compared against current board: correct age, facial proportions, hair and required robe.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "0a990d512ed1f42cf1a610dd12f17c7b7d09d927"
     },
     "dj_kezhan_face.png": {
       "sha": "6897aea99f592740f293bea1a34ac3f062cefee3",
@@ -148,123 +84,8 @@
       ],
       "quality_check": "V3圆形阶梯席位围中央圆台，韩立背竹筒于下方过道、拍卖师中央举玉盒；输入室内原图，低饱和深青灰阴影、小火苗与中央冷光，已检查无教堂式布局。",
       "model": "image_gen",
-      "status": "uploaded_checked"
-    },
-    "djr2_e10_box.png": {
-      "sha": "83aa083f73c3634f9cc6cf3f4d079f8a0d28ded9",
-      "sha256": "486593b07b0128dcba2b5c7a61de76be99ba38e83ec615509825eb92a4f62ca7",
-      "bytes": 1930897,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Exactly3 matching thumb-sized red crystals in open jade box on platform; middle deeper red core, soft red haze; no people foreground, softly bright hall.",
-      "model": "image_gen",
       "status": "uploaded_checked",
-      "commit": "3ec16c083aa81d86d5d05c36e58f7c38382c8919"
-    },
-    "djr2_e10_door_v2.png": {
-      "sha": "b61c5384f5b5dae1583a25cd7167f393ecc95354",
-      "sha256": "0357326207529fb753b49eb5f3475d6409c26e282afcf095b93fe3d1106a75ab",
-      "bytes": 2380816,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f92f05c1-101e-4e5d-a6f9-69f0b2256783.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-6d72d000-f4e2-42a1-bcce-2c22ba473755.png"
-      ],
-      "quality_check": "Corrected and rechecked exactly3 separate spirit stones on Han's palm; Han left facingright, guard right facingleft, palm-sized silver243 jade disk, long corridor with milky spirit wall; bright summit afternoon.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "b0733ce6a4e980d26054ac7df31aaf7726f332cd"
-    },
-    "djr2_e10_tube.png": {
-      "sha": "abda9b8a30864903f353d3df30050d2b525abc8f",
-      "sha256": "be12e6a530119b06cb4bf6eeaaf85abde6613306db97c78fb5b37882f21a001c",
-      "bytes": 2026273,
-      "width": 1671,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e464a4ce-99ff-44f3-850b-851f417d91ba.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-96eeb701-7740-49d1-9edb-8e5b71e2102a.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
-        "/tmp/ep10-plate-ref.png"
-      ],
-      "quality_check": "Compared to exactEP06 prop: closed bamboo end caps, weathered honey-brown cylinder and tied cord, horizontal on white-jade table corner. Palm-sized243 disk cloud rim matches entrance; bright soft indoor light.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "8a34d0db4eceb7faba70faf5176baa1638f66a1b"
-    },
-    "djr2_e10_touch.png": {
-      "sha": "54651563f007f9046accfae2212b0a722bb76b68",
-      "sha256": "b3eb6c96f4c4f459d4209da805ca86db4beab3f19d3849d5e9aaa375134872d2",
-      "bytes": 2243455,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-6f4dca41-7f98-4f76-9bf4-957c5be851ca.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
-        "/tmp/ep10-plate-ref.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Han waist-up seated3/4right, looks DOWN at fingers flat on white-jade tabletop; horizontal closed bamboo tube and243 disk at corner; bright warm-white hall.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "d52bfe411c546c4e61aaacf5f87aedb68388fd48"
-    },
-    "djr2_e10_lv.png": {
-      "sha": "aeb5d6f6408a0701adf72582ce1d8da692b8b364",
-      "sha256": "9219d32f8a38ae0b4505d43dc568454152d82ace84c26a902eae02327b188dbb",
-      "bytes": 2306760,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8d841496-0ffc-4cae-8f96-346c9e4d39c6.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Younger green cousin only, round cheeks and two loop buns retained; curious head tilt, gazeLEFT; chest-up seated, bright jade hall.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "6547cdf24cf9a25700bcc5aee830ab773fe9491c"
-    },
-    "djr2_e10_han_seat.png": {
-      "sha": "dfe2deca24b0d92db99352122365b1d438b4a9c8",
-      "sha256": "529978730060328a5433559122c7ee7a3bc82aedc7c60927b77dbe49fc35adac",
-      "bytes": 2175808,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8941d836-e61d-41c5-a2b9-4a1fd9ac80e6.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Han scholar identity retained, single chest-up seated figure3/4RIGHT, calm gazeRIGHT; no premature raised disk or crystal.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "dbafa2462f3405c113c07d1c5465a9408a8b13c2"
-    },
-    "djr2_e10_han_wait.png": {
-      "sha": "736f94f26b4f53f5afb9824b6c70c3a2bb54c79a",
-      "sha256": "089f03db84ef58ce34872671008481a7c62f9a7db84b23d080b836a1d3830f4e",
-      "bytes": 2481376,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f3186b3c-2de9-420c-a699-cc2c692998bd.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Han alone3/4RIGHT by low tea table, looks toward RIGHT curtained door; private side room WARM YELLOW lamps, distinct from bright main hall.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "9da8660e4a87146e3d2ce75bd5361bfa43131a74"
+      "commit": "7dfd417f6861b8a595c531ae42b03105a703ffca"
     },
     "djr2_e10_plate_v2.png": {
       "sha": "207179d320948e94d14c0a8b094d1dd9a182ac17",
@@ -283,198 +104,6 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "c3aafe1930a2979367065a5f6d9e25a8bd84d437"
-    },
-    "djr2_e10_auct.png": {
-      "sha": "11b58e29a86c6c54b4b8a422bb1d13ebec1e8214",
-      "sha256": "d28359391a4549721d06a8d59594c860b87f70f1f87262be03ac414923a37493",
-      "bytes": 2325041,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-76e5f287-e913-43ee-a07d-18e3b7eab9b2.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Navy mustached auctioneer alone chest-up, nose/gazeLEFT, one hand supports open jade box with exactly3 tiny red crystals and other hand raised; bright soft hall.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "96967d05da7f142731b0acbeb023082c45324dd3"
-    },
-    "djr2_e10_seat.png": {
-      "sha": "66947cd1395ac854d2deacdf25b9d842556b59f8",
-      "sha256": "eadaba39bc332911450c1d03ff74023bbc9baa3b9e55814f2b2feb584e55785d",
-      "bytes": 2359021,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-cdf24067-deb4-4bcf-a721-e19a2a43ae7d.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Three named people only: HanLEFT at own table, green cousin nearest him at adjacentRIGHT table and yellow cousin fartherRIGHT; green head/gazeLEFT curious. Two female identities and hairstyles retained.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "4b0fd4454d5f70b7ca8714520cc0a380136c529b"
-    },
-    "djr2_e10_seat2.png": {
-      "sha": "a9858c7f331c5ffe1e0b16d3e921c92caff6fa22",
-      "sha256": "d303c83c16c20cf1eaf140c37dff3212bba7888bf7a9219f68ec033d5861c63c",
-      "bytes": 2490603,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e12a75f9-1954-4915-bf62-7614b82cd3a8.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png",
-        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png"
-      ],
-      "quality_check": "Same seating and two tables; HanLEFT holds1 tiny red crystal, green cousin leans to inspect it, yellow cousin behind atRIGHT; correct3 identities and bright jade hall.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "0537f189dd0bf11bcc2ab3f536dd04822c1e5ba2"
-    },
-    "djr2_e10_han_side.png": {
-      "sha": "47039ae63c674a380eeaa88457f8911b1c712699",
-      "sha256": "68c98c402cd048499d4981ebf5fccc9104b14a195b709fe756880174bc21974c",
-      "bytes": 2238746,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-d0180a31-d64c-47e4-bf55-783b24f493b9.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Han alone in warm private side room holds1 THUMB-SIZED red crystal at eye height and studies it; scholar face, robe and natural warm skin checked.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "2d14395e2a384519168712a9b763589498c0a8b9"
-    },
-    "djr2_e10_bald_empty.png": {
-      "sha": "3393f3d1f75558181aed529fad14df7a5565a661",
-      "sha256": "1776c9a95cf2d3155d79e2bdf6195672732ee0091f3bae5e05fcc4b98a89d300",
-      "bytes": 2116670,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-1f15b449-e547-4913-8a06-e0a4fab6aca3.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Bald round-faced clerk alone3/4LEFT, both hands hold open EMPTY matching jade box; no crystals inside; warm-yellow side-room lamps.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "3c9c241e4b63ae717ea2a81bb96dfa4110c281cc"
-    },
-    "djr2_e10_bald.png": {
-      "sha": "d5ede91cac90f96248d8f7ae28a2863b696e89cb",
-      "sha256": "cfe721504d1f8b3769d651fdb166398bc8f6b897bc733cfcd5bca0246382a3ab",
-      "bytes": 2218335,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-54067a90-30a1-4f7d-a3e0-eafa54f94312.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Bald clerk3/4LEFT extends open matching jade box with exactly3 thumb-sized red crystals in both hands towardLEFT; warm private room.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "6235fe0a03762e83d808f3e7dee2d8da1b83fc5b"
-    },
-    "djr2_e10_side2.png": {
-      "sha": "d5f88c48796a65b3205128cc4e44bea1188acfc6",
-      "sha256": "c893d9e54f2bd45ae032713b897159a7c1dafead83572b4603c8beb8a756b403",
-      "bytes": 2285356,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-87623e45-9319-4b62-951b-184bd4181c96.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "HanLEFT holds exactly3 matching red crystals on open palm; clerkRIGHT holds matching box OPEN and EMPTY; one-step low-table conversation, warm lamplight.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "9fbcc418031e99df89f3ba5b5672bf83ad0034ea"
-    },
-    "djr2_e10_han_side2.png": {
-      "sha": "47b5645786d3ee74fd66d77468e34327a783bc7b",
-      "sha256": "b6bfcde7f3824f169990b7d80d34d5771147440912cc4879a08e39ebabd2a414",
-      "bytes": 2110502,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f1b62003-13db-4927-9010-6f739fa29269.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "Han alone3/4RIGHT eyesRIGHT, three small matching red crystals in half-open palm; warm side-room lighting and fixed scholar identity retained.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "e88eccbe0b5ab4da35c64b2246dae1843ef530a8"
-    },
-    "djr2_e10_huang_v2.png": {
-      "sha": "d82198b414724c3acfa07114a8af3ea565382425",
-      "sha256": "fdaeb72d510949706f6068c55b42df129007736e1a90ce0c4f88b0e76ac9c756",
-      "bytes": 2095865,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f113d5f3-bbfb-4e9d-bb98-8c92c6dd8cfc.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-baaa678c-68bf-475b-a0c1-c64b12e53438.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png"
-      ],
-      "quality_check": "Orientation corrected and rechecked: yellow cousin's head AND torso three-quarterLEFT, nose/eyesLEFT, apologetic, folded hands; onejade-pinbun and distinct longer oval face retained.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "a6fe30cef69f4536453a88622fff88ff5495e901"
-    },
-    "djr2_e10_bid_v2.png": {
-      "sha": "9f1c7694ae0159624e27c4fc6be6948676579305",
-      "sha256": "133bcfd1e86c0ff0ba54722aec8d58cbb9639ff93fd0111ab0082281e69d432f",
-      "bytes": 2115312,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9a2d95bf-f387-4423-a236-a91b1ef66a9a.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/generated_images/exec-3cdb51f9-4d21-436d-9d87-fa5ef2ce5466.png"
-      ],
-      "quality_check": "Disk height corrected to SHOULDER-level, correct silver243/cloud rim and palm size; Han seated3/4RIGHT looksUPPERRIGHT at auctionstage.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "534bf9a4b403696e9dc743cc630278b52eb4d2eb"
-    },
-    "djr2_e10_lane.png": {
-      "sha": "2797bf598c6ef45f7f967d9c011420b12d7d44ae",
-      "sha256": "3afce3f78f11500c55b6cd98e83c38082478ef8afd725c30b6d2bc23216d8e85",
-      "bytes": 2729848,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a5f9bafd-61c3-41f5-8eb1-42bf1c2e0a45.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-eb7a132b-17fe-46d7-abaa-072300af582f.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
-      ],
-      "quality_check": "Wide establishing scene: HanLEFT with exact capped bamboo diagonally onBACK approaches KongRIGHT at2-storey timber loft doorway,7-8steps apart; cold grey snowy daylight.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "679575f946ef70b3f54d32a06fae30547ae0e87b"
     },
     "djr2_e10_town.png": {
       "sha": "31feaf87b97c70caa2aaa5b7c5de8b663a72d1c5",
@@ -539,24 +168,6 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "a8369ecac3d16aaaff4b8130801025f9b3a6224b"
-    },
-    "djr2_e10_side_leave.png": {
-      "sha": "bc9f3c28926888ff71e16d2053ce66784b9d4e79",
-      "sha256": "0b5880245f4c55ff310b554a5b4f3af49defba0ac85c4499eda19949670ac5e7",
-      "bytes": 2162890,
-      "width": 1672,
-      "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-cfc6a411-e53c-4755-9370-bbd26168f364.png",
-      "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
-      ],
-      "quality_check": "HanLEFT standing departsLEFT through hall door with back visible; clerkRIGHT seated with EMPTY open matching jadebox watching him,3steps apart; warm lamps.",
-      "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "0efee7b33b9c2991c0ad1df926aea74448686980"
     },
     "djr2_e10_range.png": {
       "sha": "57aeec7e63fa30411d32e558449faa5c228d6796",
@@ -629,5 +240,27 @@
       "status": "uploaded_checked",
       "commit": "3680595a7310f02f7cc27a6020d158211638a1c7"
     }
-  }
+  },
+  "pending_replacement": [
+    "djr2_e10_auct.png",
+    "djr2_e10_touch.png",
+    "djr2_e10_han_seat.png",
+    "djr2_e10_seat.png",
+    "djr2_e10_lv.png",
+    "djr2_e10_huang_v2.png",
+    "djr2_e10_box.png",
+    "djr2_e10_tube.png",
+    "djr2_e10_bid_v2.png",
+    "djr2_e10_seat2.png",
+    "djr2_e10_han_wait.png",
+    "djr2_e10_han_side.png",
+    "djr2_e10_han_side2.png",
+    "djr2_e10_bald.png",
+    "djr2_e10_bald_empty.png",
+    "djr2_e10_side2.png",
+    "djr2_e10_side_leave.png",
+    "djr2_e10_door_v2.png",
+    "djr2_e10_lane.png"
+  ],
+  "notice": "Old rejected scene versions removed from current delivery. Four newly user-approved male portraits are being uploaded; all required material keys remain in the script unchanged."
 }
