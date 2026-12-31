@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 78,
+  "completed_png_count": 79,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -615,6 +615,20 @@
       "qc": "Replacement visually checked eye-level empty lateral corridor between left/right sand-fog walls, faint torn flags and distant snow ridge, zero humans/gourds/creatures/weapons.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE4.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_han_trap.png": {
+      "bytes": 2100487,
+      "sha256": "bc7986086b0e0409b2b24959f7250913d2525c583e748c7bbc9bfe490e683843",
+      "blob_sha": "44cadf76e425f438f3627874b4b4af8a0dae9c3d",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked eye-level close shot, Han Li knitted brows and alert gaze right, plain scholar robe, ochre sand walls, no premature spell.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_trap.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
