@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 16,
+  "completed_png_count": 17,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -262,6 +262,24 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Han alone3/4RIGHT by low tea table, looks toward RIGHT curtained door; private side room WARM YELLOW lamps, distinct from bright main hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9da8660e4a87146e3d2ce75bd5361bfa43131a74"
+    },
+    "djr2_e10_plate_v2.png": {
+      "sha": "207179d320948e94d14c0a8b094d1dd9a182ac17",
+      "sha256": "ec6fcb177466873bc706fb5d2e1f61bbac49e15a3019d63fb8c68f990bdee7ca",
+      "bytes": 2428912,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-35d084d9-b215-44bf-800b-289a81646520.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/tmp/ep10-plate-ref.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-f92f05c1-101e-4e5d-a6f9-69f0b2256783.png"
+      ],
+      "quality_check": "High-angle close shot Han alone chest-up3/4RIGHT head bowed at palm-sized round white jade disk, correct silver243/cloud rim; entrance corridor milky wall, cold bright afternoon.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
