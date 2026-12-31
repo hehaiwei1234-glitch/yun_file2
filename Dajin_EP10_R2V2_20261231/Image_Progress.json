@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 10,
+  "completed_png_count": 11,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -161,6 +161,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Exactly3 matching thumb-sized red crystals in open jade box on platform; middle deeper red core, soft red haze; no people foreground, softly bright hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "3ec16c083aa81d86d5d05c36e58f7c38382c8919"
+    },
+    "djr2_e10_door_v2.png": {
+      "sha": "b61c5384f5b5dae1583a25cd7167f393ecc95354",
+      "sha256": "0357326207529fb753b49eb5f3475d6409c26e282afcf095b93fe3d1106a75ab",
+      "bytes": 2380816,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f92f05c1-101e-4e5d-a6f9-69f0b2256783.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-6d72d000-f4e2-42a1-bcce-2c22ba473755.png"
+      ],
+      "quality_check": "Corrected and rechecked exactly3 separate spirit stones on Han's palm; Han left facingright, guard right facingleft, palm-sized silver243 jade disk, long corridor with milky spirit wall; bright summit afternoon.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
