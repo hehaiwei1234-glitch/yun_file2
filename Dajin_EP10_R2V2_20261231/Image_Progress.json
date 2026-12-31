@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 29,
+  "completed_png_count": 30,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -487,6 +487,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "Deep-night aerial of small walled town/frozen river, snowy dark roofs and lantern-lit crossroads; one descending yellow travel-light trail, cold desaturated moonlight.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "555e090fe3aa26449f8059fd385cbe3ac855ba71"
+    },
+    "djr2_e10_inn.png": {
+      "sha": "a703e4e165a11bab938ec86be42d90c2a23483c0",
+      "sha256": "dc6ce4ca858711a38a02cee94d89d633be77f05d06f084a8729392d0b6f588de",
+      "bytes": 2411110,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b7f209d0-f0a2-4a86-9a39-6c68b409b864.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Closed2-storey timber inn on empty snowy crossroads, Chinese悦来 sign and small painted teapot at lowerRIGHT of sign; night moonlight and fewwarm lanterns.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
