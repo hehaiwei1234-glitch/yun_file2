@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 67,
+  "completed_png_count": 68,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1094,6 +1094,22 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-11e5cd46-5605-43c6-a45b-4b3af9ba2c7b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep10/images/dj_kezhan_face.png",
+        "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_bed.png"
+      ],
+      "quality_check": "逐张核对本镜头独立原图：已定角色、捂喉/递钥匙/刨土/举砖或持瓶初帧正确；同一寒夜客栈与后院色调；普通青瓷瓶、无数字。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "e81303e1fb7cfd2083d255645c537a8b94263c54"
+    },
+    "djr2_e10_boss_mute.png": {
+      "sha": "4daf8f0753448dd01f446d22abe4ecf1675cc7b0",
+      "sha256": "0324493c416562992c61b2d94c5e490e09c774bdeff767260b1e6c8496f352fa",
+      "bytes": 2172999,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-d83045d9-7021-4e8f-a299-3f212bc1e779.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep10/images/dj_kezhan_face.png",
         "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_bed.png"
