@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 19,
+  "completed_png_count": 20,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -317,6 +317,25 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Three named people only: HanLEFT at own table, green cousin nearest him at adjacentRIGHT table and yellow cousin fartherRIGHT; green head/gazeLEFT curious. Two female identities and hairstyles retained.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "4b0fd4454d5f70b7ca8714520cc0a380136c529b"
+    },
+    "djr2_e10_seat2.png": {
+      "sha": "a9858c7f331c5ffe1e0b16d3e921c92caff6fa22",
+      "sha256": "d303c83c16c20cf1eaf140c37dff3212bba7888bf7a9219f68ec033d5861c63c",
+      "bytes": 2490603,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e12a75f9-1954-4915-bf62-7614b82cd3a8.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png",
+        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png"
+      ],
+      "quality_check": "Same seating and two tables; HanLEFT holds1 tiny red crystal, green cousin leans to inspect it, yellow cousin behind atRIGHT; correct3 identities and bright jade hall.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
