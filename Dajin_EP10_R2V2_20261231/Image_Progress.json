@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 13,
+  "completed_png_count": 14,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -212,6 +212,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Han waist-up seated3/4right, looks DOWN at fingers flat on white-jade tabletop; horizontal closed bamboo tube and243 disk at corner; bright warm-white hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "d52bfe411c546c4e61aaacf5f87aedb68388fd48"
+    },
+    "djr2_e10_lv.png": {
+      "sha": "aeb5d6f6408a0701adf72582ce1d8da692b8b364",
+      "sha256": "9219d32f8a38ae0b4505d43dc568454152d82ace84c26a902eae02327b188dbb",
+      "bytes": 2306760,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8d841496-0ffc-4cae-8f96-346c9e4d39c6.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Younger green cousin only, round cheeks and two loop buns retained; curious head tilt, gazeLEFT; chest-up seated, bright jade hall.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
