@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 38,
+  "completed_png_count": 39,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -626,6 +626,22 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-93aedc1e-0f9b-41f8-b53d-0c960570a2f1.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/generated_images/exec-4fe1741e-c9ec-4283-ba65-b33e8aa1264c.png"
+      ],
+      "quality_check": "已核对素材键独立成图：新守门修士/孔斗采用已审脸服；门口三块灵石与无字玉盘；晶石特写仅一颗；巷内左右位置与过肩机位符合V3。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "86366cb4339a139b180bf55cc9e843c85dd4e680"
+    },
+    "djr2_e10_crystal.png": {
+      "sha": "3dc70bc7793bc7cc7377f4132f6041c49057f0a6",
+      "sha256": "65cbc54f4bb3a4c42573815c2cbdccea852611c7d712dfb0c6b650309cb59311",
+      "bytes": 1869884,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8d97037a-b4a3-4f14-a00d-acd22e9eefd7.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已核对素材键独立成图：新守门修士/孔斗采用已审脸服；门口三块灵石与无字玉盘；晶石特写仅一颗；巷内左右位置与过肩机位符合V3。",
       "model": "image_gen",
