@@ -70,22 +70,19 @@
       "commit": "5b8d75e669fadd816ca29513a7e75a7d26ef54b3"
     },
     "djr2_e10_hall.png": {
-      "sha": "aef853fe5b6c678e170a2562a8770468e195cada",
-      "sha256": "2ba5e6edbab13ad7cd615ee2b7f9e8a0d0d2a9475b06823ae770d4aeef51edef",
-      "bytes": 2600940,
+      "sha": "8dc5c44240cbd6ae760225e4f85e086c67aedcbb",
+      "sha256": "2bd241d00370f725dcd175ad12a373b9b7ac7b334db680b962f8403577f8bdc9",
+      "bytes": 2356154,
       "width": 1672,
       "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-675d376a-4656-4475-ad08-f8b6f3a517c2.png",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
       "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_paimai_face.png",
-        "/workspace/scratch/170ffca098d5/ep10/v3/layout-only-input.webp",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-3ed1bb32-f5b1-47df-833b-a68ca10d658f.png",
         "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
-      "quality_check": "V3圆形阶梯席位围中央圆台，韩立背竹筒于下方过道、拍卖师中央举玉盒；输入室内原图，低饱和深青灰阴影、小火苗与中央冷光，已检查无教堂式布局。",
+      "quality_check": "用户已确认采用巨型圆形会场：数十圈阶梯围中央圆台，极大跨度，人物微小；所有玉盘无字、无数字；座席面向圆心。",
       "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "7dfd417f6861b8a595c531ae42b03105a703ffca"
+      "status": "uploaded_checked"
     },
     "djr2_e10_plate_v2.png": {
       "sha": "207179d320948e94d14c0a8b094d1dd9a182ac17",
@@ -303,7 +300,8 @@
       ],
       "quality_check": "用户已审通过的V3角色；同素材键替换旧男角色模型；独立原图校验一致。",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "2ed8267d704fa9812cade50e2bbfb347ab24aee4"
     }
   }
 }
