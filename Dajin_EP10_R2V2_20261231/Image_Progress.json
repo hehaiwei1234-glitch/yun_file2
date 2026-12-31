@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 31,
+  "completed_png_count": 32,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -520,6 +520,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Deep-night room, HanLEFT dark silhouette before moonlit paperwindow, innkeeperRIGHT half-rises in heavyquilt staring fearfully; no active brazier or warm daylight.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a75d5ac73b104ae568431674ebce8bdae80e8234"
+    },
+    "djr2_e10_sky.png": {
+      "sha": "797a9a2a6bd53304813fdc8eca1502f521ed01ec",
+      "sha256": "2f3a1015942694a705d410e8f8c59139b21794bc2ce46c167b97ca06b7f0439d",
+      "bytes": 2003159,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-760a04e3-e2d2-4434-bbab-80a58954d81a.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-8a0de1bb-33d7-4df1-b3c4-7a73f5f8bad1.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Exactly2 matching green-mist human avatars suspended farABOVE distant snowpeaks, clear open air beneath lower mist trails, heads search opposite ways; overcast grey light, green only saturated color.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
