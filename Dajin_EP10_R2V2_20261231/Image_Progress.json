@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 18,
+  "completed_png_count": 19,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -82,7 +82,8 @@
       ],
       "quality_check": "用户已确认采用巨型圆形会场：数十圈阶梯围中央圆台，极大跨度，人物微小；所有玉盘无字、无数字；座席面向圆心。",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "c3f70e9b6a92eb960b42bfabb93953e51ffe560d"
     },
     "djr2_e10_plate_v2.png": {
       "sha": "207179d320948e94d14c0a8b094d1dd9a182ac17",
@@ -302,6 +303,22 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "2ed8267d704fa9812cade50e2bbfb347ab24aee4"
+    },
+    "djr2_e10_touch.png": {
+      "sha": "f1ce9df74d121890a846661cded059759ad2f683",
+      "sha256": "54508b17101411e4741ef29cddc5a14ff1673505cb4771373c696d921ed8133e",
+      "bytes": 2146923,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-94f5a8f1-e5e6-492d-92e8-bf14ab99cf57.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9b6878fc-f31c-4ef0-b3d4-f83f986a3b7b.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
+      ],
+      "quality_check": "已修正席位朝向：桌面位于人物与圆心之间，镜头从内侧向外拍，背景为更高外圈座席，无舞台在人物身后；玉盘无字，韩立摸桌动作、竹筒保持。",
+      "model": "image_gen",
+      "status": "uploaded_checked"
     }
   }
 }
