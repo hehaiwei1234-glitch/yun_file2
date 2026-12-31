@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 34,
+  "completed_png_count": 35,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -556,6 +556,23 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-088ae210-95f2-407e-a921-324d9b041494.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_tuding_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已核对当前V3角色、左右位置、间距和开场状态；空玉盒确实为空，已交出的晶石归韩立；室内暗冷灰与室外寒灰原图，数字全部不显示。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a0c73ded14db5639259714339356e2e8060fe3cd"
+    },
+    "djr2_e10_side_leave.png": {
+      "sha": "a3d5d8f9fd7af6d104b5fc3d1521c871074e653a",
+      "sha256": "f541a88e49d7269bbdd7acf068c4e05a17f90661e7092598d3811b405a67b41b",
+      "bytes": 1971280,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b6a74e27-6103-462e-8c11-d730492de880.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_tuding_face.png",
