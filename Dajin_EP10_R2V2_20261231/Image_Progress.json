@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 76,
+  "completed_png_count": 77,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1243,6 +1243,23 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8a4161ca-14c9-4873-9d7f-59092a49825d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
+        "/workspace/scratch/170ffca098d5/ep10/v3/night-palette-sky.png"
+      ],
+      "quality_check": "已核对后院/山顶对应初帧：磕头时额头触地、韩立仍在，院空镜仅老人；普通瓷瓶同款；山顶星夜与完整未开孔青砖，指尖仅一点青光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "05adebad8ed1fa94287f090a3dcfda779c0c421a"
+    },
+    "djr2_e10_hill_v2.png": {
+      "sha": "8e5a63cd8e0b24f37590f7be86818e50bd6f01a0",
+      "sha256": "92f70c318151cfc5bf6ef160a2448d2d3362469906af990bc5de2d792807f2cb",
+      "bytes": 2282175,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b0bfd6c7-8faf-42f7-97fd-0b3294014b68.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
