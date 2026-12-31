@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 37,
+  "completed_png_count": 38,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -613,6 +613,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
       "quality_check": "已核对当前V3角色、左右位置、间距和开场状态；空玉盒确实为空，已交出的晶石归韩立；室内暗冷灰与室外寒灰原图，数字全部不显示。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "79112a8eb1ff17b13c10c8f6683df14e1839ed4b"
+    },
+    "djr2_e10_door_v2.png": {
+      "sha": "88a5949d094bf25ade63617a3f64031e3212ce83",
+      "sha256": "ba894bea50f43d7c49e4c1bb49d8686d058a9b9fdb42c0c6fb7ec7795db00c7a",
+      "bytes": 2282169,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-93aedc1e-0f9b-41f8-b53d-0c960570a2f1.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-4fe1741e-c9ec-4283-ba65-b33e8aa1264c.png"
+      ],
+      "quality_check": "已核对素材键独立成图：新守门修士/孔斗采用已审脸服；门口三块灵石与无字玉盘；晶石特写仅一颗；巷内左右位置与过肩机位符合V3。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
