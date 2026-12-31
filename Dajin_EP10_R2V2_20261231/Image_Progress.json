@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 34,
+  "completed_png_count": 35,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -569,6 +569,25 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "Dawn aerial white ridges and bluegrey valley shadows under pale-gold sky, one thinCYAN travel streak skims ridge deeper into range; no bodies or avatars.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "c7a2cb74e491dd42446626f396c3b12e7d8955db"
+    },
+    "djr2_e10_tomb_kneel.png": {
+      "sha": "1643c6b952ce24bd8d25036f54a9e2d11a68a9fa",
+      "sha256": "920b3ca561b7cbf7c4ee6ea1673664e01a99b19ee180cd00039246c2e9980a57",
+      "bytes": 2081722,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-3c38132b-38b9-4892-9a29-b33bfb85099b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_aifei_face_v2.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-8a0de1bb-33d7-4df1-b3c4-7a73f5f8bad1.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Exact3coffin layout: princeOPENLEFT, consortOPENRIGHT, CLOSEDlargestCENTER; exactly2 additional green-mist avatars KNEEL before dais with backs to camera, facingcenter; total4figures, no king yet.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
