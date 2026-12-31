@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 64,
+  "completed_png_count": 65,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -453,6 +453,13 @@
       "sha256": "55f1e74b829afc37f4237248e05a383a6ca3d8e3fa197596e56c6c2f331e10ba",
       "qc": "Visually checked churning ochre sand close-up with innumerable small blue crystal grains, no characters or extraneous objects, sand reference colour.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sand_blue.png"
+    },
+    "djr2_e11_whirl_cloud.png": {
+      "blob_sha": "99f3347916fd61655c0d23d5ceaab02d80bac63a",
+      "bytes": 1778739,
+      "sha256": "995ee60726446e6b88caecf6ea881aaf06d405bac87ec878247fea00eea275d3",
+      "qc": "Visually checked white whirlwind screen left, black red-veined demon cloud screen right, empty air between, ochre sand fog, snow peaks far below.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_whirl_cloud.png"
     }
   }
 }
