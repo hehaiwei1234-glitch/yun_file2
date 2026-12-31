@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 64,
+  "completed_png_count": 65,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1049,6 +1049,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep10/images/dj_kezhan_face.png",
         "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_bed.png"
+      ],
+      "quality_check": "本轮已逐张重新核对V3剧情初帧、本人固定模型及色调；本素材键独立原图校验一致，孔斗用已审新版，药盘无数字，无共用改名。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "47d0d0690587dd1475ac8af21cadf3a3c6a2fb6b"
+    },
+    "djr2_e10_room_two.png": {
+      "sha": "386260805e5d18d2022a070634fba1c9430c0ae4",
+      "sha256": "bf14e5e82b4c55aaaf4a1cbfb3f670d0db8fda0298929a6932c9425fe2da3590",
+      "bytes": 1994949,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-1c0d6c43-a417-4b10-8216-403375655006.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-8f2cf291-8387-40b2-bb13-c5318618ff69.png"
       ],
       "quality_check": "本轮已逐张重新核对V3剧情初帧、本人固定模型及色调；本素材键独立原图校验一致，孔斗用已审新版，药盘无数字，无共用改名。",
       "model": "image_gen",
