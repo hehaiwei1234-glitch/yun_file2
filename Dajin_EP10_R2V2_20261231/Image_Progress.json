@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 82,
+  "completed_png_count": 83,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1352,6 +1352,24 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-4bb634a3-6b07-441e-8819-3851010f2fe2.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/dayan.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
+        "/workspace/scratch/170ffca098d5/ep10/v3/night-palette-sky.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/hill-night-environment.png"
+      ],
+      "quality_check": "已核对山顶深夜星空及固定韩立/大衍身份，玉简和单叠文书、圆孔及落物初帧正确；现身前右侧留空，现身后透明灵体在右，均独立原图。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "8ac5368e37cc8acb1c9ef73fa26206a465f23dbd"
+    },
+    "djr2_e10_han_hill_v2.png": {
+      "sha": "dc2280d23a2f9afe95e9ae8c3fc83a5291e654f0",
+      "sha256": "1c6184b4b3dad5d02a30057db95fe19c2c86b4aa797a39396d5783df84ac6663",
+      "bytes": 2249331,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9cb66132-523e-41b8-996a-1d057f6bdbe6.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
         "/workspace/scratch/170ffca098d5/ep10/v3/night-palette-sky.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/hill-night-environment.png"
