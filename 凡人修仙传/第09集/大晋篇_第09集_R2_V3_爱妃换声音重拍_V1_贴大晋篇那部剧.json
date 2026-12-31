@@ -1,0 +1,770 @@
+{
+ "title": "凡人修仙传｜大晋篇 第9集 R2 V3 爱妃换声音重拍",
+ "schema": "h3-production-draft",
+ "version": 1,
+ "style": "High-end Chinese xianxia 3D animation matching the supplied original-animation references, with physically shaded skin, fine hair strands, detailed woven fabrics and aged metal. Every shot is a full 16:9 picture that fills the whole frame from top to bottom. All named characters have the supplied Chinese adult character designs. Preserve the native CGI appearance and original facial proportions.",
+ "dialogue_language": "zh",
+ "assets": [
+  {
+   "key": "djr2_wanger_face_v2",
+   "kind": "image",
+   "role": "character",
+   "label": "djr2_wanger_face_v2",
+   "description": {
+    "en": "Face, hairstyle and costume reference for the corpse prince: copy the face, the hairstyle, every ornament and every color of the costume exactly from this picture. Pose, surroundings and framing come from each shot's opening frame.",
+    "zh": "王儿的脸、发型和服装参考：脸、发型、饰物和衣服的每一种颜色都完全照这张图。姿势、环境和构图都以每个镜头的开场图为准。"
+   },
+   "source": {
+    "label": "djr2_wanger_face_v2"
+   }
+  },
+  {
+   "key": "djr2_aifei_face_v2",
+   "kind": "image",
+   "role": "character",
+   "label": "djr2_aifei_face_v2",
+   "description": {
+    "en": "Face, hairstyle and costume reference for the corpse queen: copy the face, the hairstyle, every ornament and every color of the costume exactly from this picture. Pose, surroundings and framing come from each shot's opening frame.",
+    "zh": "爱妃的脸、发型和服装参考：脸、发型、饰物和衣服的每一种颜色都完全照这张图。姿势、环境和构图都以每个镜头的开场图为准。"
+   },
+   "source": {
+    "label": "djr2_aifei_face_v2"
+   }
+  },
+  {
+   "key": "vp_022",
+   "kind": "audio",
+   "role": "voice",
+   "label": "vp_022",
+   "source": {
+    "label": "vp_022"
+   },
+   "usage": "reference",
+   "description": {
+    "en": "Shared voice pool reference vp_022: an old man, soothing; raspy and thick, more nasal toward the end, able to raise his voice; used for every line of 王儿.",
+    "zh": "声音池 vp_022：老年男，安抚；沙哑苍厚、后段鼻音较重、能扬声；王儿的每一句都用它。"
+   }
+  },
+  {
+   "key": "djr2_e09_wanger",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_wanger",
+   "description": {
+    "en": "The exact starting composition of one camera setup. A low-angle medium close shot in the ancient tomb chamber deep underground: the corpse prince stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest. Exactly one person is in the frame.",
+    "zh": "仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。"
+   },
+   "source": {
+    "label": "djr2_e09_wanger"
+   }
+  },
+  {
+   "key": "djr2_e09_aifei",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_aifei",
+   "description": {
+    "en": "The exact starting composition of one camera setup. An eye-level medium close shot in the ancient tomb chamber deep underground: the corpse queen sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. Exactly one person is in the frame.",
+    "zh": "平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。"
+   },
+   "source": {
+    "label": "djr2_e09_aifei"
+   }
+  },
+  {
+   "key": "djr2_e09_wanger2",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_wanger2",
+   "description": {
+    "en": "The exact starting composition of one camera setup. A low-angle close shot in the ancient tomb chamber deep underground: the face of the corpse prince, turned three-quarters toward frame right, his blood-red eyes glaring at the right, his mouth open, black mist churning beside his face. Exactly one person is in the frame.",
+    "zh": "仰拍近景，古墓里：王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。"
+   },
+   "source": {
+    "label": "djr2_e09_wanger2"
+   }
+  },
+  {
+   "key": "djr2_e09_lamp",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_lamp",
+   "description": {
+    "en": "The exact starting composition of one camera setup. An eye-level close shot in the ancient tomb chamber deep underground: a stone lamp on the wall, its small green flame flickering, faded ancient reliefs carved in the stone wall below it. The frame shows the place and its objects.",
+    "zh": "平视近景，古墓里：墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。"
+   },
+   "source": {
+    "label": "djr2_e09_lamp"
+   }
+  },
+  {
+   "key": "djr2_e09_coffin_r",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_coffin_r",
+   "description": {
+    "en": "The exact starting composition of one camera setup. An eye-level close shot in the ancient tomb chamber deep underground: the smaller stone coffin at the right, its lid shut tight, carved with flowing cloud patterns. The frame shows the place and its objects.",
+    "zh": "平视近景，古墓里：右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。"
+   },
+   "source": {
+    "label": "djr2_e09_coffin_r"
+   }
+  },
+  {
+   "key": "djr2_e09_tomb2",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_tomb2",
+   "description": {
+    "en": "The exact starting composition of one camera setup. An eye-level full shot in the ancient tomb chamber deep underground: the three stone coffins side by side; at the left the corpse prince stands in his open coffin wrapped in black mist; at the right the corpse queen sits up in the open smaller coffin; the largest coffin in the middle is shut. Exactly two people are in the frame, each shown once.",
+    "zh": "平视全景，古墓里：三具石棺并排；左边，王儿站在掀开了盖子的石棺里，周身黑气；右边，爱妃坐在掀开了盖子的小石棺里；中间最大的石棺合着。"
+   },
+   "source": {
+    "label": "djr2_e09_tomb2"
+   }
+  },
+  {
+   "key": "djr2_e09_coffin_m2",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e09_coffin_m2",
+   "description": {
+    "en": "The exact starting composition of one camera setup. A high-angle close shot looking down in the ancient tomb chamber deep underground: the lid of the middle stone coffin, carved with ancient patterns under thick dust, a wisp of black mist rising slowly from the crack along its edge. The frame shows the place and its objects.",
+    "zh": "俯拍近景，古墓里：从上往下拍中间那具石棺的棺盖，盖上刻着古老的花纹，积着厚厚的灰，一缕黑气从棺缝里慢慢升起。"
+   },
+   "source": {
+    "label": "djr2_e09_coffin_m2"
+   }
+  }
+ ],
+ "characters": {
+  "爱妃新声": {
+   "image_keys": [
+    "djr2_aifei_face_v2"
+   ],
+   "voice_description": {
+    "en": "A mature woman's voice of about forty-five: low, full and steady, cold and commanding like an ancient queen, unhurried, every word placed deliberately, a faint dry rasp in the low notes like a body long dead, and a thin cruelty under the calm.",
+    "zh": "四十五岁上下的中年女声：低、厚、稳，阴冷有威压，像上古的王妃；不急不慢，每个字都落得稳；低音里带一点干涩的沙，像死去很久的身子；平静底下透着狠。"
+   }
+  },
+  "王儿": {
+   "image_keys": [
+    "djr2_wanger_face_v2"
+   ],
+   "voice_description": {
+    "en": "Use the assigned audio as the strict voice reference: match this speaker's vocal identity, age, pitch range, timbre, resonance, breath texture, accent and natural speaking rhythm. A huge raspy, thick voice, deep and growling, stammering word by word, childish and sulky.",
+    "zh": "把指定音频当作严格的声音参考。巨大沙哑的粗嗓，低沉像在吼，一个字一个字地结巴，孩子气、爱闹脾气。"
+   },
+   "voice_key": "vp_022"
+  }
+ },
+ "episodes": [
+  {
+   "title": "第9集 爱妃换声音重拍（先试音，再重拍爱妃的 11 句）",
+   "summary": "爱妃换成中年、低沉、阴冷有威压的声音：先试音（系统照声音说明配出声音），再重拍第 9 集里她说话的 11 个任务：49、51、52、53、54、55、56、57、62、63、66。",
+   "script": "爱妃（只用来定声音，不进成片），【机位1】平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 0–0.8 秒，爱妃慢慢转头看向画面左边的黑暗，0.8–3.2 秒，爱妃眼睛斜向左边，长指甲在棺沿上一点，3.2–5.8 秒，爱妃眼皮半垂，手指在棺沿上摊平，5.8–8.3 秒，爱妃抬眼盯住黑暗，手在棺沿上收紧，下巴一收，8.3–8.70833 秒，爱妃慢慢吸一口气，冷冷地盯着黑暗 爱妃（声音表演是这个任务的重点，画面不重要，生成时集中在声音、节奏、呼吸、停顿、情绪和表演上。）（表演）爱妃是上古古墓里的尸后、尸王的妃子，对着画面左边的黑暗说，半是自言自语，说给不在跟前的儿子听。她刚察觉到儿子又溜出古墓、跑进夜里去了。她本来静静躺在棺里，这一下先冒出冷冷的不满，接着当娘的心软了，最后谨慎压上来，变成一道命令。嗓音是四十五岁上下的中年女人，低、厚、稳，低音里带一点干涩的沙，像死去很久的身子。统领古墓几百年，她冷静、阴冷，从不提高嗓门，因为她轻声说的话从来没人敢不听。开口前她慢慢转头看向黑暗，吸一口慢慢的冷气。这些话是当场想、当场说出来的，像一个真人正处在这个情境里。（试音｜一句里有起有伏）「王儿又溜出去了？」不急，句尾往上带，像早就知道答案、轻而冷，因为这还只是一问、冷冷的、不满的一问，眼睛斜向画面左边的黑暗处，手指在棺沿上点了一下，长指甲嗒的一声，「……罢了，由他去。」放慢，像一声叹气，因为当娘的让步了、更轻更低，像火气散了、无奈的纵容，眼皮半垂，手指在棺沿上摊平，「天亮之前，」慢，一字一顿，因为她在定规矩、重，往下压，像放下一块石头、严厉的条件，眼睛抬起，盯住左边的黑暗，手在棺沿上慢慢收紧，「必须回到墓里。」利落、干脆，像关上一道门、实，最后一个字落死，因为这是命令、冷冷的命令，下巴一收，眼神发冷，手指按进石沿（句尾）最后一个字压低、落实、收得短，像一道不用回话的命令 镜头从说话人胸口推到脸部近景，背景往后滑开。\n爱妃新声：“王儿又溜出去了？……罢了，由他去。天亮之前，必须回到墓里。”\n右边较小的石棺里传出一个阴冷的女声（爱妃），这孩子的心性，还是没法控制自如，【机位1】【时间点，接着上一个机位快结束的那一刻】仰拍近景，古墓里，王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1.533 秒，王儿沉着脸，血红的眼睛看着右边 镜头绕到他脸前，停在他气呼呼的脸上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视近景，古墓里，右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 1.533–3.933 秒，小石棺刻花的棺盖上闪过一层淡淡的光，2.03–5.88 秒，爱妃（画外音｜惋惜无奈、苦笑｜悲伤类）说话的人不出镜，声音从右边那具合着的小石棺里传出来，从棺材里传出来，低而冷，带点叹气，逗号停半拍，重音在“还是”，句尾慢慢一叹，3.933–5.883 秒，绿色的灯光在流云纹上晃动，5.883–6.58333 秒，小石棺刻花的棺盖上闪过一层淡淡的光 镜头慢慢飘向那具小一些的石棺，停在刻花的棺盖近处。\n爱妃新声：“这孩子的心性，还是没法控制自如。”\n右边小石棺的棺盖滑开，一个婀娜的身影坐了起来（爱妃），这事怪不得王儿，【机位1】【时间点，接着上一个机位快结束的那一刻】平视近景，古墓里，右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 0–1.2 秒，小石棺的棺盖轧轧地滑开，1.2–3.503 秒，爱妃婀娜的身影从棺里的黑暗中坐了起来 镜头在小石棺上方慢慢升起，停在从黑暗里坐起来的身影上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 3.503–3.903 秒，爱妃转眼看向左边，深色的嘴唇微微张开，3.9–5.88 秒，爱妃（关切劝慰｜关切类）平静，护着儿子，一口气说完，重音在“怪不得”，句尾落稳，5.883–6.58333 秒，爱妃朝左边歪了歪头，眼神温柔 镜头在昏暗中绕着她转，停在她半明半暗的脸上。\n爱妃新声：“这事怪不得王儿。”\n爱妃，王儿把分穴移到了地面，借月华炼宝，【机位1】【时间点，接着上一个机位快结束的那一刻】平视全景，古墓里，三具石棺并排，左边，王儿站在掀开了盖子的石棺里，周身黑气，右边，爱妃坐在掀开了盖子的小石棺里，中间最大的石棺合着。 0–1 秒，王儿把头转向爱妃，爱妃转向中间的石棺 镜头横过三具石棺，停在右边坐起来的女子身上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃看着左边，柔柔地开口，1.4–5.5 秒，爱妃（平静解释｜平静类）柔柔地讲，逗号停半拍，重音在“月华”，句尾顺滑，5.5–6.58333 秒，爱妃的手指顺着棺沿滑过，眼睛看着左边 镜头朝她飘近，停在她温柔的眼睛近处。\n爱妃新声：“王儿把分穴移到了地面，借月华炼宝。”\n爱妃，一群修士闯了进来，都被他撕成了碎片，【机位1】【时间点，接着上一个机位快结束的那一刻】仰拍中近景，古墓里，王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒，王儿得意又凶狠地扬起下巴，眼睛看着右边 镜头在他面前升起，停在他又凶狠又得意的脸上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃看着左边，神情冷淡平静，1.4–5.75 秒，爱妃（平静解释｜平静类）冷冷地说起这场屠杀，像说家常，逗号停半拍，重音在“撕成了碎片”，句尾轻快，几乎有点得意，5.75–6.58333 秒，爱妃冷冷地眯起眼，看着左边 镜头慢慢绕着她转，停在她苍白冰冷的脸上。\n爱妃新声：“一群修士闯了进来，都被他撕成了碎片。”\n爱妃，只有一个人认出了王儿，跪地求饶，甘愿被下禁制，【机位1】【时间点，接着上一个机位快结束的那一刻】平视全景，古墓里，三具石棺并排，左边，王儿站在掀开了盖子的石棺里，周身黑气，右边，爱妃坐在掀开了盖子的小石棺里，中间最大的石棺合着。 0–1 秒，王儿哼了一声，抱起胳膊，爱妃理了理袖子 镜头在石棺前沉到低处，停在右边的女子身上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃看着左边，嘴边挂着冷冷的轻蔑，1.4–6.87 秒，爱妃（冷嘲热讽｜冷嘲类）声音里带着冷冷的笑意，每个逗号停半拍，重音在“跪地求饶”，句尾轻蔑，6.87–8 秒，爱妃轻蔑地扬了扬眉，看着左边 镜头推向她的脸，停在她轻蔑的眼睛近处。\n爱妃新声：“只有一个人认出了王儿，跪地求饶，甘愿被下禁制。”\n爱妃，那人叫金元。他献了一计，把藏着分神的奇宝，卖给落单的散修，【机位1】【时间点，接着上一个机位快结束的那一刻】仰拍近景，古墓里，王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1 秒，王儿血红的眼睛往右一瞟 镜头从他脸旁滑过，停在他血红的眼睛上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃看着左边，眼里闪着狡黠的光，1.4–8.3 秒，爱妃（平静解释｜平静类）把计策摊开讲，第一个句号停一拍，冒号和逗号各停半拍，重音在“落单的散修”，句尾狡黠，8.3–9.41667 秒，爱妃的手指在半空一翻，像在递出什么，眼睛看着左边 镜头绕着她飘，停在她半明半暗、狡黠的脸上。\n爱妃新声：“那人叫金元。他献了一计：把藏着分神的奇宝，卖给落单的散修。”\n爱妃，再引他们来古墓，乖乖送上元神，【机位1】【时间点，接着上一个机位快结束的那一刻】平视近景，古墓里，墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–1.883 秒，绿色的小火苗一跳一暗 镜头飘过晃动的石灯，停在绿色的火苗上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1.883–2.283 秒，爱妃看着左边，舒服地半眯着眼，2.28–5.88 秒，爱妃（冷嘲热讽｜冷嘲类）冷而不急，带着狠劲，逗号停半拍，重音在“乖乖”，句尾低而慢，5.883–6.58333 秒，爱妃深色的嘴唇微微张开，舒服地看着左边 镜头朝她推近，停在她舒服地半眯着的眼睛近处。\n爱妃新声：“再引他们来古墓，乖乖送上元神。”\n爱妃，只有金刚罩的佛性，掩得住尸气。我还嘱咐他，别去惹结丹以上的修士，【机位1】【时间点，接着上一个机位快结束的那一刻】仰拍中近景，古墓里，王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒，王儿在石棺里烦躁地动来动去，眼睛看着右边 镜头在黑气里绕着他转，停在他烦躁的眼睛上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃耐心地看着左边，1.4–9.05 秒，爱妃（平静解释｜平静类）耐心地解释，逗号停半拍，重音在“佛性”，句号停一拍，第二句轻一点，逗号停半拍，重音在“结丹以上”，句尾一本正经，9.05–10.125 秒，爱妃一本正经地竖起一根手指，看着左边 镜头朝她飘近，停在她耐心的眼睛上。\n爱妃新声：“只有金刚罩的佛性，掩得住尸气。我还嘱咐他，别去惹结丹以上的修士。”\n爱妃面露忧色，方尖山那对双魔，莫不是想引你离开古墓？，【机位1】【时间点，接着上一个机位快结束的那一刻】俯拍近景，古墓里，从上往下拍中间那具石棺的棺盖，盖上刻着古老的花纹，积着厚厚的灰，一缕黑气从棺缝里慢慢升起。 0–1 秒，中间石棺上的黑气慢慢落下 镜头从上方沉向棺盖，停在慢慢落下的黑气上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃皱起眉，看着左边，1.4–6 秒，爱妃（关切劝慰｜关切类）担心，提醒他小心，逗号停半拍，重音在“引你离开”，问句着急地往上扬，6–7.29167 秒，爱妃朝左边探过身去，眼神着急 镜头推向她担忧的脸，停在她着急的眼睛近处。\n爱妃新声：“方尖山那对双魔，莫不是想引你离开古墓？”\n爱妃，我们三人的元神，早和这古墓连在一起了，【机位1】【时间点，接着上一个机位快结束的那一刻】仰拍中近景，古墓里，王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒，王儿的眼睛在右边的石棺之间来回转 镜头绕着他飘，停在他烦躁的眼睛上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒，爱妃神色郑重地看着左边，1.4–6 秒，爱妃（关切劝慰｜关切类）轻而郑重，逗号停半拍，重音在“连在一起”，句尾低下去，6–7.29167 秒，爱妃一只手按在棺沿上，看着左边 镜头慢慢绕着她转，停在她郑重的脸上。\n爱妃新声：“我们三人的元神，早和这古墓连在一起了。”\n爱妃，那件金刚罩，总得抢回来，【机位1】【时间点，接着上一个机位快结束的那一刻】平视近景，古墓里，墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–2.633 秒，绿色的小火苗猛地蹿起 镜头飘过石灯，停在蹿起的火苗上。 【机位2】【时间点，接着上一个机位快结束的那一刻】硬切到第 2 个机位，平视中近景，古墓里，爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 2.633–3.033 秒，爱妃的眼神冷硬地落在左边，3.03–5.88 秒，爱妃（从容强硬、冷静决断｜号令类）平静里透出硬，逗号停半拍，重音在“抢回来”，句尾坚决，5.883–6.58333 秒，爱妃的手指紧紧扣住棺沿，看着左边 镜头朝她推近，停在她变硬的眼神近处。\n爱妃新声：“那件金刚罩，总得抢回来。”",
+   "dialogue_language": "zh",
+   "segments": [
+    {
+     "title": "试音｜爱妃（只用来定声音，不进成片）",
+     "duration_seconds": 8.708333333333334,
+     "generation_seconds": 8.708333333333334,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声"
+     ],
+     "asset_keys": [],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_aifei",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level medium close shot in the ancient tomb chamber deep underground: the corpse queen sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left.",
+     "visual_zh": "【机位1】平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 0–0.8 秒：爱妃慢慢转头看向画面左边的黑暗；0.8–3.2 秒：爱妃眼睛斜向左边，长指甲在棺沿上一点；3.2–5.8 秒：爱妃眼皮半垂，手指在棺沿上摊平；5.8–8.3 秒：爱妃抬眼盯住黑暗，手在棺沿上收紧，下巴一收；8.3–8.70833 秒：爱妃慢慢吸一口气，冷冷地盯着黑暗 爱妃（声音表演是这个任务的重点，画面不重要；生成时集中在声音、节奏、呼吸、停顿、情绪和表演上。）（表演）爱妃是上古古墓里的尸后、尸王的妃子；对着画面左边的黑暗说，半是自言自语，说给不在跟前的儿子听。她刚察觉到儿子又溜出古墓、跑进夜里去了。她本来静静躺在棺里；这一下先冒出冷冷的不满，接着当娘的心软了，最后谨慎压上来，变成一道命令。嗓音是四十五岁上下的中年女人，低、厚、稳，低音里带一点干涩的沙，像死去很久的身子。统领古墓几百年，她冷静、阴冷，从不提高嗓门，因为她轻声说的话从来没人敢不听。开口前她慢慢转头看向黑暗，吸一口慢慢的冷气。这些话是当场想、当场说出来的，像一个真人正处在这个情境里。（试音｜一句里有起有伏）「王儿又溜出去了？」不急，句尾往上带，像早就知道答案、轻而冷，因为这还只是一问、冷冷的、不满的一问，眼睛斜向画面左边的黑暗处，手指在棺沿上点了一下，长指甲嗒的一声；「……罢了，由他去。」放慢，像一声叹气，因为当娘的让步了、更轻更低，像火气散了、无奈的纵容，眼皮半垂，手指在棺沿上摊平；「天亮之前，」慢，一字一顿，因为她在定规矩、重，往下压，像放下一块石头、严厉的条件，眼睛抬起，盯住左边的黑暗，手在棺沿上慢慢收紧；「必须回到墓里。」利落、干脆，像关上一道门、实，最后一个字落死，因为这是命令、冷冷的命令，下巴一收，眼神发冷，手指按进石沿（句尾）最后一个字压低、落实、收得短，像一道不用回话的命令 镜头从说话人胸口推到脸部近景，背景往后滑开。",
+     "camera_zh": "镜头从说话人胸口推到脸部近景，背景往后滑开。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "王儿又溜出去了？……罢了，由他去。天亮之前，必须回到墓里。",
+       "start_seconds": 0.3,
+       "end_seconds": 6.83,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 8.708333333333334,
+       "visual_en": "An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 0 to 0.8 seconds: [[asset:djr2_aifei_face_v2]] turns her head slowly toward the dark at frame left. 0.8 to 3.2 seconds: [[asset:djr2_aifei_face_v2]]'s eyes slide to the left as her long nails tap the coffin rim. 3.2 to 5.8 seconds: [[asset:djr2_aifei_face_v2]]'s eyelids lower halfway, her fingers spreading flat on the rim. 5.8 to 8.3 seconds: [[asset:djr2_aifei_face_v2]]'s eyes lift and fix on the dark, her hand closing on the rim, her jaw setting. 8.3 to 8.70833 seconds: [[asset:djr2_aifei_face_v2]] draws one slow breath, her cold eyes on the dark. The voice performance is the primary focus. The visual content is unimportant. Focus the generation on the voice, pacing, breathing, pauses, emotion, and performance. [[asset:djr2_aifei_face_v2]] is the corpse queen of an ancient tomb, consort of the corpse king; she speaks toward the dark at frame left, half to herself, to her absent son. She has just sensed that her son has slipped out of the tomb into the night again. She was resting still and calm in her coffin, but this pricks her with cold annoyance; then a mother's indulgence softens it, until her caution hardens into an order. Her voice is a mature woman's of about forty-five, low, full and steady, with a faint dry rasp in the low notes, like a body long dead. Centuries of ruling the tomb have made her calm and cold; she speaks low and quiet, because her quiet words are always obeyed. Before speaking she turns her head slowly toward the dark and draws one slow, cold breath. The words are thought and spoken in the moment, like a real person in this exact situation. [[asset:djr2_aifei_face_v2]] says this line with the full range of the speaker's own voice. syllables 1–7: unhurried, the end drawn upward as if she already knows the answer, light and cold, because it is only a question so far, a cold, displeased question, while her eyes slide toward the dark at frame left and her fingers tap once on the coffin rim, the long nails clicking; syllables 8–12: slower, trailing off like a sigh, because a mother gives in, softer and lower, as if the anger drains out of her, weary indulgence, while her eyelids lower halfway and her fingers spread flat on the rim; syllables 13–16: slow, each syllable spaced, because she is setting the terms, heavy, pressed down as if laying a stone, a stern condition, while her eyes lift and fix on the dark at frame left and her hand closes slowly on the rim; syllables 17–22: brisk and final, like a door shutting, firm, the last syllable set down hard because it is an order, a cold command, while her jaw sets and her eyes go cold and her fingers press into the stone rim. The final syllable is set down low and hard, clipped short like a command that needs no reply. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in from the speaker's chest to a close shot of the face, the background sliding away behind. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 0–0.8 秒：爱妃慢慢转头看向画面左边的黑暗；0.8–3.2 秒：爱妃眼睛斜向左边，长指甲在棺沿上一点；3.2–5.8 秒：爱妃眼皮半垂，手指在棺沿上摊平；5.8–8.3 秒：爱妃抬眼盯住黑暗，手在棺沿上收紧，下巴一收；8.3–8.70833 秒：爱妃慢慢吸一口气，冷冷地盯着黑暗 爱妃（声音表演是这个任务的重点，画面不重要；生成时集中在声音、节奏、呼吸、停顿、情绪和表演上。）（表演）爱妃是上古古墓里的尸后、尸王的妃子；对着画面左边的黑暗说，半是自言自语，说给不在跟前的儿子听。她刚察觉到儿子又溜出古墓、跑进夜里去了。她本来静静躺在棺里；这一下先冒出冷冷的不满，接着当娘的心软了，最后谨慎压上来，变成一道命令。嗓音是四十五岁上下的中年女人，低、厚、稳，低音里带一点干涩的沙，像死去很久的身子。统领古墓几百年，她冷静、阴冷，从不提高嗓门，因为她轻声说的话从来没人敢不听。开口前她慢慢转头看向黑暗，吸一口慢慢的冷气。这些话是当场想、当场说出来的，像一个真人正处在这个情境里。（试音｜一句里有起有伏）「王儿又溜出去了？」不急，句尾往上带，像早就知道答案、轻而冷，因为这还只是一问、冷冷的、不满的一问，眼睛斜向画面左边的黑暗处，手指在棺沿上点了一下，长指甲嗒的一声；「……罢了，由他去。」放慢，像一声叹气，因为当娘的让步了、更轻更低，像火气散了、无奈的纵容，眼皮半垂，手指在棺沿上摊平；「天亮之前，」慢，一字一顿，因为她在定规矩、重，往下压，像放下一块石头、严厉的条件，眼睛抬起，盯住左边的黑暗，手在棺沿上慢慢收紧；「必须回到墓里。」利落、干脆，像关上一道门、实，最后一个字落死，因为这是命令、冷冷的命令，下巴一收，眼神发冷，手指按进石沿（句尾）最后一个字压低、落实、收得短，像一道不用回话的命令 镜头从说话人胸口推到脸部近景，背景往后滑开。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0 seconds, her long nails click once on the stone rim. At 8.6 seconds, a slow cold breath out. Dead silence deep underground, the small green flames hissing. The voice is close and clear and is the loudest sound in the room; the few on-screen sounds listed here sit beneath it. The soundtrack is this voice, those on-screen sounds and the room's own ambience only.",
+     "sound_zh": "第 0 秒，长指甲在石沿上嗒地一点；第 8.6 秒，一口慢慢的冷气呼出来。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚，是屋里最响的声音；上面写的几个声音都在它下面。只要这个人声、画面里的这几个声音和屋里本来的环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh",
+     "voice_sample": true
+    },
+    {
+     "title": "49｜右边较小的石棺里传出一个阴冷的女声（爱妃）：这孩子的心性，还是没法控制自如",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_coffin_r"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_wanger2",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A low-angle close shot in the ancient tomb chamber deep underground: the face of the corpse prince, turned three-quarters toward frame right, his blood-red eyes glaring at the right, his mouth open, black mist churning beside his face.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】仰拍近景，古墓里：王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1.533 秒：王儿沉着脸，血红的眼睛看着右边 镜头绕到他脸前，停在他气呼呼的脸上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视近景，古墓里：右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 1.533–3.933 秒：小石棺刻花的棺盖上闪过一层淡淡的光；2.03–5.88 秒：爱妃（画外音｜惋惜无奈、苦笑｜悲伤类）说话的人不出镜，声音从右边那具合着的小石棺里传出来；从棺材里传出来，低而冷，带点叹气：逗号停半拍，重音在“还是”，句尾慢慢一叹；3.933–5.883 秒：绿色的灯光在流云纹上晃动；5.883–6.58333 秒：小石棺刻花的棺盖上闪过一层淡淡的光 镜头慢慢飘向那具小一些的石棺，停在刻花的棺盖近处。",
+     "camera_zh": "镜头绕到他脸前，停在他气呼呼的脸上。 → 镜头慢慢飘向那具小一些的石棺，停在刻花的棺盖近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "这孩子的心性，还是没法控制自如。",
+       "start_seconds": 2.03,
+       "end_seconds": 5.88,
+       "language": "zh",
+       "voiceover": true
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.53,
+       "visual_en": "A low-angle close shot in the ancient tomb chamber deep underground: the face of [[asset:djr2_wanger_face_v2]], turned three-quarters toward frame right, his blood-red eyes glaring at the right, his mouth open, black mist churning beside his face. The action is already underway in the first frame. 0 to 1.533 seconds: [[asset:djr2_wanger_face_v2]] scowls, his blood-red eyes on the right. Exactly one person is in the frame. The camera slides round his face, ending on his sulky scowl. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】仰拍近景，古墓里：王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1.533 秒：王儿沉着脸，血红的眼睛看着右边 镜头绕到他脸前，停在他气呼呼的脸上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.53,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_coffin_r]]: An eye-level close shot in the ancient tomb chamber deep underground: the smaller stone coffin at the right, its lid shut tight, carved with flowing cloud patterns. The action is already underway in the first frame. 1.533 to 3.933 seconds: A faint shimmer passes over the carved lid of the smaller coffin. 2.03 to 5.88 seconds: Over this shot of objects and scenery, a cold voice from inside the closed smaller stone coffin on the right says this line: low and cold, from inside the coffin, half sighing: a half-beat at the comma, the stress on still, the end a slow sigh. 3.933 to 5.883 seconds: The green lamplight flickers over the cloud patterns. 5.883 to 6.58333 seconds: A faint shimmer passes over the carved lid of the smaller coffin. The frame shows only objects and scenery. The frame shows the place and its objects. The camera travels toward the smaller coffin, ending close on its carved lid. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视近景，古墓里：右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 1.533–3.933 秒：小石棺刻花的棺盖上闪过一层淡淡的光；2.03–5.88 秒：爱妃（画外音｜惋惜无奈、苦笑｜悲伤类）说话的人不出镜，声音从右边那具合着的小石棺里传出来；从棺材里传出来，低而冷，带点叹气：逗号停半拍，重音在“还是”，句尾慢慢一叹；3.933–5.883 秒：绿色的灯光在流云纹上晃动；5.883–6.58333 秒：小石棺刻花的棺盖上闪过一层淡淡的光 镜头慢慢飘向那具小一些的石棺，停在刻花的棺盖近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a sulky grunt. At 1.733 seconds, a cold echo from inside the coffin. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声不服气的哼；第 1.733 秒，石棺里一声阴冷的回音。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "51｜右边小石棺的棺盖滑开，一个婀娜的身影坐了起来（爱妃）：这事怪不得王儿",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_coffin_r",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level close shot in the ancient tomb chamber deep underground: the smaller stone coffin at the right, its lid shut tight, carved with flowing cloud patterns.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 0–1.2 秒：小石棺的棺盖轧轧地滑开；1.2–3.503 秒：爱妃婀娜的身影从棺里的黑暗中坐了起来 镜头在小石棺上方慢慢升起，停在从黑暗里坐起来的身影上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 3.503–3.903 秒：爱妃转眼看向左边，深色的嘴唇微微张开；3.9–5.88 秒：爱妃（关切劝慰｜关切类）平静，护着儿子：一口气说完，重音在“怪不得”，句尾落稳；5.883–6.58333 秒：爱妃朝左边歪了歪头，眼神温柔 镜头在昏暗中绕着她转，停在她半明半暗的脸上。",
+     "camera_zh": "镜头在小石棺上方慢慢升起，停在从黑暗里坐起来的身影上。 → 镜头在昏暗中绕着她转，停在她半明半暗的脸上。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "这事怪不得王儿。",
+       "start_seconds": 3.9,
+       "end_seconds": 5.88,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 3.5,
+       "visual_en": "An eye-level close shot in the ancient tomb chamber deep underground: the smaller stone coffin at the right, its lid shut tight, carved with flowing cloud patterns. The action is already underway in the first frame. 0 to 1.2 seconds: The lid of the smaller coffin slides aside with a grinding scrape. 1.2 to 3.503 seconds: The graceful figure of [[asset:djr2_aifei_face_v2]] sits up out of the dark inside the coffin. The frame shows the place and its objects. The camera rises slowly over the smaller coffin, ending on the figure sitting up out of the dark. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：右边那具较小的石棺，棺盖紧紧合着，盖上刻着流云纹。 0–1.2 秒：小石棺的棺盖轧轧地滑开；1.2–3.503 秒：爱妃婀娜的身影从棺里的黑暗中坐了起来 镜头在小石棺上方慢慢升起，停在从黑暗里坐起来的身影上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 3.5,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 3.503 to 3.903 seconds: [[asset:djr2_aifei_face_v2]]'s eyes turn to the left, her dark lips parted. 3.9 to 5.88 seconds: [[asset:djr2_aifei_face_v2]] says this line: calm and protective, taking her son's side: in one breath, the stress on blame, the end settled. 5.883 to 6.58333 seconds: [[asset:djr2_aifei_face_v2]] tilts her head toward the left, her eyes gentle. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera circles round her in the dim light, ending on her half-lit face. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 3.503–3.903 秒：爱妃转眼看向左边，深色的嘴唇微微张开；3.9–5.88 秒：爱妃（关切劝慰｜关切类）平静，护着儿子：一口气说完，重音在“怪不得”，句尾落稳；5.883–6.58333 秒：爱妃朝左边歪了歪头，眼神温柔 镜头在昏暗中绕着她转，停在她半明半暗的脸上。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, stone grinds on stone. At 1.3 seconds, a rustle of silk. At 3.603 seconds, a silken rustle as she sits up straighter. At 5.983 seconds, her sleeve whispers over the coffin rim. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，石头和石头轧轧摩擦；第 1.3 秒，丝绸沙沙一响；第 3.603 秒，她坐直身子，丝衣沙沙一响；第 5.983 秒，她的袖子从棺沿上轻轻拂过。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "52｜爱妃：王儿把分穴移到了地面，借月华炼宝",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_tomb2",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level full shot in the ancient tomb chamber deep underground: the three stone coffins side by side; at the left the corpse prince stands in his open coffin wrapped in black mist; at the right the corpse queen sits up in the open smaller coffin; the largest coffin in the middle is shut.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】平视全景，古墓里：三具石棺并排；左边，王儿站在掀开了盖子的石棺里，周身黑气；右边，爱妃坐在掀开了盖子的小石棺里；中间最大的石棺合着。 0–1 秒：王儿把头转向爱妃，爱妃转向中间的石棺 镜头横过三具石棺，停在右边坐起来的女子身上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，柔柔地开口；1.4–5.5 秒：爱妃（平静解释｜平静类）柔柔地讲：逗号停半拍，重音在“月华”，句尾顺滑；5.5–6.58333 秒：爱妃的手指顺着棺沿滑过，眼睛看着左边 镜头朝她飘近，停在她温柔的眼睛近处。",
+     "camera_zh": "镜头横过三具石棺，停在右边坐起来的女子身上。 → 镜头朝她飘近，停在她温柔的眼睛近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "王儿把分穴移到了地面，借月华炼宝。",
+       "start_seconds": 1.4,
+       "end_seconds": 5.5,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "An eye-level full shot in the ancient tomb chamber deep underground: the three stone coffins side by side; at the left [[asset:djr2_wanger_face_v2]] stands in his open coffin wrapped in black mist; at the right [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin; the largest coffin in the middle is shut. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]] turns his head toward [[asset:djr2_aifei_face_v2]], and [[asset:djr2_aifei_face_v2]] turns toward the middle coffin. Exactly two people are in the frame, each shown once. The camera glides across the three coffins, ending on the woman sitting up at the right. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】平视全景，古墓里：三具石棺并排；左边，王儿站在掀开了盖子的石棺里，周身黑气；右边，爱妃坐在掀开了盖子的小石棺里；中间最大的石棺合着。 0–1 秒：王儿把头转向爱妃，爱妃转向中间的石棺 镜头横过三具石棺，停在右边坐起来的女子身上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left as she begins, her voice gentle. 1.4 to 5.5 seconds: [[asset:djr2_aifei_face_v2]] says this line: telling it gently: a half-beat at the comma, the stress on moonlight, the end smooth. 5.5 to 6.58333 seconds: [[asset:djr2_aifei_face_v2]]'s fingers trail along the rim of the coffin, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her, ending close on her gentle eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，柔柔地开口；1.4–5.5 秒：爱妃（平静解释｜平静类）柔柔地讲：逗号停半拍，重音在“月华”，句尾顺滑；5.5–6.58333 秒：爱妃的手指顺着棺沿滑过，眼睛看着左边 镜头朝她飘近，停在她温柔的眼睛近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, the black mist stirs. At 1.1 seconds, a low, cold sigh. At 5.6 seconds, her nails tap the stone rim. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，黑雾翻动；第 1.1 秒，一声低低的冷叹；第 5.6 秒，她的指甲在石棺沿上轻轻一点。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "53｜爱妃：一群修士闯了进来，都被他撕成了碎片",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_wanger",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A low-angle medium close shot in the ancient tomb chamber deep underground: the corpse prince stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿得意又凶狠地扬起下巴，眼睛看着右边 镜头在他面前升起，停在他又凶狠又得意的脸上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，神情冷淡平静；1.4–5.75 秒：爱妃（平静解释｜平静类）冷冷地说起这场屠杀，像说家常：逗号停半拍，重音在“撕成了碎片”，句尾轻快，几乎有点得意；5.75–6.58333 秒：爱妃冷冷地眯起眼，看着左边 镜头慢慢绕着她转，停在她苍白冰冷的脸上。",
+     "camera_zh": "镜头在他面前升起，停在他又凶狠又得意的脸上。 → 镜头慢慢绕着她转，停在她苍白冰冷的脸上。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "一群修士闯了进来，都被他撕成了碎片。",
+       "start_seconds": 1.4,
+       "end_seconds": 5.75,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "A low-angle medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_wanger_face_v2]] stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]]'s jaw juts out proudly and savagely, his eyes on the right. Exactly one person is in the frame. The camera rises in front of him, ending on his savage, proud face. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿得意又凶狠地扬起下巴，眼睛看着右边 镜头在他面前升起，停在他又凶狠又得意的脸上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left, cold and calm. 1.4 to 5.75 seconds: [[asset:djr2_aifei_face_v2]] says this line: coolly matter-of-fact about the slaughter: a half-beat at the comma, the stress on torn to pieces, the end light, almost pleased. 5.75 to 6.58333 seconds: [[asset:djr2_aifei_face_v2]]'s eyes narrow with cold pleasure, on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera circles slowly round her, ending on her pale, cold face. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，神情冷淡平静；1.4–5.75 秒：爱妃（平静解释｜平静类）冷冷地说起这场屠杀，像说家常：逗号停半拍，重音在“撕成了碎片”，句尾轻快，几乎有点得意；5.75–6.58333 秒：爱妃冷冷地眯起眼，看着左边 镜头慢慢绕着她转，停在她苍白冰冷的脸上。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a low growling laugh. At 1.1 seconds, a delicate sniff. At 5.85 seconds, a low, cold laugh. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声低沉的咕噜笑；第 1.1 秒，她轻轻抽了下鼻子；第 5.85 秒，一声低低的冷笑。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "54｜爱妃：只有一个人认出了王儿，跪地求饶，甘愿被下禁制",
+     "duration_seconds": 8.0,
+     "generation_seconds": 8.0,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_tomb2",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level full shot in the ancient tomb chamber deep underground: the three stone coffins side by side; at the left the corpse prince stands in his open coffin wrapped in black mist; at the right the corpse queen sits up in the open smaller coffin; the largest coffin in the middle is shut.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】平视全景，古墓里：三具石棺并排；左边，王儿站在掀开了盖子的石棺里，周身黑气；右边，爱妃坐在掀开了盖子的小石棺里；中间最大的石棺合着。 0–1 秒：王儿哼了一声，抱起胳膊，爱妃理了理袖子 镜头在石棺前沉到低处，停在右边的女子身上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，嘴边挂着冷冷的轻蔑；1.4–6.87 秒：爱妃（冷嘲热讽｜冷嘲类）声音里带着冷冷的笑意：每个逗号停半拍，重音在“跪地求饶”，句尾轻蔑；6.87–8 秒：爱妃轻蔑地扬了扬眉，看着左边 镜头推向她的脸，停在她轻蔑的眼睛近处。",
+     "camera_zh": "镜头在石棺前沉到低处，停在右边的女子身上。 → 镜头推向她的脸，停在她轻蔑的眼睛近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "只有一个人认出了王儿，跪地求饶，甘愿被下禁制。",
+       "start_seconds": 1.4,
+       "end_seconds": 6.87,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "An eye-level full shot in the ancient tomb chamber deep underground: the three stone coffins side by side; at the left [[asset:djr2_wanger_face_v2]] stands in his open coffin wrapped in black mist; at the right [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin; the largest coffin in the middle is shut. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]] snorts and folds his arms, and [[asset:djr2_aifei_face_v2]] smooths her sleeve. Exactly two people are in the frame, each shown once. The camera sinks low in front of the coffins, ending on the woman at the right. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】平视全景，古墓里：三具石棺并排；左边，王儿站在掀开了盖子的石棺里，周身黑气；右边，爱妃坐在掀开了盖子的小石棺里；中间最大的石棺合着。 0–1 秒：王儿哼了一声，抱起胳膊，爱妃理了理袖子 镜头在石棺前沉到低处，停在右边的女子身上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 8.0,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left, cool scorn on her lips. 1.4 to 6.87 seconds: [[asset:djr2_aifei_face_v2]] says this line: cool scorn under the calm: a half-beat at each comma, the stress on begged for his life, the end scornful. 6.87 to 8 seconds: [[asset:djr2_aifei_face_v2]]'s brows lift in scorn, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her face, ending close on her scornful eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，嘴边挂着冷冷的轻蔑；1.4–6.87 秒：爱妃（冷嘲热讽｜冷嘲类）声音里带着冷冷的笑意：每个逗号停半拍，重音在“跪地求饶”，句尾轻蔑；6.87–8 秒：爱妃轻蔑地扬了扬眉，看着左边 镜头推向她的脸，停在她轻蔑的眼睛近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a snort. At 1.1 seconds, a scornful breath through her nose. At 6.97 seconds, a cold little laugh. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声哼；第 1.1 秒，她鼻子里轻蔑地出了口气；第 6.97 秒，一声冷冷的轻笑。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "55｜爱妃：那人叫金元。他献了一计：把藏着分神的奇宝，卖给落单的散修",
+     "duration_seconds": 9.416666666666666,
+     "generation_seconds": 9.416666666666666,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_wanger2",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A low-angle close shot in the ancient tomb chamber deep underground: the face of the corpse prince, turned three-quarters toward frame right, his blood-red eyes glaring at the right, his mouth open, black mist churning beside his face.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】仰拍近景，古墓里：王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1 秒：王儿血红的眼睛往右一瞟 镜头从他脸旁滑过，停在他血红的眼睛上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，眼里闪着狡黠的光；1.4–8.3 秒：爱妃（平静解释｜平静类）把计策摊开讲：第一个句号停一拍，冒号和逗号各停半拍，重音在“落单的散修”，句尾狡黠；8.3–9.41667 秒：爱妃的手指在半空一翻，像在递出什么，眼睛看着左边 镜头绕着她飘，停在她半明半暗、狡黠的脸上。",
+     "camera_zh": "镜头从他脸旁滑过，停在他血红的眼睛上。 → 镜头绕着她飘，停在她半明半暗、狡黠的脸上。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "那人叫金元。他献了一计：把藏着分神的奇宝，卖给落单的散修。",
+       "start_seconds": 1.4,
+       "end_seconds": 8.3,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "A low-angle close shot in the ancient tomb chamber deep underground: the face of [[asset:djr2_wanger_face_v2]], turned three-quarters toward frame right, his blood-red eyes glaring at the right, his mouth open, black mist churning beside his face. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]]'s blood-red eyes flick to the right. Exactly one person is in the frame. The camera slides past his face, ending on his red eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】仰拍近景，古墓里：王儿的脸，四分之三朝画面右边，血红的眼睛瞪着右边，嘴张着，脸边黑气翻滚。 0–1 秒：王儿血红的眼睛往右一瞟 镜头从他脸旁滑过，停在他血红的眼睛上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 9.416666666666666,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left, a sly gleam in them. 1.4 to 8.3 seconds: [[asset:djr2_aifei_face_v2]] says this line: laying out the scheme: a beat at the first full stop, a half-beat at the colon and the comma, the stress on lone rogue cultivators, the end sly. 8.3 to 9.41667 seconds: [[asset:djr2_aifei_face_v2]]'s fingers turn in the air as if offering something, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera circles round her, ending on her sly, half-lit face. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃看着左边，眼里闪着狡黠的光；1.4–8.3 秒：爱妃（平静解释｜平静类）把计策摊开讲：第一个句号停一拍，冒号和逗号各停半拍，重音在“落单的散修”，句尾狡黠；8.3–9.41667 秒：爱妃的手指在半空一翻，像在递出什么，眼睛看着左边 镜头绕着她飘，停在她半明半暗、狡黠的脸上。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a low grunt. At 1.1 seconds, her nails click on the stone rim. At 8.4 seconds, her sleeve rustles. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声低低的哼；第 1.1 秒，她的指甲在石棺沿上嗒地一点；第 8.4 秒，她的袖子沙沙一响。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "56｜爱妃：再引他们来古墓，乖乖送上元神",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_lamp",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level close shot in the ancient tomb chamber deep underground: a stone lamp on the wall, its small green flame flickering, faded ancient reliefs carved in the stone wall below it.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–1.883 秒：绿色的小火苗一跳一暗 镜头飘过晃动的石灯，停在绿色的火苗上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1.883–2.283 秒：爱妃看着左边，舒服地半眯着眼；2.28–5.88 秒：爱妃（冷嘲热讽｜冷嘲类）冷而不急，带着狠劲：逗号停半拍，重音在“乖乖”，句尾低而慢；5.883–6.58333 秒：爱妃深色的嘴唇微微张开，舒服地看着左边 镜头朝她推近，停在她舒服地半眯着的眼睛近处。",
+     "camera_zh": "镜头飘过晃动的石灯，停在绿色的火苗上。 → 镜头朝她推近，停在她舒服地半眯着的眼睛近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "再引他们来古墓，乖乖送上元神。",
+       "start_seconds": 2.28,
+       "end_seconds": 5.88,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.88,
+       "visual_en": "An eye-level close shot in the ancient tomb chamber deep underground: a stone lamp on the wall, its small green flame flickering, faded ancient reliefs carved in the stone wall below it. The action is already underway in the first frame. 0 to 1.883 seconds: The small green flame leaps and gutters. The frame shows the place and its objects. The camera sweeps past the flickering lamp, ending on the green flame. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–1.883 秒：绿色的小火苗一跳一暗 镜头飘过晃动的石灯，停在绿色的火苗上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.88,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1.883 to 2.283 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left, half closed with pleasure. 2.28 to 5.88 seconds: [[asset:djr2_aifei_face_v2]] says this line: cold and unhurried, with cruel relish: a half-beat at the comma, the stress on obediently, the end low and slow. 5.883 to 6.58333 seconds: [[asset:djr2_aifei_face_v2]]'s dark lips part as she breathes in pleasure, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her, ending close on her pleased, half-closed eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1.883–2.283 秒：爱妃看着左边，舒服地半眯着眼；2.28–5.88 秒：爱妃（冷嘲热讽｜冷嘲类）冷而不急，带着狠劲：逗号停半拍，重音在“乖乖”，句尾低而慢；5.883–6.58333 秒：爱妃深色的嘴唇微微张开，舒服地看着左边 镜头朝她推近，停在她舒服地半眯着的眼睛近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, the flame gives a sharp hiss. At 1.983 seconds, a long, pleased breath. At 5.983 seconds, a purring little laugh. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，火苗嘶地一响；第 1.983 秒，一口舒服的长气；第 5.983 秒，一声呢喃般的轻笑。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "57｜爱妃：只有金刚罩的佛性，掩得住尸气。我还嘱咐他，别去惹结丹以上的修士",
+     "duration_seconds": 10.125,
+     "generation_seconds": 10.125,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_wanger",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A low-angle medium close shot in the ancient tomb chamber deep underground: the corpse prince stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿在石棺里烦躁地动来动去，眼睛看着右边 镜头在黑气里绕着他转，停在他烦躁的眼睛上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃耐心地看着左边；1.4–9.05 秒：爱妃（平静解释｜平静类）耐心地解释：逗号停半拍，重音在“佛性”，句号停一拍；第二句轻一点，逗号停半拍，重音在“结丹以上”，句尾一本正经；9.05–10.125 秒：爱妃一本正经地竖起一根手指，看着左边 镜头朝她飘近，停在她耐心的眼睛上。",
+     "camera_zh": "镜头在黑气里绕着他转，停在他烦躁的眼睛上。 → 镜头朝她飘近，停在她耐心的眼睛上。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "只有金刚罩的佛性，掩得住尸气。我还嘱咐他，别去惹结丹以上的修士。",
+       "start_seconds": 1.4,
+       "end_seconds": 9.05,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "A low-angle medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_wanger_face_v2]] stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]] shifts restlessly in his coffin, his eyes on the right. Exactly one person is in the frame. The camera circles him in the black mist, ending on his restless eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿在石棺里烦躁地动来动去，眼睛看着右边 镜头在黑气里绕着他转，停在他烦躁的眼睛上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 10.125,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s eyes are on the left, patient. 1.4 to 9.05 seconds: [[asset:djr2_aifei_face_v2]] says this line: explaining patiently: a half-beat at the comma, the stress on Buddhist nature, a beat at the full stop; the second sentence lighter, a half-beat at the comma, the stress on above Core Formation, the end prim. 9.05 to 10.125 seconds: [[asset:djr2_aifei_face_v2]] lifts one finger primly, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her, ending on her patient eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃耐心地看着左边；1.4–9.05 秒：爱妃（平静解释｜平静类）耐心地解释：逗号停半拍，重音在“佛性”，句号停一拍；第二句轻一点，逗号停半拍，重音在“结丹以上”，句尾一本正经；9.05–10.125 秒：爱妃一本正经地竖起一根手指，看着左边 镜头朝她飘近，停在她耐心的眼睛上。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, the black mist churns. At 1.1 seconds, a patient breath. At 9.15 seconds, her sleeve swishes as she lifts a finger. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，黑气翻滚；第 1.1 秒，一口耐心的气；第 9.15 秒，她竖起手指时袖子唰地一响。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "62｜爱妃面露忧色：方尖山那对双魔，莫不是想引你离开古墓？",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_coffin_m2",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A high-angle close shot looking down in the ancient tomb chamber deep underground: the lid of the middle stone coffin, carved with ancient patterns under thick dust, a wisp of black mist rising slowly from the crack along its edge.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】俯拍近景，古墓里：从上往下拍中间那具石棺的棺盖，盖上刻着古老的花纹，积着厚厚的灰，一缕黑气从棺缝里慢慢升起。 0–1 秒：中间石棺上的黑气慢慢落下 镜头从上方沉向棺盖，停在慢慢落下的黑气上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃皱起眉，看着左边；1.4–6 秒：爱妃（关切劝慰｜关切类）担心，提醒他小心：逗号停半拍，重音在“引你离开”，问句着急地往上扬；6–7.29167 秒：爱妃朝左边探过身去，眼神着急 镜头推向她担忧的脸，停在她着急的眼睛近处。",
+     "camera_zh": "镜头从上方沉向棺盖，停在慢慢落下的黑气上。 → 镜头推向她担忧的脸，停在她着急的眼睛近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "方尖山那对双魔，莫不是想引你离开古墓？",
+       "start_seconds": 1.4,
+       "end_seconds": 6.0,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "A high-angle close shot looking down in the ancient tomb chamber deep underground: the lid of the middle stone coffin, carved with ancient patterns under thick dust, a wisp of black mist rising slowly from the crack along its edge. The action is already underway in the first frame. 0 to 1 seconds: The black mist over the middle coffin settles slowly. The frame shows the place and its objects. From above the camera sinks toward the lid, ending on the settling black mist. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】俯拍近景，古墓里：从上往下拍中间那具石棺的棺盖，盖上刻着古老的花纹，积着厚厚的灰，一缕黑气从棺缝里慢慢升起。 0–1 秒：中间石棺上的黑气慢慢落下 镜头从上方沉向棺盖，停在慢慢落下的黑气上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s brows knit, her eyes on the left. 1.4 to 6 seconds: [[asset:djr2_aifei_face_v2]] says this line: worried, urging him to be careful: a half-beat at the comma, the stress on lure you out, the question anxious and rising. 6 to 7.29167 seconds: [[asset:djr2_aifei_face_v2]] leans toward the left, her eyes anxious. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her worried face, ending close on her anxious eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃皱起眉，看着左边；1.4–6 秒：爱妃（关切劝慰｜关切类）担心，提醒他小心：逗号停半拍，重音在“引你离开”，问句着急地往上扬；6–7.29167 秒：爱妃朝左边探过身去，眼神着急 镜头推向她担忧的脸，停在她着急的眼睛近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a thin hiss. At 1.1 seconds, a worried breath. At 6.1 seconds, her silk sleeve brushes the coffin rim. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声细细的嘶；第 1.1 秒，一口担忧的气；第 6.1 秒，她的丝袖擦过棺沿。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "63｜爱妃：我们三人的元神，早和这古墓连在一起了",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声",
+      "王儿"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_wanger",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. A low-angle medium close shot in the ancient tomb chamber deep underground: the corpse prince stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿的眼睛在右边的石棺之间来回转 镜头绕着他飘，停在他烦躁的眼睛上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃神色郑重地看着左边；1.4–6 秒：爱妃（关切劝慰｜关切类）轻而郑重：逗号停半拍，重音在“连在一起”，句尾低下去；6–7.29167 秒：爱妃一只手按在棺沿上，看着左边 镜头慢慢绕着她转，停在她郑重的脸上。",
+     "camera_zh": "镜头绕着他飘，停在他烦躁的眼睛上。 → 镜头慢慢绕着她转，停在她郑重的脸上。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "我们三人的元神，早和这古墓连在一起了。",
+       "start_seconds": 1.4,
+       "end_seconds": 6.0,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 1.0,
+       "visual_en": "A low-angle medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_wanger_face_v2]] stands in the open coffin at the left, seen from the chest up, turned three-quarters toward frame right, black mist swirling around him, his blood-red eyes glaring at the right, one fist pressed to his chest. The action is already underway in the first frame. 0 to 1 seconds: [[asset:djr2_wanger_face_v2]]'s eyes dart between the coffins at the right. Exactly one person is in the frame. The camera circles round him, ending on his restless eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】仰拍中近景，古墓里：王儿站在掀开了盖子的左边石棺里，胸口以上，四分之三朝画面右边，周身缭绕着黑气，血红的眼睛瞪着右边，一只拳头捶在胸口上。 0–1 秒：王儿的眼睛在右边的石棺之间来回转 镜头绕着他飘，停在他烦躁的眼睛上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 1.0,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 1 to 1.4 seconds: [[asset:djr2_aifei_face_v2]]'s grave eyes are on the left. 1.4 to 6 seconds: [[asset:djr2_aifei_face_v2]] says this line: soft and grave: a half-beat at the comma, the stress on bound to this tomb, the end low. 6 to 7.29167 seconds: [[asset:djr2_aifei_face_v2]] lays one hand on the rim of her coffin, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera circles slowly round her, ending on her grave face. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 1–1.4 秒：爱妃神色郑重地看着左边；1.4–6 秒：爱妃（关切劝慰｜关切类）轻而郑重：逗号停半拍，重音在“连在一起”，句尾低下去；6–7.29167 秒：爱妃一只手按在棺沿上，看着左边 镜头慢慢绕着她转，停在她郑重的脸上。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a low grunt. At 1.1 seconds, a slow breath. At 6.1 seconds, her palm settles on the stone. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，一声低低的哼；第 1.1 秒，一口慢慢的气；第 6.1 秒，她的手掌落在石头上。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "66｜爱妃：那件金刚罩，总得抢回来",
+     "duration_seconds": 6.583333333333333,
+     "generation_seconds": 6.583333333333333,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [
+      "爱妃新声"
+     ],
+     "asset_keys": [
+      "djr2_e09_aifei"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e09_lamp",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level close shot in the ancient tomb chamber deep underground: a stone lamp on the wall, its small green flame flickering, faded ancient reliefs carved in the stone wall below it.",
+     "visual_zh": "【机位1】【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–2.633 秒：绿色的小火苗猛地蹿起 镜头飘过石灯，停在蹿起的火苗上。 【机位2】【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 2.633–3.033 秒：爱妃的眼神冷硬地落在左边；3.03–5.88 秒：爱妃（从容强硬、冷静决断｜号令类）平静里透出硬：逗号停半拍，重音在“抢回来”，句尾坚决；5.883–6.58333 秒：爱妃的手指紧紧扣住棺沿，看着左边 镜头朝她推近，停在她变硬的眼神近处。",
+     "camera_zh": "镜头飘过石灯，停在蹿起的火苗上。 → 镜头朝她推近，停在她变硬的眼神近处。",
+     "dialogue": [
+      {
+       "speaker": "爱妃新声",
+       "text": "那件金刚罩，总得抢回来。",
+       "start_seconds": 3.03,
+       "end_seconds": 5.88,
+       "language": "zh"
+      }
+     ],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 2.63,
+       "visual_en": "An eye-level close shot in the ancient tomb chamber deep underground: a stone lamp on the wall, its small green flame flickering, faded ancient reliefs carved in the stone wall below it. The action is already underway in the first frame. 0 to 2.633 seconds: The small green flame flares up suddenly. The frame shows the place and its objects. The camera sweeps past the lamp, ending on the flame flaring up. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】平视近景，古墓里：墙上一盏石灯，绿色的小火苗晃动着，灯下的石壁上刻着模糊的古老浮雕。 0–2.633 秒：绿色的小火苗猛地蹿起 镜头飘过石灯，停在蹿起的火苗上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 2.63,
+       "end_seconds": 6.583333333333333,
+       "visual_en": "Hard cut to a new camera angle of the same moment, matching the composition of [[asset:djr2_e09_aifei]]: An eye-level medium close shot in the ancient tomb chamber deep underground: [[asset:djr2_aifei_face_v2]] sits up in the open smaller coffin at the right, seen from the waist up, turned three-quarters toward frame left, the dim green lamplight lighting half of her face, her eyes on the left. The action is already underway in the first frame. 2.633 to 3.033 seconds: [[asset:djr2_aifei_face_v2]]'s eyes harden on the left. 3.03 to 5.88 seconds: [[asset:djr2_aifei_face_v2]] says this line: the calm gone hard: a half-beat at the comma, the stress on take it back, the end firm. 5.883 to 6.58333 seconds: [[asset:djr2_aifei_face_v2]]'s fingers curl tight on the coffin rim, her eyes on the left. Only the speaker talks; everyone else in the frame keeps their lips closed. Exactly one person is in the frame. The camera pushes in on her, ending close on her hardening eyes. The camera move is large and clearly visible, and its end framing is very different from its start framing. Every named person's face, hairstyle, ornaments and costume colors stay exactly as in their own reference picture.",
+       "visual_zh": "【时间点：接着上一个机位快结束的那一刻】硬切到第 2 个机位：平视中近景，古墓里：爱妃坐在右边掀开了盖子的小石棺里，腰部以上，四分之三朝画面左边，昏暗的绿光只照亮她半边脸，眼睛看着左边。 2.633–3.033 秒：爱妃的眼神冷硬地落在左边；3.03–5.88 秒：爱妃（从容强硬、冷静决断｜号令类）平静里透出硬：逗号停半拍，重音在“抢回来”，句尾坚决；5.883–6.58333 秒：爱妃的手指紧紧扣住棺沿，看着左边 镜头朝她推近，停在她变硬的眼神近处。",
+       "dialogue_indices": [
+        0
+       ]
+      }
+     ],
+     "sound_en": "At 0.2 seconds, the flame flares with a whoosh. At 2.733 seconds, a sharp breath. At 5.983 seconds, her nails scrape the stone. Dead silence deep underground, the small green flames hissing. The voices are close and clear. Every sound effect is loud, crisp and punchy and lands exactly on the second it belongs to, clearly louder than the wind and ambience. The soundtrack is on-screen sound effects and natural ambience only.",
+     "sound_zh": "第 0.2 秒，火苗呼地一窜；第 2.733 秒，一口急促的气；第 5.983 秒，她的指甲刮过石头。地底深处一片死寂，绿色的小火苗嘶嘶作响。人声近而清楚。每个音效响亮、干脆，正好落在写的那一秒，明显盖过风声和环境声。只要画面里的东西发出的声音和环境声，没有音乐。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    }
+   ]
+  }
+ ]
+}
