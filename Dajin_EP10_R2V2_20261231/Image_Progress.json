@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 12,
+  "completed_png_count": 13,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -193,6 +193,25 @@
         "/tmp/ep10-plate-ref.png"
       ],
       "quality_check": "Compared to exactEP06 prop: closed bamboo end caps, weathered honey-brown cylinder and tied cord, horizontal on white-jade table corner. Palm-sized243 disk cloud rim matches entrance; bright soft indoor light.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "8a34d0db4eceb7faba70faf5176baa1638f66a1b"
+    },
+    "djr2_e10_touch.png": {
+      "sha": "54651563f007f9046accfae2212b0a722bb76b68",
+      "sha256": "b3eb6c96f4c4f459d4209da805ca86db4beab3f19d3849d5e9aaa375134872d2",
+      "bytes": 2243455,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-6f4dca41-7f98-4f76-9bf4-957c5be851ca.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/tmp/ep10-plate-ref.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Han waist-up seated3/4right, looks DOWN at fingers flat on white-jade tabletop; horizontal closed bamboo tube and243 disk at corner; bright warm-white hall.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
