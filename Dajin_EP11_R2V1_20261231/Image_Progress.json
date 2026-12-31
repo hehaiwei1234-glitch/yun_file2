@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 69,
+  "completed_png_count": 70,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -488,6 +488,21 @@
       "sha256": "ddef4fa4914861d29813ca1a0a12d6589c2115d7a686ed6ab70652b8df59a524",
       "qc": "Visually checked medium shot of Han Li with both hands down, billowing plain scholar sleeves, vertical teal-green qi surge, distant snow peaks through ochre fog.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_surge.png"
+    },
+    "djr2_e11_ks_c2.png": {
+      "bytes": 2321272,
+      "sha256": "c1f65eb4141127f3f63108217841aa3af1c179bb2a5f64ace91141768be090e0",
+      "blob_sha": "df78715b435cc95038df58c08b03a050becfee8c",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked current approved Kuangsha, eye-level close shot, gaze left, black feathers and dark gauze, yellow gourd crown visible at bottom, ochre sand fog.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ks_c2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/gourd.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
     }
   }
 }
