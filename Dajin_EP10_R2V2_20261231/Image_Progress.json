@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 74,
+  "completed_png_count": 75,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1209,6 +1209,23 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-14de3a1d-c7a4-4a19-93a0-fef0e1446bee.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep10/images/dj_kezhan_face.png",
+        "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_bed.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/medicine-bottle-detail.png"
+      ],
+      "quality_check": "已核对后院/山顶对应初帧：磕头时额头触地、韩立仍在，院空镜仅老人；普通瓷瓶同款；山顶星夜与完整未开孔青砖，指尖仅一点青光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "84a42cad2205b57b5ef78bab90e52d1d11f5d8b9"
+    },
+    "djr2_e10_yard_empty.png": {
+      "sha": "83376218364e5f401fc55d44389e4f9fbb9940c0",
+      "sha256": "d009f594610c07b572ca7719cec80de40384d4baa92f236f3c609901b2f675e9",
+      "bytes": 2321605,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-5260ada5-8a8b-48f2-b286-3619ac3669a4.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep10/images/dj_kezhan_face.png",
         "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_bed.png",
