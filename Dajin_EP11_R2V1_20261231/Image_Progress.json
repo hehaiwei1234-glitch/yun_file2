@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 63,
+  "completed_png_count": 64,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -446,6 +446,13 @@
       "sha256": "0ed585d3ce7716064f0e4c3325c8d7ed84703b1b9ab715d1a7f5425790b4cd0f",
       "qc": "Visually checked approved black-feather Kuangsha upright standing on floating yellow gourd, arms folded, gaze left, sand haze and distant snowy ridges.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ks_mid.png"
+    },
+    "djr2_e11_sand_blue.png": {
+      "blob_sha": "c5eefd1aa62623a2440edc8fd9ff0215962ea19b",
+      "bytes": 2070478,
+      "sha256": "55f1e74b829afc37f4237248e05a383a6ca3d8e3fa197596e56c6c2f331e10ba",
+      "qc": "Visually checked churning ochre sand close-up with innumerable small blue crystal grains, no characters or extraneous objects, sand reference colour.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sand_blue.png"
     }
   }
 }
