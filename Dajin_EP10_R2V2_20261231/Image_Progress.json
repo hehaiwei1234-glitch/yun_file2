@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 8,
+  "completed_png_count": 9,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -129,6 +129,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Cousin resemblance deliberately preserved per V2 script; older cousin has longer oval face, less full cheeks, narrower mouth expression and one jade-pin bun; pale yellow robe. Compared with old female references.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5b8d75e669fadd816ca29513a7e75a7d26ef54b3"
+    },
+    "djr2_e10_hall.png": {
+      "sha": "ddf1d6428316eac7207c7d16b04d3b3863ebe85d",
+      "sha256": "c0c508d46f5ac2f8340b2f55c661fd34e2d09faed3bc4f72aaf70685a6a85b31",
+      "bytes": 2701012,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "High-angle bright jade-table auction hall, dense200-300 cultivator crowd, tiny Han in lower aisle and navy mustached auctioneer on front raised platform with jade box; warm-white soft light and cold-grey architecture verified.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
