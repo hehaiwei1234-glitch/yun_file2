@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 84,
+  "completed_png_count": 85,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1388,6 +1388,22 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-0e0e04e1-6480-461c-af24-cefb75b0cd1f.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep10/v3/hill-night-environment.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "最后四图逐张核对：空山仅一道向远处飞离的青虹；水幕近景无人物；瀑布空镜已去掉韩立；单化身青灰脸绿眼张口，脚下悬空，雪峰在远下方。均独立原图。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "4e723047f9fc87c7cb2dfb20a0a1c8964825549a"
+    },
+    "djr2_e10_falls_close.png": {
+      "sha": "8fcd637c072eb53772cf88bb412559bd3096eaa3",
+      "sha256": "75cd62c417c01d8efd8aaef2de98b7b4cefb5d8cdca30f6fbbded8fde6c96e9b",
+      "bytes": 2480367,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-26a98251-2788-4662-8d62-ca383c337885.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep10/v3/waterfall-mid-detail.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "最后四图逐张核对：空山仅一道向远处飞离的青虹；水幕近景无人物；瀑布空镜已去掉韩立；单化身青灰脸绿眼张口，脚下悬空，雪峰在远下方。均独立原图。",
