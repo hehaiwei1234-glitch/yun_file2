@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 77,
+  "completed_png_count": 78,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -1266,6 +1266,24 @@
         "/workspace/scratch/170ffca098d5/ep10/v3/night-palette-sky.png"
       ],
       "quality_check": "已核对后院/山顶对应初帧：磕头时额头触地、韩立仍在，院空镜仅老人；普通瓷瓶同款；山顶星夜与完整未开孔青砖，指尖仅一点青光。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "2caed40e9e99054910859d1bd9866475fdeafabb"
+    },
+    "djr2_e10_hill_catch.png": {
+      "sha": "5b65c35de2e117c019f070ba5e5fcaa1b299d0e4",
+      "sha256": "f1acf7641d3f6a907db79ac2de8af15f4797839c63559801993cbcfc94b9bf21",
+      "bytes": 2204484,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-71e08a95-b84a-4760-a675-e058cda01c52.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
+        "/workspace/scratch/170ffca098d5/ep10/v3/night-palette-sky.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/hill-night-environment.png"
+      ],
+      "quality_check": "已核对山顶深夜星空及固定韩立/大衍身份，玉简和单叠文书、圆孔及落物初帧正确；现身前右侧留空，现身后透明灵体在右，均独立原图。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
