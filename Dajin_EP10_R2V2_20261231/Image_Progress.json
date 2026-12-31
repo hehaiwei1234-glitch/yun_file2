@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 21,
+  "completed_png_count": 22,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -353,6 +353,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Han alone in warm private side room holds1 THUMB-SIZED red crystal at eye height and studies it; scholar face, robe and natural warm skin checked.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "2d14395e2a384519168712a9b763589498c0a8b9"
+    },
+    "djr2_e10_bald_empty.png": {
+      "sha": "3393f3d1f75558181aed529fad14df7a5565a661",
+      "sha256": "1776c9a95cf2d3155d79e2bdf6195672732ee0091f3bae5e05fcc4b98a89d300",
+      "bytes": 2116670,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-1f15b449-e547-4913-8a06-e0a4fab6aca3.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Bald round-faced clerk alone3/4LEFT, both hands hold open EMPTY matching jade box; no crystals inside; warm-yellow side-room lamps.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
