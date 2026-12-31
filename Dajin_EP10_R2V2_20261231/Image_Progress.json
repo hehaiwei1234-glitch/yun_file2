@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 33,
+  "completed_png_count": 34,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -554,6 +554,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "HanLEFT standing departsLEFT through hall door with back visible; clerkRIGHT seated with EMPTY open matching jadebox watching him,3steps apart; warm lamps.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "0efee7b33b9c2991c0ad1df926aea74448686980"
+    },
+    "djr2_e10_range.png": {
+      "sha": "57aeec7e63fa30411d32e558449faa5c228d6796",
+      "sha256": "1b641a5aeee1f5d4f7e327d11fe8c0977e967a6fca0701fa43800ef048b560c1",
+      "bytes": 2516904,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-13c91d1b-14fb-4a9c-b187-8596a7d0e5a7.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Dawn aerial white ridges and bluegrey valley shadows under pale-gold sky, one thinCYAN travel streak skims ridge deeper into range; no bodies or avatars.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
