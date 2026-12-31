@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 27,
+  "completed_png_count": 28,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -454,6 +454,24 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-3cdb51f9-4d21-436d-9d87-fa5ef2ce5466.png"
       ],
       "quality_check": "Disk height corrected to SHOULDER-level, correct silver243/cloud rim and palm size; Han seated3/4RIGHT looksUPPERRIGHT at auctionstage.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "534bf9a4b403696e9dc743cc630278b52eb4d2eb"
+    },
+    "djr2_e10_lane.png": {
+      "sha": "2797bf598c6ef45f7f967d9c011420b12d7d44ae",
+      "sha256": "3afce3f78f11500c55b6cd98e83c38082478ef8afd725c30b6d2bc23216d8e85",
+      "bytes": 2729848,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-a5f9bafd-61c3-41f5-8eb1-42bf1c2e0a45.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-eb7a132b-17fe-46d7-abaa-072300af582f.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Wide establishing scene: HanLEFT with exact capped bamboo diagonally onBACK approaches KongRIGHT at2-storey timber loft doorway,7-8steps apart; cold grey snowy daylight.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
