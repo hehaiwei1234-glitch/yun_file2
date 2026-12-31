@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 27,
+  "completed_png_count": 28,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -444,6 +444,25 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e9a707fa-cb03-4f5a-91cb-0a01f97d8579.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/generated_images/exec-fd9d5fa7-af57-4851-b3bb-a4f79aa8679f.png"
+      ],
+      "quality_check": "已逐张核对：既定人物脸服、对应手势与晶石数量；会场正面背景为外圈高席位；小厅为暗冷灰石室；玉盘无数字，单独生成原图与素材键对应。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "cf3e6924135d38540218e412fcdd2372a0f1ab5f"
+    },
+    "djr2_e10_seat2.png": {
+      "sha": "9316a8f30ef491550f7843b4bccec5c1dacee7a7",
+      "sha256": "537f397eab1cce68571558c590a5bd56cc9f4e721dd85b0d27a6bb8a9592b286",
+      "bytes": 2253793,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f78db9dc-504c-458a-b293-6a7b192ed198.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/images/dj_lvshan_face.png",
+        "/workspace/scratch/170ffca098d5/ep10/images/dj_huangshan_face.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
       "quality_check": "已逐张核对：既定人物脸服、对应手势与晶石数量；会场正面背景为外圈高席位；小厅为暗冷灰石室；玉盘无数字，单独生成原图与素材键对应。",
       "model": "image_gen",
