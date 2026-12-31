@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 16,
+  "completed_png_count": 17,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -266,6 +266,23 @@
       "refs": [
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/refs/blue-taoist-collar.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/refs/gauze-layer-construction.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "用户已审通过的V3角色；同素材键替换旧男角色模型；独立原图校验一致。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a40ea061bf6620b60243b5b985e79e443ced03d6"
+    },
+    "dj_tuding_face.png": {
+      "sha": "bd1fba787fe3e814609610c8d2b4cccb789e6d05",
+      "sha256": "d8e3f4fb8e1741eb2b97be410f5ff4c3f1e5a86a71aff74c1795e68a170c8255",
+      "bytes": 2116248,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_tuding_face.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/refs/plain-taoist-cloth.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/refs/blue-taoist-collar.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "用户已审通过的V3角色；同素材键替换旧男角色模型；独立原图校验一致。",
