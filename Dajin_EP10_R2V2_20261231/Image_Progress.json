@@ -1,8 +1,8 @@
 {
   "episode": 10,
-  "version": "R2V2",
-  "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
-  "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
+  "version": "R2V3",
+  "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
+  "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
   "completed_png_count": 37,
   "files": {
@@ -134,21 +134,21 @@
       "commit": "5b8d75e669fadd816ca29513a7e75a7d26ef54b3"
     },
     "djr2_e10_hall.png": {
-      "sha": "ddf1d6428316eac7207c7d16b04d3b3863ebe85d",
-      "sha256": "c0c508d46f5ac2f8340b2f55c661fd34e2d09faed3bc4f72aaf70685a6a85b31",
-      "bytes": 2701012,
+      "sha": "aef853fe5b6c678e170a2562a8770468e195cada",
+      "sha256": "2ba5e6edbab13ad7cd615ee2b7f9e8a0d0d2a9475b06823ae770d4aeef51edef",
+      "bytes": 2600940,
       "width": 1672,
       "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-675d376a-4656-4475-ad08-f8b6f3a517c2.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_paimai_face.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/layout-only-input.webp",
+        "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
-      "quality_check": "High-angle bright jade-table auction hall, dense200-300 cultivator crowd, tiny Han in lower aisle and navy mustached auctioneer on front raised platform with jade box; warm-white soft light and cold-grey architecture verified.",
+      "quality_check": "V3圆形阶梯席位围中央圆台，韩立背竹筒于下方过道、拍卖师中央举玉盒；输入室内原图，低饱和深青灰阴影、小火苗与中央冷光，已检查无教堂式布局。",
       "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "5e5206bdaee9bef7536844c478a48e161084e92a"
+      "status": "uploaded_checked"
     },
     "djr2_e10_box.png": {
       "sha": "83aa083f73c3634f9cc6cf3f4d079f8a0d28ded9",
@@ -626,7 +626,8 @@
       ],
       "quality_check": "Exactly3new EP09V3 models in3OPENcoffins: princeLEFTstanding, kingCENTERsitting up grey mist/red eyes with lidGONE, consortRIGHTseated lookingcenter; no avatars; correctlowdais anddim greenlight.",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "3680595a7310f02f7cc27a6020d158211638a1c7"
     }
   }
 }
