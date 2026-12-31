@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 74,
+  "completed_png_count": 75,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -558,6 +558,23 @@
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_side.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_trap_wide.png": {
+      "bytes": 1909518,
+      "sha256": "f4b95a56f9d7a74c008cb9b54e6a52bc2cf8b9226a8920ac213ababfc3631444",
+      "blob_sha": "bff629b7d1eca36e8512b94458bca3ec8ea61456",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked extreme-wide sand dome: Han Li far left, crowned Xuanye centre in grey qi, Kuangsha standing on gourd at right; white whirlwind behind-left and black cloud behind-right, three separate figures over distant snow peaks.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_trap_wide.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/objects-sheet.jpg",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
