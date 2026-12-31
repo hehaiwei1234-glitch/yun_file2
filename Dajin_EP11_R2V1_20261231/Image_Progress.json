@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 82,
+  "completed_png_count": 83,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -669,6 +669,20 @@
       "height": 941,
       "qc": "Visually checked approved Han Li close face with fully closed eyes and green luminescence under facial skin; normal identity retained, no separate mask or premature orbs.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ghostface.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_five_lights.png": {
+      "bytes": 1862126,
+      "sha256": "d2e4215f1f2dd4628b7f296b49bb74e8a61bd54bfa7c898caed86692180e8bee",
+      "blob_sha": "392681a90845eedae83c1d4761ad755db08b0f45",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually counted exactly FIVE separate small green orbs before chest after correcting six-orb draft; Han Li both arms open, plain scholar robe, no extra orbs.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_five_lights.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
