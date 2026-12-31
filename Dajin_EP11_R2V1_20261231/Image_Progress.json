@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 81,
+  "completed_png_count": 82,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -657,6 +657,20 @@
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_cloud_c.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/cloud.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_ghostface.png": {
+      "bytes": 1992826,
+      "sha256": "eecf4fde01770f28feb813fe152120c657857cb141c01bff1a965b6c3eef9695",
+      "blob_sha": "600fb90eaf18950f7a7d36e24443bfcc3bc8707e",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked approved Han Li close face with fully closed eyes and green luminescence under facial skin; normal identity retained, no separate mask or premature orbs.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ghostface.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
