@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 14,
+  "completed_png_count": 15,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -229,6 +229,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Younger green cousin only, round cheeks and two loop buns retained; curious head tilt, gazeLEFT; chest-up seated, bright jade hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "6547cdf24cf9a25700bcc5aee830ab773fe9491c"
+    },
+    "djr2_e10_han_seat.png": {
+      "sha": "dfe2deca24b0d92db99352122365b1d438b4a9c8",
+      "sha256": "529978730060328a5433559122c7ee7a3bc82aedc7c60927b77dbe49fc35adac",
+      "bytes": 2175808,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8941d836-e61d-41c5-a2b9-4a1fd9ac80e6.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Han scholar identity retained, single chest-up seated figure3/4RIGHT, calm gazeRIGHT; no premature raised disk or crystal.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
