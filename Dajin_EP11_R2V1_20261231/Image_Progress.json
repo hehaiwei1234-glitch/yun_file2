@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 75,
+  "completed_png_count": 76,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -575,6 +575,20 @@
         "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/objects-sheet.jpg",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_xy_blood.png": {
+      "bytes": 2171387,
+      "sha256": "f27942d0c96ed59713eb32d79e95338e1f80cc6f6e9e763539943b13cf337176",
+      "blob_sha": "7440d50fc4d754841c9ae2f1f36bd80b2ce190d0",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked low-angle close shot, Xuanye both hands making seal before chest, angry face gazing right, grey qi; no later blood/rune prematurely added.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_blood.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
