@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 15,
+  "completed_png_count": 16,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -246,6 +246,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Han scholar identity retained, single chest-up seated figure3/4RIGHT, calm gazeRIGHT; no premature raised disk or crystal.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "dbafa2462f3405c113c07d1c5465a9408a8b13c2"
+    },
+    "djr2_e10_han_wait.png": {
+      "sha": "736f94f26b4f53f5afb9824b6c70c3a2bb54c79a",
+      "sha256": "089f03db84ef58ce34872671008481a7c62f9a7db84b23d080b836a1d3830f4e",
+      "bytes": 2481376,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f3186b3c-2de9-420c-a699-cc2c692998bd.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Han alone3/4RIGHT by low tea table, looks toward RIGHT curtained door; private side room WARM YELLOW lamps, distinct from bright main hall.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
