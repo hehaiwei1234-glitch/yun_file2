@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 70,
+  "completed_png_count": 71,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -498,6 +498,22 @@
       "qc": "Visually checked current approved Kuangsha, eye-level close shot, gaze left, black feathers and dark gauze, yellow gourd crown visible at bottom, ochre sand fog.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ks_c2.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/gourd.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_han_back.png": {
+      "bytes": 1890984,
+      "sha256": "ab5627c46766aee1b662ffcaf2420fa2a155efcfb6aa96bfbe299c745539ed3e",
+      "blob_sha": "64daf19cde101e0a4e6b88c2f0b6ae1a3435466e",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked back of Han Li lower-left foreground, tiny Kuangsha standing on floating gourd far right, long empty aerial distance and snow peaks far below.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_back.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/gourd.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
