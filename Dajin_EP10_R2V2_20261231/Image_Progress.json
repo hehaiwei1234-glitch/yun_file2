@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 18,
+  "completed_png_count": 19,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -298,6 +298,25 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Navy mustached auctioneer alone chest-up, nose/gazeLEFT, one hand supports open jade box with exactly3 tiny red crystals and other hand raised; bright soft hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "96967d05da7f142731b0acbeb023082c45324dd3"
+    },
+    "djr2_e10_seat.png": {
+      "sha": "66947cd1395ac854d2deacdf25b9d842556b59f8",
+      "sha256": "eadaba39bc332911450c1d03ff74023bbc9baa3b9e55814f2b2feb584e55785d",
+      "bytes": 2359021,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-cdf24067-deb4-4bcf-a721-e19a2a43ae7d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Three named people only: HanLEFT at own table, green cousin nearest him at adjacentRIGHT table and yellow cousin fartherRIGHT; green head/gazeLEFT curious. Two female identities and hairstyles retained.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
