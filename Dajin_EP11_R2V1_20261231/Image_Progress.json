@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 85,
+  "completed_png_count": 86,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -712,6 +712,20 @@
       "height": 941,
       "qc": "Visually checked low-angle Xuanye close shot, one hand flat on chest, gaze left, crown and existing skeletal identity, silver-grey qi, no premature rune or transformation.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_c4.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_xy_rune.png": {
+      "bytes": 2062247,
+      "sha256": "62652636f6a9d45e647f394c0e0f40eb161dd065417500a8182eda4456e6c9d8",
+      "blob_sha": "81e124963e8c036b963bc425393a3131531c667e",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked close Xuanye face looking upward toward a compact black rune floating before forehead; crown and facial identity retained, no emitted black rays yet.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_rune.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
