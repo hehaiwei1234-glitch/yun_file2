@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 25,
+  "completed_png_count": 26,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -423,6 +423,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Han alone3/4RIGHT eyesRIGHT, three small matching red crystals in half-open palm; warm side-room lighting and fixed scholar identity retained.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "e88eccbe0b5ab4da35c64b2246dae1843ef530a8"
+    },
+    "djr2_e10_huang_v2.png": {
+      "sha": "d82198b414724c3acfa07114a8af3ea565382425",
+      "sha256": "fdaeb72d510949706f6068c55b42df129007736e1a90ce0c4f88b0e76ac9c756",
+      "bytes": 2095865,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f113d5f3-bbfb-4e9d-bb98-8c92c6dd8cfc.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-baaa678c-68bf-475b-a0c1-c64b12e53438.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png"
+      ],
+      "quality_check": "Orientation corrected and rechecked: yellow cousin's head AND torso three-quarterLEFT, nose/eyesLEFT, apologetic, folded hands; onejade-pinbun and distinct longer oval face retained.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
