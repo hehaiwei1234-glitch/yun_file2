@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 56,
+  "completed_png_count": 57,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -397,6 +397,13 @@
       "sha256": "226e805e3dc8fc6e6adb843fc4327e090f3a5f8e5ff3c3ae7c00326603af734d",
       "qc": "Recovered frame visually checked: aerial sand-fog dome walls and torn banners over distant snow peaks, black cloud on left and white whirlwind on right, no people.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_dome.png"
+    },
+    "djr2_e11_greyqi_pass.png": {
+      "blob_sha": "68c0875a14d80c7439a77494de1f3e5317537639",
+      "bytes": 2196366,
+      "sha256": "7e4443a4379d5e61ef956ec39a7d67b2bbeaca763582cdd3e4865b607b235a5c",
+      "qc": "Recovered close shot visually checked: approved crowned skeletal Xuanye in silvery neutral grey qi, body crossing right with head turned back left, snowy mountains far below.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_greyqi_pass.png"
     }
   }
 }
