@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 86,
+  "completed_png_count": 87,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -726,6 +726,20 @@
       "height": 941,
       "qc": "Visually checked close Xuanye face looking upward toward a compact black rune floating before forehead; crown and facial identity retained, no emitted black rays yet.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_rune.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_blackglow.png": {
+      "bytes": 1664276,
+      "sha256": "45e980f9f522bbf0cf6c747f5a7258be09d0554e629487d2e9a4a43d1c6a1a86",
+      "blob_sha": "fd9149cd7fe87a135ccfae6e81b3cee7f3190550",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked corrected distant scale: one tiny central Xuanye figure below one tenth frame height, black rays originate at forehead and darken vast surrounding fog, snow peaks far below.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_blackglow.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
