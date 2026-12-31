@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 45,
+  "completed_png_count": 46,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -737,6 +737,23 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f89d06d7-c07e-4b7a-904e-01c4a76cef59.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/outdoor.webp"
+      ],
+      "quality_check": "逐张按V3核对既定身份、画面时刻及左右朝向；保留本素材键独立原图。返工图用已审角色和新场景；其余符合V3的原有独立稿校验一致，未共用其他素材键。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "3cb2cc57d654e785497b8e8ae952e1a6b20d1c3b"
+    },
+    "djr2_e10_frozen_v2.png": {
+      "sha": "4955d4b24a98ad8297d0303647e3fcd94b3f7290",
+      "sha256": "d7a763a3da12c094a058effec402cb94c549302a1f85d0a39f8269f8bd955ca2",
+      "bytes": 2625052,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-bf04c34b-94e7-427c-ac2d-2c091a7e0f13.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
