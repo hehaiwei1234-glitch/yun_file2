@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 58,
+  "completed_png_count": 59,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -411,6 +411,13 @@
       "sha256": "fba0a3b41dd33c4e97508e2c62995ffaea0ac6b548a2b401d0ac7d72ed2ad17a",
       "qc": "Recovered low-angle close shot visually checked: approved black-feather Kuangsha, gaze left, yellow gourd top visible at bottom, cold cloudy snowy sky.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ks_c1.png"
+    },
+    "djr2_e11_sand_spew.png": {
+      "blob_sha": "850173559a38b9aa0464ead8733c6a380d172916",
+      "bytes": 2642621,
+      "sha256": "3c45a96e0916a2753d82b12ee17b7c1ff848a6b1469a39612cf649493e2f3298",
+      "qc": "Recovered object close shot checked: yellow gourd lip and detailed sand spray, snowy cloudy sky, no person.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sand_spew.png"
     }
   }
 }
