@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 3,
+  "completed_png_count": 4,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -45,6 +45,22 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "f5b34ed13cb07e2f1c5d1512780db68a642fb3b5"
+    },
+    "dj_tuding_face.png": {
+      "sha": "85a69a136770e752cdcb1a805267fb36ca2ab079",
+      "sha256": "a65704c1dad72cfd61e2a496c4820133d3f6222fac36a6c41bb5d138d6ce6c23",
+      "bytes": 2127056,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
