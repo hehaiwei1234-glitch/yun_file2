@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 36,
+  "completed_png_count": 37,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -606,6 +606,25 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Two new corpse figures only, prince inOPENLEFT and consortOPENRIGHT, look towardCLOSEDcenter lid with fadinggreenmist; no avatars, no kingyet; correct dim green lamps.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5582e52aa90bc48db73c9eb0596bd5b223d637b3"
+    },
+    "djr2_e10_tomb_king.png": {
+      "sha": "e248ce9f78a8bf6b61c4973223f889e4cbc2760b",
+      "sha256": "c0c266786f9447284f1474e4cc323b0c345b0db41865ebcbdb13770c33837c2b",
+      "bytes": 2041646,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-cd72eb47-6fc3-48e1-a6c2-131de5a7b375.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_wanger_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_aifei_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/v3/models/djr2_xuanye_face_v2.png",
+        "/workspace/scratch/170ffca098d5/ep09/scenes/djr2_e09_tomb.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Exactly3new EP09V3 models in3OPENcoffins: princeLEFTstanding, kingCENTERsitting up grey mist/red eyes with lidGONE, consortRIGHTseated lookingcenter; no avatars; correctlowdais anddim greenlight.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
