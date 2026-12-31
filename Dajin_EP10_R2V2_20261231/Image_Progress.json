@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 36,
+  "completed_png_count": 37,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -594,6 +594,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
         "/workspace/scratch/170ffca098d5/ep09/refs/outdoor.webp"
+      ],
+      "quality_check": "已核对当前V3角色、左右位置、间距和开场状态；空玉盒确实为空，已交出的晶石归韩立；室内暗冷灰与室外寒灰原图，数字全部不显示。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "774ac583bf4a85749e67157a01bc9f0e9efe7dc6"
+    },
+    "djr2_e10_han_seat2.png": {
+      "sha": "fe477f29de67bbf727194b6650a446bcb88cd6fd",
+      "sha256": "2d4e128c87b698500bb6f423c5c9234586a93da057e52c87e15a5cf309e4f13f",
+      "bytes": 1995411,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-7a6fef06-231f-4a80-8b09-51ec9b4268d4.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
       "quality_check": "已核对当前V3角色、左右位置、间距和开场状态；空玉盒确实为空，已交出的晶石归韩立；室内暗冷灰与室外寒灰原图，数字全部不显示。",
       "model": "image_gen",
