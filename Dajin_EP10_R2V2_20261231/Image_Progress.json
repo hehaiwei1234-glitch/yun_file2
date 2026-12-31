@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 6,
+  "completed_png_count": 7,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -98,6 +98,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Independent face compared against current board: correct age, facial proportions, hair and required robe.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "927a64c8de2af72366fc0a35b4f09fb592420209"
+    },
+    "djr2_e10_avatar_look.png": {
+      "sha": "8c6d238cd62deab060aa710586fe1c687d21099e",
+      "sha256": "c7c3188b7e54e42d63c23be99e57a7a377335d9df92a72dc6eba721f8441be90",
+      "bytes": 1845024,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8a0de1bb-33d7-4df1-b3c4-7a73f5f8bad1.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Two whole tall gaunt human forms, dense green body mist, grey faces and two green eyes each, cold-grey scene palette; no ape, no crown.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
