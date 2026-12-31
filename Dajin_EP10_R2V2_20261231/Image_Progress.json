@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 2,
+  "completed_png_count": 3,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -29,6 +29,22 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "4eb4753a238fc2889988ff4fd68afa7f2ae3c9b3"
+    },
+    "dj_lvshan_face.png": {
+      "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
+      "sha256": "fb51f86ecf507c45ed6cc0cdde8f5fb0a404e4f27dc64aaf0fab270315c97179",
+      "bytes": 2096459,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
