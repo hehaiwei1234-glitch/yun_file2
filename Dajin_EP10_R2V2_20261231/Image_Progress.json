@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 9,
+  "completed_png_count": 10,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -146,6 +146,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "High-angle bright jade-table auction hall, dense200-300 cultivator crowd, tiny Han in lower aisle and navy mustached auctioneer on front raised platform with jade box; warm-white soft light and cold-grey architecture verified.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "5e5206bdaee9bef7536844c478a48e161084e92a"
+    },
+    "djr2_e10_box.png": {
+      "sha": "83aa083f73c3634f9cc6cf3f4d079f8a0d28ded9",
+      "sha256": "486593b07b0128dcba2b5c7a61de76be99ba38e83ec615509825eb92a4f62ca7",
+      "bytes": 1930897,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Exactly3 matching thumb-sized red crystals in open jade box on platform; middle deeper red core, soft red haze; no people foreground, softly bright hall.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
