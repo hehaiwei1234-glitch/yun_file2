@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 11,
+  "completed_png_count": 12,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -176,6 +176,23 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-6d72d000-f4e2-42a1-bcce-2c22ba473755.png"
       ],
       "quality_check": "Corrected and rechecked exactly3 separate spirit stones on Han's palm; Han left facingright, guard right facingleft, palm-sized silver243 jade disk, long corridor with milky spirit wall; bright summit afternoon.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "b0733ce6a4e980d26054ac7df31aaf7726f332cd"
+    },
+    "djr2_e10_tube.png": {
+      "sha": "abda9b8a30864903f353d3df30050d2b525abc8f",
+      "sha256": "be12e6a530119b06cb4bf6eeaaf85abde6613306db97c78fb5b37882f21a001c",
+      "bytes": 2026273,
+      "width": 1671,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e464a4ce-99ff-44f3-850b-851f417d91ba.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-96eeb701-7740-49d1-9edb-8e5b71e2102a.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/tmp/ep10-plate-ref.png"
+      ],
+      "quality_check": "Compared to exactEP06 prop: closed bamboo end caps, weathered honey-brown cylinder and tied cord, horizontal on white-jade table corner. Palm-sized243 disk cloud rim matches entrance; bright soft indoor light.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
