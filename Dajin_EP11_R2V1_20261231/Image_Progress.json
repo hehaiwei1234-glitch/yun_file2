@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 59,
+  "completed_png_count": 60,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -418,6 +418,13 @@
       "sha256": "3c45a96e0916a2753d82b12ee17b7c1ff848a6b1469a39612cf649493e2f3298",
       "qc": "Recovered object close shot checked: yellow gourd lip and detailed sand spray, snowy cloudy sky, no person.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sand_spew.png"
+    },
+    "djr2_e11_sandE1.png": {
+      "blob_sha": "f878ac05a7c0b681387cfe891113b28c847a94b6",
+      "bytes": 1800249,
+      "sha256": "f851cbf622f58dac099ca4f03588709ea5f42309ff4784e5c3600923f1e9d0a2",
+      "qc": "Recovered empty environment plate checked: eye-level extreme wide sand dome, torn flags, distant snow peaks, zero people/creatures/weapons.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE1.png"
     }
   }
 }
