@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 57,
+  "completed_png_count": 58,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -404,6 +404,13 @@
       "sha256": "7e4443a4379d5e61ef956ec39a7d67b2bbeaca763582cdd3e4865b607b235a5c",
       "qc": "Recovered close shot visually checked: approved crowned skeletal Xuanye in silvery neutral grey qi, body crossing right with head turned back left, snowy mountains far below.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_greyqi_pass.png"
+    },
+    "djr2_e11_ks_c1.png": {
+      "blob_sha": "4a95e260bd702d27f3e27c972d8a09ed1a897745",
+      "bytes": 2146456,
+      "sha256": "fba0a3b41dd33c4e97508e2c62995ffaea0ac6b548a2b401d0ac7d72ed2ad17a",
+      "qc": "Recovered low-angle close shot visually checked: approved black-feather Kuangsha, gaze left, yellow gourd top visible at bottom, cold cloudy snowy sky.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_ks_c1.png"
     }
   }
 }
