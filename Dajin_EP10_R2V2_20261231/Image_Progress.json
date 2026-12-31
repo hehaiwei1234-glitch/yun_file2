@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 53,
+  "completed_png_count": 54,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -870,6 +870,22 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-a5f9bafd-61c3-41f5-8eb1-42bf1c2e0a45.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "本轮已逐张重新核对V3剧情初帧、本人固定模型及色调；本素材键独立原图校验一致，孔斗用已审新版，药盘无数字，无共用改名。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "efaf2fac9c74fb47a1b7544d879508deb3919432"
+    },
+    "djr2_e10_han_loft.png": {
+      "sha": "b28c74db7308fea8cb3ee4df31a29a82ad8499da",
+      "sha256": "1356c58c4fff1a2cc8a594980198f3211b80e13b42a06daa5b0e8ce805c30c30",
+      "bytes": 1987883,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-8b916d2e-a242-4999-bf18-fd5262161ebf.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-d933a497-9ba4-42ee-a3c8-1d739774cb67.png",
+        "/workspace/scratch/170ffca098d5/ep10/refs/tube-closed.png"
       ],
       "quality_check": "本轮已逐张重新核对V3剧情初帧、本人固定模型及色调；本素材键独立原图校验一致，孔斗用已审新版，药盘无数字，无共用改名。",
       "model": "image_gen",
