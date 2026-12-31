@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 26,
+  "completed_png_count": 27,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -97,7 +97,8 @@
       ],
       "quality_check": "按用户追加要求去掉手中玉盘243数字，保留原脸、衣服、手势、门口及光线，无字玉盘。",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "5270afaa2c83e4ef8e2fbb6ddaefed0ae5bd854d"
     },
     "djr2_e10_town.png": {
       "sha": "31feaf87b97c70caa2aaa5b7c5de8b663a72d1c5",
@@ -433,6 +434,20 @@
       "model": "image_gen",
       "status": "uploaded_checked",
       "commit": "bc9946cc6e9f436e4e1f826c871170d4be635ae5"
+    },
+    "djr2_e10_bid_v2.png": {
+      "sha": "a43d105ef40f27681f7a6527ac8392a8ebc3ebb9",
+      "sha256": "28fed649db215ae45436f584cda2fb66894030d53de417c9f34c573ae50e13a6",
+      "bytes": 2029085,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e9a707fa-cb03-4f5a-91cb-0a01f97d8579.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-fd9d5fa7-af57-4851-b3bb-a4f79aa8679f.png"
+      ],
+      "quality_check": "已逐张核对：既定人物脸服、对应手势与晶石数量；会场正面背景为外圈高席位；小厅为暗冷灰石室；玉盘无数字，单独生成原图与素材键对应。",
+      "model": "image_gen",
+      "status": "uploaded_checked"
     }
   }
 }
