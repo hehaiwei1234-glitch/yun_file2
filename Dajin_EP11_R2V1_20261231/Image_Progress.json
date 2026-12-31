@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 67,
+  "completed_png_count": 68,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -474,6 +474,13 @@
       "sha256": "f00eff53a3845e0408ec953336e61794d50d4c9b5e17814e6a385d8ca13ab935",
       "qc": "Visually checked distinct wide frame of black demon cloud moving left, red glints inside, trailing wisps, distant snowy peaks under ochre fog.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_cloud_turn.png"
+    },
+    "djr2_e11_han_seal.png": {
+      "blob_sha": "ca36c564fff5cc9c6f8dfca4dc8de8ba843a92a4",
+      "bytes": 2028525,
+      "sha256": "2f8bdbdbe8fb457d746dd93a6970fcafbd5865e7025323741ad6687e4bc28d85",
+      "qc": "Visually checked low-angle close shot, approved Han Li eyes closed, both hands forming seal before chest, plain scholar robe, no premature ghost face/orbs.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_seal.png"
     }
   }
 }
