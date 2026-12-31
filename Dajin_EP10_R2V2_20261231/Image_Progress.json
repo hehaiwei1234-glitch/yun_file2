@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 24,
+  "completed_png_count": 25,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -406,6 +406,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "HanLEFT holds exactly3 matching red crystals on open palm; clerkRIGHT holds matching box OPEN and EMPTY; one-step low-table conversation, warm lamplight.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9fbcc418031e99df89f3ba5b5672bf83ad0034ea"
+    },
+    "djr2_e10_han_side2.png": {
+      "sha": "47b5645786d3ee74fd66d77468e34327a783bc7b",
+      "sha256": "b6bfcde7f3824f169990b7d80d34d5771147440912cc4879a08e39ebabd2a414",
+      "bytes": 2110502,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f1b62003-13db-4927-9010-6f739fa29269.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Han alone3/4RIGHT eyesRIGHT, three small matching red crystals in half-open palm; warm side-room lighting and fixed scholar identity retained.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
