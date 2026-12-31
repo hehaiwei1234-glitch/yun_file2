@@ -1,0 +1,47 @@
+{
+  "episode": 11,
+  "version": "R2V1",
+  "status": "characters_approved_waiting_source",
+  "approval": "用户：还行.开始正式制作吧.一定不要缺少图片也不要改稿子,画几张图就做几张图",
+  "source_status": "GPT-H3-Workspace未有EP11原稿和图片清单；转发的minimaxH3-To-yunfuwuqi第11集路径当前返回404。",
+  "expected_counts_from_forwarded_summary": {
+    "characters": 3,
+    "object_looks": 3,
+    "opening_images": 81,
+    "new_png_total": 87,
+    "reused_EP10_sky": 1
+  },
+  "formal_material_keys_verified": false,
+  "approved_archive_directory": "Dajin_EP11_R2V1_20261231/Character_Approved",
+  "H3_import_started": false,
+  "role_style_rule": "稿子只取年龄、性别、美丑、体格；服饰按总装扮参考重组，强调神秘古怪修仙气质，避开宫廷王府气质。既定角色身份保持连续。",
+  "roles": [
+    {
+      "name": "天风真君",
+      "file": "tianfeng_approved.png",
+      "bytes": 2174523,
+      "sha256": "64f0c07eab12a87011cb13c05071d983d95a2260fb8e22006fc5b30f0c5fb843",
+      "blob_sha": "cb26f445f3890ce87c9feadc1dbb604287db42d5",
+      "status": "user_approved",
+      "source_draft": "tianfeng_v2_pending_review.png"
+    },
+    {
+      "name": "狂沙上人",
+      "file": "kuangsha_approved.png",
+      "bytes": 2220729,
+      "sha256": "14740d1ded082fd9bd78182df6902cf77ab0819a3d22f37d2a41b30574c2fed5",
+      "blob_sha": "b43acde49db37d74c3a946a4b0d59e9d1508057a",
+      "status": "user_approved",
+      "source_draft": "kuangsha_v2_pending_review.png"
+    },
+    {
+      "name": "炫烨王尸身",
+      "file": "xuanye_corpse_approved.png",
+      "bytes": 1889466,
+      "sha256": "2e760bb6094dbfdd69ea79c967fba9331284c3818b2e8a794e4abf705f5c0e5e",
+      "blob_sha": "c732adcd100caf34fc67cf9c8f6241e54793b180",
+      "status": "user_approved",
+      "source_draft": "xuanye_corpse_pending_review.png"
+    }
+  ]
+}
