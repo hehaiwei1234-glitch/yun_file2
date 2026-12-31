@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 7,
+  "completed_png_count": 8,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -113,6 +113,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "Two whole tall gaunt human forms, dense green body mist, grey faces and two green eyes each, cold-grey scene palette; no ape, no crown.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "6a793ed1c5e71e2a4abea770075ee6b8d16fab2b"
+    },
+    "dj_huangshan_face.png": {
+      "sha": "9402e52a62e8c989c806e2d9320413672560b0c8",
+      "sha256": "4ffccdbf8e863d53330ccd7bd27ac2fce9f86e78031860222263e7a013bbd5a6",
+      "bytes": 1920312,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-cd8ad9f5-8976-4831-bd4e-cccc4f44902d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-45aac050-b650-445b-9c2b-cb30de83bb8b.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Cousin resemblance deliberately preserved per V2 script; older cousin has longer oval face, less full cheeks, narrower mouth expression and one jade-pin bun; pale yellow robe. Compared with old female references.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
