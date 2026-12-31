@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 43,
+  "completed_png_count": 44,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -707,6 +707,23 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-4226e0ed-aad1-41fa-9bd1-4acd893c5320.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/generated_images/exec-9f899ed6-1154-49a6-b234-686df5b48a2e.png"
+      ],
+      "quality_check": "逐张按V3核对既定身份、画面时刻及左右朝向；保留本素材键独立原图。返工图用已审角色和新场景；其余符合V3的原有独立稿校验一致，未共用其他素材键。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "caf4f94f663bc1878f25f6b6bae22d68704126b0"
+    },
+    "djr2_e10_lane1.png": {
+      "sha": "e42a96802fec090fac060cbdd28815cf4cf3f2ab",
+      "sha256": "0a5f46234a19ef11d39939803243711de860f24a976a8afa06b3246e38fd3a60",
+      "bytes": 2475016,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-59a2d471-e18a-4cea-92f9-e30b0172ce4d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/outdoor.webp"
       ],
       "quality_check": "逐张按V3核对既定身份、画面时刻及左右朝向；保留本素材键独立原图。返工图用已审角色和新场景；其余符合V3的原有独立稿校验一致，未共用其他素材键。",
       "model": "image_gen",
