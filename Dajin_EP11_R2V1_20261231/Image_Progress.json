@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 61,
+  "completed_png_count": 62,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -432,6 +432,13 @@
       "sha256": "76c0e93c6621c7024e729b1641cadc3962021e937d8865e772193651b672f4b7",
       "qc": "Recovered empty environment plate checked: low-angle view of sand-fog roof and torn flags, wide empty middle, zero people/creatures/weapons.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE2.png"
+    },
+    "djr2_e11_xy_mid.png": {
+      "blob_sha": "1373bfec85f4613a270074062051d18cb3f9ee30",
+      "bytes": 1886553,
+      "sha256": "33c628adf7c07f5908699b7d2b505caab77dc8ece9919f32adc151183a023b66",
+      "qc": "Visually checked current crowned skeletal Xuanye, medium crop, body and gaze right, grey qi, murky ochre fog with distant snow peaks.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_mid.png"
     }
   }
 }
