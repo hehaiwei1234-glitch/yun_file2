@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 71,
+  "completed_png_count": 72,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -516,6 +516,20 @@
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/gourd.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_xy_c3.png": {
+      "bytes": 2126989,
+      "sha256": "cc25ebc1cbf957c5e0644b7363c624905ff16c9036efc15d3b7ed73e80b1912f",
+      "blob_sha": "48e1ba1fc2d01143a2cbf29770c9bd4ea80a1e1d",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked eye-level close shot, approved crowned skeletal Xuanye turns head and gaze left, silver-grey vapor, ochre sand fog.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_c3.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
