@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 23,
+  "completed_png_count": 24,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -385,6 +385,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
       ],
       "quality_check": "已核对本人固定脸和首版服饰、胸口以上与指定目光；环形座席面朝圆心，外侧高座席背景；输入室内原图，低饱和冷灰青灯光，全图玉盘无数字。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "9cc65f0c5c581508e4766a3853635084922f6410"
+    },
+    "djr2_e10_box.png": {
+      "sha": "ac3d2dc4158a2d22abf5c54cc0a8296c252ba566",
+      "sha256": "a71d8f6539ca16896c4dd1c5901a86a67733e58de32b281e359dc1f62c8cdb8e",
+      "bytes": 2031958,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e43ca70f-25eb-40a1-b9e2-d8ef5750d836.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-333c6e5c-07f4-4815-a848-30ed2f16c883.png",
+        "/workspace/scratch/170ffca098d5/ep09/refs/indoor.webp"
+      ],
+      "quality_check": "物件特写已核对：一只打开玉盒，三颗拇指大小红光晶石，中央圆台及环形会场虚化；无多余人物、无数字。",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
