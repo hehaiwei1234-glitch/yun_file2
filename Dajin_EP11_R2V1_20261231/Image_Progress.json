@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 55,
+  "completed_png_count": 56,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -390,6 +390,13 @@
       "sha256": "9398198018ae8630fe4db58ceb7170e6d2dce2ff35648166267eb3e5351f6fef",
       "qc": "Recovered frame checked: distant gourd small at right above vast snow peaks, yellow sand plume, open air; current object design, no people.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_gourd_rise.png"
+    },
+    "djr2_e11_dome.png": {
+      "blob_sha": "646eb0f21d916f9d38a59e535a87d3446792bb22",
+      "bytes": 2206890,
+      "sha256": "226e805e3dc8fc6e6adb843fc4327e090f3a5f8e5ff3c3ae7c00326603af734d",
+      "qc": "Recovered frame visually checked: aerial sand-fog dome walls and torn banners over distant snow peaks, black cloud on left and white whirlwind on right, no people.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_dome.png"
     }
   }
 }
