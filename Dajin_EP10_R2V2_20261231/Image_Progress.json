@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 4,
+  "completed_png_count": 5,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -66,6 +66,22 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "d293f1457edf73e38ac2bca6e774ff010fc230cc"
+    },
+    "dj_kongdou_face.png": {
+      "sha": "d879208cffe4320c169052f1d41ecbc5160b0f68",
+      "sha256": "a278722653b98bc547069c2f5ab55e1c5c0494f68de4bdc96259c70409ae5017",
+      "bytes": 2167031,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-eb7a132b-17fe-46d7-abaa-072300af582f.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Independent face compared against current board: correct age, facial proportions, hair and required robe.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
