@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 28,
+  "completed_png_count": 29,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -472,6 +472,21 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "Wide establishing scene: HanLEFT with exact capped bamboo diagonally onBACK approaches KongRIGHT at2-storey timber loft doorway,7-8steps apart; cold grey snowy daylight.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "679575f946ef70b3f54d32a06fae30547ae0e87b"
+    },
+    "djr2_e10_town.png": {
+      "sha": "31feaf87b97c70caa2aaa5b7c5de8b663a72d1c5",
+      "sha256": "013561e2eb88e70b9fba3ffa8f95ba0ca43d374b450ff1b7efdfd77165bdbd13",
+      "bytes": 2319527,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-b7a2ab45-17f3-43b3-b6fd-afc1de734692.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
+      ],
+      "quality_check": "Deep-night aerial of small walled town/frozen river, snowy dark roofs and lantern-lit crossroads; one descending yellow travel-light trail, cold desaturated moonlight.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
