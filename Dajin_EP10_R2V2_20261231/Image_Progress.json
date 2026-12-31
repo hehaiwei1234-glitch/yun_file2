@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 23,
+  "completed_png_count": 24,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -387,6 +387,25 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Bald clerk3/4LEFT extends open matching jade box with exactly3 thumb-sized red crystals in both hands towardLEFT; warm private room.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "6235fe0a03762e83d808f3e7dee2d8da1b83fc5b"
+    },
+    "djr2_e10_side2.png": {
+      "sha": "d5f88c48796a65b3205128cc4e44bea1188acfc6",
+      "sha256": "c893d9e54f2bd45ae032713b897159a7c1dafead83572b4603c8beb8a756b403",
+      "bytes": 2285356,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-87623e45-9319-4b62-951b-184bd4181c96.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
+        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "HanLEFT holds exactly3 matching red crystals on open palm; clerkRIGHT holds matching box OPEN and EMPTY; one-step low-table conversation, warm lamplight.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
