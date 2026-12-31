@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 65,
+  "completed_png_count": 66,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -460,6 +460,13 @@
       "sha256": "995ee60726446e6b88caecf6ea881aaf06d405bac87ec878247fea00eea275d3",
       "qc": "Visually checked white whirlwind screen left, black red-veined demon cloud screen right, empty air between, ochre sand fog, snow peaks far below.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_whirl_cloud.png"
+    },
+    "djr2_e11_han_c4.png": {
+      "blob_sha": "1eb09606b0e84634953279a468e47f16b2637d33",
+      "bytes": 1957821,
+      "sha256": "9224cfff65cad8cd8118f7a14863c270188e542f34575cb3865e4c28aa968602",
+      "qc": "Visually checked close shot of approved Han Li, plain light scholar cloth robe, calm face and gaze screen right, amber sand haze.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_c4.png"
     }
   }
 }
