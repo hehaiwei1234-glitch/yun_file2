@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 47,
+  "completed_png_count": 48,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -770,6 +770,23 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-5f3b06a8-e55d-4c05-92af-4354ad5e022d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "本轮已逐张重新核对V3剧情初帧、本人固定模型及色调；本素材键独立原图校验一致，孔斗用已审新版，药盘无数字，无共用改名。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "d4446d401ea3ec97cb7e73e778ebf1591b03f174"
+    },
+    "djr2_e10_loft_v2.png": {
+      "sha": "84b7559bdeb6c4544bb7f5588f919b10ff586055",
+      "sha256": "39277836fc26635118e1a7f386a1a2722aeb1f48e3a29e639883805b1084227d",
+      "bytes": 2210783,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-e89ac190-79f1-408a-8744-ec34d702f684.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
         "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_kongdou_face.png",
