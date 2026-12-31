@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 77,
+  "completed_png_count": 78,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -601,6 +601,19 @@
       "height": 941,
       "qc": "Replacement visually checked: high-angle empty aerial sand-fog void, distant snow ridges below, zero humans/gourds/creatures/weapons. Supersedes rejected unuploaded plate with a rider.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE3.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_sandE4.png": {
+      "bytes": 1684054,
+      "sha256": "fc52491e86243c00e6275fa67a18321cdf161171292d8257481bcdeb8ed55393",
+      "blob_sha": "14a6bfb18b3040c0e57a92c3d0139993201a24c3",
+      "width": 1672,
+      "height": 941,
+      "qc": "Replacement visually checked eye-level empty lateral corridor between left/right sand-fog walls, faint torn flags and distant snow ridge, zero humans/gourds/creatures/weapons.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_sandE4.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
