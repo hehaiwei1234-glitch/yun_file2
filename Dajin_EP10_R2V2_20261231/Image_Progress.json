@@ -4,7 +4,7 @@
   "script_sha": "30953f2a0a06d64f17ccd02e493e253959c5c3d3",
   "picture_list_sha": "34f4210d1486fd3eed8a46d16e5b0b86e6875b47",
   "required_png_count": 87,
-  "completed_png_count": 31,
+  "completed_png_count": 32,
   "files": {
     "dj_lvshan_face.png": {
       "sha": "5c45854360df373b34f59fc66bbfa7d4f62c7905",
@@ -510,6 +510,22 @@
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-218707a8-3227-4822-83cc-442eddf854be.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "已逐张核对：既定人物脸服、对应手势与晶石数量；会场正面背景为外圈高席位；小厅为暗冷灰石室；玉盘无数字，单独生成原图与素材键对应。",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "a115f346f769af53f412b57e744908af52c98689"
+    },
+    "djr2_e10_bald.png": {
+      "sha": "2d92f2fbeaf24be370b0ec846ac76a7dff9a0c8b",
+      "sha256": "4961f22db4acda8fc2ce044c7bb6c66648085e7ae0a641a65a827172598e349e",
+      "bytes": 2143531,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-f0940f5b-c199-40af-a5a5-5b107b566b24.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep10/v3/portrait-review/dj_tuding_face.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "已逐张核对：既定人物脸服、对应手势与晶石数量；会场正面背景为外圈高席位；小厅为暗冷灰石室；玉盘无数字，单独生成原图与素材键对应。",
