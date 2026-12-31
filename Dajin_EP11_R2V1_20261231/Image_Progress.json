@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 66,
+  "completed_png_count": 67,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -467,6 +467,13 @@
       "sha256": "9224cfff65cad8cd8118f7a14863c270188e542f34575cb3865e4c28aa968602",
       "qc": "Visually checked close shot of approved Han Li, plain light scholar cloth robe, calm face and gaze screen right, amber sand haze.",
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_c4.png"
+    },
+    "djr2_e11_cloud_turn.png": {
+      "blob_sha": "b2ee59f0b7354ddd93e06f03bb05f7d3ef7cf791",
+      "bytes": 1682983,
+      "sha256": "f00eff53a3845e0408ec953336e61794d50d4c9b5e17814e6a385d8ca13ab935",
+      "qc": "Visually checked distinct wide frame of black demon cloud moving left, red glints inside, trailing wisps, distant snowy peaks under ochre fog.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_cloud_turn.png"
     }
   }
 }
