@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 79,
+  "completed_png_count": 80,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -629,6 +629,20 @@
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_han_trap.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_xy_c2.png": {
+      "bytes": 2032340,
+      "sha256": "ff85d77f916851badab3b4553cfb6f7180bdb2e1ecf3bfaf3906ca8b49edf53b",
+      "blob_sha": "d8a5417023c467807f8fe329384d68a3120c27a0",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked distinct eye-level close shot of current crowned Xuanye facing and gazing right, silver-grey qi, no premature rune or blood.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_c2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
