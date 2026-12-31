@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 22,
+  "completed_png_count": 23,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -370,6 +370,23 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
       ],
       "quality_check": "Bald round-faced clerk alone3/4LEFT, both hands hold open EMPTY matching jade box; no crystals inside; warm-yellow side-room lamps.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "3c9c241e4b63ae717ea2a81bb96dfa4110c281cc"
+    },
+    "djr2_e10_bald.png": {
+      "sha": "d5ede91cac90f96248d8f7ae28a2863b696e89cb",
+      "sha256": "cfe721504d1f8b3769d651fdb166398bc8f6b897bc733cfcd5bca0246382a3ab",
+      "bytes": 2218335,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-54067a90-30a1-4f7d-a3e0-eafa54f94312.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9b0cca24-e52f-4918-979f-56d56bc5d9b0.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-9238934d-446c-4d4a-873c-4d9e3afb1539.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Bald clerk3/4LEFT extends open matching jade box with exactly3 thumb-sized red crystals in both hands towardLEFT; warm private room.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
