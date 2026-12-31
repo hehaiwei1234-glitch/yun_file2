@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 30,
+  "completed_png_count": 31,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -502,6 +502,24 @@
         "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp"
       ],
       "quality_check": "Closed2-storey timber inn on empty snowy crossroads, Chinese悦来 sign and small painted teapot at lowerRIGHT of sign; night moonlight and fewwarm lanterns.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "78db24cb8b73cab832e14405b311cd85c8cc999e"
+    },
+    "djr2_e10_bed.png": {
+      "sha": "aabe70a88731d6f037ce891e3c8856600b1eb919",
+      "sha256": "518c9ec67486ac1778f00fb72b4724acdbeb4acf1588bc7144437078b7c5e0fa",
+      "bytes": 2026209,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-487b8cf7-4fcb-4012-84af-9b937bf2099d.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/generated_images/exec-800fe2fd-24f5-494d-8882-25919c271d94.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/tube-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Deep-night room, HanLEFT dark silhouette before moonlit paperwindow, innkeeperRIGHT half-rises in heavyquilt staring fearfully; no active brazier or warm daylight.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
