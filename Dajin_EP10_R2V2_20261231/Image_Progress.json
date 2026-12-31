@@ -86,22 +86,18 @@
       "commit": "c3f70e9b6a92eb960b42bfabb93953e51ffe560d"
     },
     "djr2_e10_plate_v2.png": {
-      "sha": "207179d320948e94d14c0a8b094d1dd9a182ac17",
-      "sha256": "ec6fcb177466873bc706fb5d2e1f61bbac49e15a3019d63fb8c68f990bdee7ca",
-      "bytes": 2428912,
+      "sha": "5172fa5df7ee63441072d7e6090eb2d76bfbdf3e",
+      "sha256": "208b53bd2036dcd659191055446576c55b85c4711a9b51598db6c84fe773078a",
+      "bytes": 2387709,
       "width": 1672,
       "height": 941,
-      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-35d084d9-b215-44bf-800b-289a81646520.png",
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-646b5aa0-230d-4e73-a8ce-6baee22b2b7e.png",
       "refs": [
-        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
-        "/tmp/ep10-plate-ref.png",
-        "/workspace/scratch/170ffca098d5/ep09/refparts/outdoor-tone.webp",
-        "/workspace/scratch/170ffca098d5/generated_images/exec-f92f05c1-101e-4e5d-a6f9-69f0b2256783.png"
+        "/workspace/scratch/170ffca098d5/ep10/images/djr2_e10_plate_v2.png"
       ],
-      "quality_check": "High-angle close shot Han alone chest-up3/4RIGHT head bowed at palm-sized round white jade disk, correct silver243/cloud rim; entrance corridor milky wall, cold bright afternoon.",
+      "quality_check": "按用户追加要求去掉手中玉盘243数字，保留原脸、衣服、手势、门口及光线，无字玉盘。",
       "model": "image_gen",
-      "status": "uploaded_checked",
-      "commit": "c3aafe1930a2979367065a5f6d9e25a8bd84d437"
+      "status": "uploaded_checked"
     },
     "djr2_e10_town.png": {
       "sha": "31feaf87b97c70caa2aaa5b7c5de8b663a72d1c5",
@@ -435,7 +431,8 @@
       ],
       "quality_check": "已重画为纯物件特写，仅横放封盖旧竹筒和无字玉盘，背景会场虚化；无人物脸或身体，冷青灰色调，画幅与素材键不变。",
       "model": "image_gen",
-      "status": "uploaded_checked"
+      "status": "uploaded_checked",
+      "commit": "bc9946cc6e9f436e4e1f826c871170d4be635ae5"
     }
   }
 }
