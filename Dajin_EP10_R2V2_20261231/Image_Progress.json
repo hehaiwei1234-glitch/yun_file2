@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 20,
+  "completed_png_count": 21,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -336,6 +336,23 @@
         "/workspace/scratch/170ffca098d5/generated_images/exec-5e1684b0-4f16-4687-bf87-93f21994e322.png"
       ],
       "quality_check": "Same seating and two tables; HanLEFT holds1 tiny red crystal, green cousin leans to inspect it, yellow cousin behind atRIGHT; correct3 identities and bright jade hall.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "0537f189dd0bf11bcc2ab3f536dd04822c1e5ba2"
+    },
+    "djr2_e10_han_side.png": {
+      "sha": "47039ae63c674a380eeaa88457f8911b1c712699",
+      "sha256": "68c98c402cd048499d4981ebf5fccc9104b14a195b709fe756880174bc21974c",
+      "bytes": 2238746,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-d0180a31-d64c-47e4-bf55-783b24f493b9.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refs/han.png",
+        "/workspace/scratch/170ffca098d5/ep10/refs/crystal-prop.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Han alone in warm private side room holds1 THUMB-SIZED red crystal at eye height and studies it; scholar face, robe and natural warm skin checked.",
       "model": "image_gen",
       "status": "uploaded_checked"
     }
