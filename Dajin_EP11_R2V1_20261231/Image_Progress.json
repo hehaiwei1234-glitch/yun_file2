@@ -4,7 +4,7 @@
   "script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105",
   "picture_list_sha": "307d4a93be3d310ff5694f28279fcfeb06c03364",
   "required_png_count": 87,
-  "completed_png_count": 80,
+  "completed_png_count": 81,
   "files": {
     "djr2_e11_toss.png": {
       "blob_sha": "5786ef6c07bc9664cd98898ca55e2892305bcdde",
@@ -643,6 +643,20 @@
       "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_xy_c2.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/xuanye.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ],
+      "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
+    },
+    "djr2_e11_cloud_c.png": {
+      "bytes": 1718798,
+      "sha256": "7d87d8f47ee25134ed31654c42793bd6fdcd22e688b765450e58d3b645a0bf8c",
+      "blob_sha": "a0c92040a444b43621491695a0e3a789fa047083",
+      "width": 1672,
+      "height": 941,
+      "qc": "Visually checked closer cloud-edge detail with dense black billows, muted dark-red inner glints, narrow distant snowy background; no figures/weapons.",
+      "remote_path": "Dajin_EP11_R2V1_20261231/H3_import/djr2_e11_cloud_c.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/cloud.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ],
       "source_script_sha": "faed6745d36b6e86ac1c035fa5f8c7dc51b6b105"
