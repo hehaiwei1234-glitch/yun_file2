@@ -4,7 +4,7 @@
   "script_sha": "ad5e8e23c493e02f8ec7a63b6afc08982319a566",
   "picture_list_sha": "cc97e103eb35374b037a830715fdb55b034e688f",
   "required_png_count": 87,
-  "completed_png_count": 1,
+  "completed_png_count": 2,
   "files": {
     "dj_shoumen_face.png": {
       "sha": "0224942113ea628b32323af09c543aa6f714cbda",
@@ -13,6 +13,22 @@
       "width": 1672,
       "height": 941,
       "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-58c35fc2-71fc-4cb2-b4c9-3f1ebee80eaa.png",
+      "refs": [
+        "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
+        "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
+      ],
+      "quality_check": "Portrait checked against all50 existing references: independent skull, jaw, nose-eye-mouth proportions; source age, hairstyle and robe color matched; native16:9.",
+      "model": "image_gen",
+      "status": "uploaded_checked",
+      "commit": "b631f4f583a28dbdbaf9f5e525de28c80da76db1"
+    },
+    "dj_paimai_face.png": {
+      "sha": "1bbdfaa05ba449c0e890d3ca7f9a3f1cc22088bf",
+      "sha256": "cca3c1098247ae1d9dd7bbbfe6e8471fa348874cbdcd65c30f37f61f0275429b",
+      "bytes": 1874945,
+      "width": 1672,
+      "height": 941,
+      "generated_path": "/workspace/scratch/170ffca098d5/generated_images/exec-06c9e8bd-59e8-4163-b4a1-82fdec064a68.png",
       "refs": [
         "/workspace/scratch/170ffca098d5/ep09/refparts/plain-cloth.png",
         "/workspace/scratch/170ffca098d5/ep09/refparts/indoor-tone.webp"
