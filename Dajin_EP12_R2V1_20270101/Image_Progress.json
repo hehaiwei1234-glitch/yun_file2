@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 24,
-  "completed_opening_frames": 22,
+  "completed_png_count": 25,
+  "completed_opening_frames": 23,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -333,6 +333,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_far.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_shrink.png": {
+      "bytes": 2198332,
+      "sha256": "d0766fc7bc92db9f2f9886aa9abbe7414cd22a5c71bbd1042a13eb5ccabab400",
+      "blob_sha": "6d30bbff0bfd40973747fbc58648f64da6654108",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Giant full form in open air with tiny Han on shoulder; black light begins around intact giant, no premature shrink.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_shrink.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
