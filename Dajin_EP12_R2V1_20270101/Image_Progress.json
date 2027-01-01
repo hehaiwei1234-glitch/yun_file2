@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 74,
-  "completed_opening_frames": 72,
+  "completed_png_count": 75,
+  "completed_opening_frames": 73,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1041,6 +1041,20 @@
       "kind": "opening_frame",
       "qc": "Distinct low-angle seated Han close portrait with rough cave wall, gaze right, calm closed lips.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c5_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_c8_han.png": {
+      "bytes": 2045400,
+      "sha256": "6d749da1e14bdbf2b1a8cd911d430c71d4ee6568ff0fa30e74b2f31a85bf55b2",
+      "blob_sha": "061a13e5b22b174d3d506501d2a0e2dbe97cc3bb",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han turned right studies floating icy white bead on right, cold mist and dim rough cave; no gold bead or flame.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c8_han.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
