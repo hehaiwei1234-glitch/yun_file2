@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 19,
-  "completed_opening_frames": 17,
+  "completed_png_count": 20,
+  "completed_opening_frames": 18,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -263,6 +263,20 @@
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_xy2.png": {
+      "bytes": 2190596,
+      "sha256": "caf4e574b34c41a2bfb267992d0277d6beb43dc0fe72e4f806b4dd64a8b6af59",
+      "blob_sha": "993101e3bed0e979f6d734fd2e405ba6cc9ee0f6",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Low-angle close portrait, approved green-furred corpse king and burial ornaments, gaze left, cold grey sky.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
