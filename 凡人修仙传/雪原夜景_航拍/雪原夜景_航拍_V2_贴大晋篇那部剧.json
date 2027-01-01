@@ -1,0 +1,190 @@
+{
+ "schema": "h3-production-draft",
+ "version": 1,
+ "title": "雪原夜景 航拍 V2（自用）",
+ "style": "High-end Chinese xianxia 3D animation matching the supplied original-animation references, with physically shaded skin, fine hair strands, detailed woven fabrics and aged metal. Every shot is a full 16:9 picture that fills the whole frame from top to bottom. All named characters have the supplied Chinese adult character designs. Preserve the native CGI appearance and original facial proportions.",
+ "dialogue_language": "zh",
+ "assets": [
+  {
+   "key": "djr2_e10_hill_far",
+   "kind": "image",
+   "role": "scene",
+   "label": "djr2_e10_hill_far",
+   "description": {
+    "en": "The exact starting composition of one camera setup. An eye-level wide shot on the bare top of a barren hill outside the town deep in the night, grey rock and patches of snow, endless white mountains on the horizon under a starry sky, cold moonlight: the empty hilltop, the big grey rock standing alone; a streak of cyan light shoots away from the hilltop toward the endless snowy mountains across the starry sky. The frame shows the place and its objects.",
+    "zh": "平视远景，城外荒山顶：深夜，空荡荡的山顶，灰色大石孤零零地立着；一道青虹从山顶射向远处连绵的雪山，划过满天星星。"
+   },
+   "source": {
+    "label": "djr2_e10_hill_far"
+   }
+  },
+  {
+   "key": "djr2_shibing_look",
+   "kind": "image",
+   "role": "prop",
+   "label": "djr2_shibing_look",
+   "description": {
+    "en": "Look reference for the corpse soldiers: copy its shape, size, colours and every detail exactly from this picture. Pose, surroundings and framing come from each shot's opening frame.",
+    "zh": "尸兵的样子参考：形状、大小、颜色和每个细节都完全照这张图。姿势、环境和构图以每个镜头的开场图为准。"
+   },
+   "source": {
+    "label": "djr2_shibing_look"
+   }
+  }
+ ],
+ "characters": {},
+ "episodes": [
+  {
+   "title": "雪原夜景 航拍 V2（自用，约 29 秒，后期配乐）",
+   "summary": "第 10 集第 55 个韩立化成青虹飞离荒山之后：镜头是这道青虹的视角，一路飞过夜色雪原，偶尔切出去看这道光；路上掠过一只仰头长嚎的孤狼、山谷里一队僵硬行走的尸兵，最后青虹飞向极光下的雪山，缩成星星里的一个亮点。",
+   "script": "平视远景，城外荒山顶，深夜，灰色大石孤零零地立着，远处是连绵的雪山和满天星星，一道粗粗的青虹（头是白亮的，拖着又长又宽的青色光尾，看不见里面的人）从山顶射向雪山。0–3.2 秒，青虹朝雪山飞去，长长的光尾一闪一闪，山顶的细雪被它带起来。镜头从山顶冲出去追那道光，飞快地越过大石升起，停在青虹后面。 硬切，青虹里面往前看的视角，画面边上一缕缕青光往后流；下面是空旷的夜色雪原，零星的黑石头和枯草从下面飞快掠过，远处是雪山和星星。3.2–7.3 秒，雪原在下面飞快地往后退，光的正下方卷起一片亮晶晶的粉雪。镜头贴着雪原笔直地往前飞，停在前面变大了一点的雪山上。\n接上一个任务，青虹里面往前看的视角，下面是夜色雪原飞快掠过，前面一道矮矮的雪山梁上站着一只孤零零的灰狼，在星空下小小的一个黑影。0–3.6 秒，山梁和孤狼越来越近，灰狼朝光抬起头。镜头笔直地冲向山梁，从灰狼头顶掠过，停在灰狼落出画面下边的那一刻。 硬切，仰拍中景，山梁顶上，一只孤零零的灰狼的背后，厚厚的毛上结着雪，3.6–7.3 秒，灰狼仰头朝星空长嚎，一道粗粗的青虹从它头顶的星空划过，带起的风吹乱了它的毛，把山梁上的雪吹起来。镜头从长嚎的灰狼往上摇，跟着那道光划过夜空，停在越飞越小、飞向雪山的青虹上。\n接上一个任务，仰拍，夜里的山梁顶上，一只孤零零的灰狼，头上是星空。0–3 秒，远处的青虹消失在雪山那边，灰狼低下头，被吹起的雪慢慢落回山梁上。镜头落回灰狼身上，停在孤狼一动不动地站在空山梁上的样子。 硬切，青虹里面往下看的视角，远远的下面是一道窄窄的结冰山谷，一队六个尸兵在谷底的深雪里僵硬地走，胳膊垂着，身后拖着一串黑黑的脚印。3–7.3 秒，尸兵一个接一个地拖着脚在雪里往前走，最后一个慢慢把灰白的脸转上来，朝着光看，眼睛里一点暗光。镜头高高地从山谷上空往前掠过这队尸兵，停在远远下面最后一个尸兵抬起的灰白脸上。\n接上一个任务，青虹里面往前看的视角，结冰的山谷在下面远去，前面是银河下面高大的一长排雪山。0–3.6 秒，山谷被甩在后面，雪山越来越高大，山顶上空慢慢展开一条淡淡的浅绿色极光，像一条薄薄的丝带。镜头离开山谷，陡陡地朝雪山升上去，停在前方雪山上空铺开的极光上。 硬切，超远景，深夜，一长排高大的雪山横在画面中间，上面是淡淡的浅绿色极光和银河，下面是空荡荡的黑色雪原，一道很小的青虹在辽阔的夜空里飞向雪山。3.6–7.3 秒，小小的青虹飞过雪山，缩成星星里的一个亮点，极光轻轻地飘，下面的雪原空空荡荡、一动不动。镜头远远地慢慢升高，停在辽阔寂静的夜上，雪山、极光和星星，那个亮点已经混进了星星里。",
+   "segments": [
+    {
+     "title": "01｜青虹从荒山顶射向雪山，镜头追上去，切进青虹里面，雪原迎面扑来",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": false,
+     "use_previous_episode_state": false,
+     "characters": [],
+     "asset_keys": [
+      "djr2_e10_hill_far"
+     ],
+     "image_reference_keys": [],
+     "opening_frame_key": "djr2_e10_hill_far",
+     "image_prompt": "Use the supplied opening frame exactly as the starting composition. An eye-level wide shot on the bare top of a barren hill deep in the night: a big grey rock standing alone among grey rocks, patches of thin snow and frozen dry grass, an endless range of white snowy mountains on the horizon under the starry sky, and a thick, blazing streak of cyan light with a brilliant white-hot head and a long, wide tail of streaming cyan light, no figure visible inside it shooting away from the hilltop across the sky toward the mountains. The action is already underway in the first frame. 0 to 3.2 seconds: the streak of cyan light races on toward the snowy mountains, its long tail stretching and glittering, fine snow lifted off the hilltop in its wake. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera rushes forward off the hilltop after the light, rising fast over the lone rock, ending behind the streak as it races over the plateau.",
+     "visual_zh": "平视远景，城外荒山顶：深夜，灰色大石孤零零地立着，远处是连绵的雪山和满天星星，一道粗粗的青虹（头是白亮的，拖着又长又宽的青色光尾，看不见里面的人）从山顶射向雪山。0–3.2 秒：青虹朝雪山飞去，长长的光尾一闪一闪，山顶的细雪被它带起来。镜头从山顶冲出去追那道光，飞快地越过大石升起，停在青虹后面。 硬切：青虹里面往前看的视角，画面边上一缕缕青光往后流；下面是空旷的夜色雪原，零星的黑石头和枯草从下面飞快掠过，远处是雪山和星星。3.2–7.3 秒：雪原在下面飞快地往后退，光的正下方卷起一片亮晶晶的粉雪。镜头贴着雪原笔直地往前飞，停在前面变大了一点的雪山上。",
+     "camera_zh": "",
+     "dialogue": [],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 3.2,
+       "visual_en": "Use the supplied opening frame exactly as the starting composition. An eye-level wide shot on the bare top of a barren hill deep in the night: a big grey rock standing alone among grey rocks, patches of thin snow and frozen dry grass, an endless range of white snowy mountains on the horizon under the starry sky, and a thick, blazing streak of cyan light with a brilliant white-hot head and a long, wide tail of streaming cyan light, no figure visible inside it shooting away from the hilltop across the sky toward the mountains. The action is already underway in the first frame. 0 to 3.2 seconds: the streak of cyan light races on toward the snowy mountains, its long tail stretching and glittering, fine snow lifted off the hilltop in its wake. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera rushes forward off the hilltop after the light, rising fast over the lone rock, ending behind the streak as it races over the plateau.",
+       "visual_zh": "平视远景，城外荒山顶：深夜，灰色大石孤零零地立着，远处是连绵的雪山和满天星星，一道粗粗的青虹（头是白亮的，拖着又长又宽的青色光尾，看不见里面的人）从山顶射向雪山。0–3.2 秒：青虹朝雪山飞去，长长的光尾一闪一闪，山顶的细雪被它带起来。镜头从山顶冲出去追那道光，飞快地越过大石升起，停在青虹后面。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 3.2,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera setup: A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; below and ahead, a vast empty snowfield at night rushes toward the camera, scattered dark rocks and tufts of frozen grass flashing past underneath, the long range of snowy mountains far ahead under the stars. 3.2 to 7.3 seconds: the snowfield streams by beneath at great speed, powder snow whipped up into a glittering spray just under the light. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera flies straight ahead low over the snowfield at great speed, ending with the snowy mountains a little larger ahead.",
+       "visual_zh": "硬切：青虹里面往前看的视角，画面边上一缕缕青光往后流；下面是空旷的夜色雪原，零星的黑石头和枯草从下面飞快掠过，远处是雪山和星星。3.2–7.3 秒：雪原在下面飞快地往后退，光的正下方卷起一片亮晶晶的粉雪。镜头贴着雪原笔直地往前飞，停在前面变大了一点的雪山上。",
+       "dialogue_indices": []
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a long rushing whoosh of the cyan light. At 3.3 seconds, a deep rushing roar of wind around the light. Under everything, the low, hollow howl of a cold wind over an empty snowfield. No music, no voices.",
+     "sound_zh": "第 0.2 秒，青虹呼地一声长长地飞远；第 3.3 秒，光的四周呼呼的风声。底下一直是空旷雪原上低低的、空洞的寒风声。没有音乐，没有人声。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "02｜低空掠过雪原，前面山梁上站着一只孤狼；切出去：孤狼仰头长嚎，青虹从它头顶的星空划过",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": true,
+     "use_previous_episode_state": false,
+     "characters": [],
+     "asset_keys": [],
+     "image_reference_keys": [],
+     "image_prompt": "Continue seamlessly from the last frame of the previous clip. A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; below, the empty snowfield at night rushes by, and ahead a low snowy ridge rises with a lone grey wolf standing on its crest, small and dark against the stars. The action is already underway in the first frame. 0 to 3.6 seconds: the ridge and the lone wolf grow larger as the light sweeps toward them, the wolf lifting its head toward the light. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera flies straight at the ridge and passes just above the wolf, ending as the wolf drops out of the bottom of the frame.",
+     "visual_zh": "接上一个任务：青虹里面往前看的视角，下面是夜色雪原飞快掠过，前面一道矮矮的雪山梁上站着一只孤零零的灰狼，在星空下小小的一个黑影。0–3.6 秒：山梁和孤狼越来越近，灰狼朝光抬起头。镜头笔直地冲向山梁，从灰狼头顶掠过，停在灰狼落出画面下边的那一刻。 硬切：仰拍中景，山梁顶上，一只孤零零的灰狼的背后，厚厚的毛上结着雪：3.6–7.3 秒：灰狼仰头朝星空长嚎，一道粗粗的青虹从它头顶的星空划过，带起的风吹乱了它的毛，把山梁上的雪吹起来。镜头从长嚎的灰狼往上摇，跟着那道光划过夜空，停在越飞越小、飞向雪山的青虹上。",
+     "camera_zh": "",
+     "dialogue": [],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 3.6,
+       "visual_en": "Continue seamlessly from the last frame of the previous clip. A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; below, the empty snowfield at night rushes by, and ahead a low snowy ridge rises with a lone grey wolf standing on its crest, small and dark against the stars. The action is already underway in the first frame. 0 to 3.6 seconds: the ridge and the lone wolf grow larger as the light sweeps toward them, the wolf lifting its head toward the light. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera flies straight at the ridge and passes just above the wolf, ending as the wolf drops out of the bottom of the frame.",
+       "visual_zh": "接上一个任务：青虹里面往前看的视角，下面是夜色雪原飞快掠过，前面一道矮矮的雪山梁上站着一只孤零零的灰狼，在星空下小小的一个黑影。0–3.6 秒：山梁和孤狼越来越近，灰狼朝光抬起头。镜头笔直地冲向山梁，从灰狼头顶掠过，停在灰狼落出画面下边的那一刻。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 3.6,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera setup: A low-angle medium shot on the snowy crest of the ridge behind a lone grey wolf, its thick fur frosted with snow: 3.6 to 7.3 seconds: the wolf raises its head and howls at the starry sky as a thick, blazing streak of cyan light with a brilliant white-hot head and a long, wide tail of streaming cyan light, no figure visible inside it flashes overhead across the stars, the wind of its passing ruffling the wolf's fur and blowing snow off the crest. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera tilts up from the howling wolf following the light across the sky, ending on the streak shrinking toward the snowy mountains.",
+       "visual_zh": "硬切：仰拍中景，山梁顶上，一只孤零零的灰狼的背后，厚厚的毛上结着雪：3.6–7.3 秒：灰狼仰头朝星空长嚎，一道粗粗的青虹从它头顶的星空划过，带起的风吹乱了它的毛，把山梁上的雪吹起来。镜头从长嚎的灰狼往上摇，跟着那道光划过夜空，停在越飞越小、飞向雪山的青虹上。",
+       "dialogue_indices": []
+      }
+     ],
+     "sound_en": "At 0.3 seconds, a rushing roar of wind around the light. At 3.7 seconds, a long, lonely wolf howl echoing across the snowfield. At 4.2 seconds, a rushing whoosh of the light passing overhead. Under everything, the low, hollow howl of a cold wind over an empty snowfield. No music, no voices.",
+     "sound_zh": "第 0.3 秒，光的四周呼呼的风声；第 3.7 秒，一声悠长、孤单的狼嚎在雪原上回荡；第 4.2 秒，青虹从头顶呼啸而过。底下一直是空旷雪原上低低的、空洞的寒风声。没有音乐，没有人声。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "03｜青虹消失在山梁后，孤狼低下头；切回青虹的视角：山谷里一队尸兵在深雪里僵硬地走，最后一个慢慢抬起灰白的脸",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": true,
+     "use_previous_episode_state": false,
+     "characters": [],
+     "asset_keys": [],
+     "image_reference_keys": [
+      "djr2_shibing_look"
+     ],
+     "image_prompt": "Continue seamlessly from the last frame of the previous clip. A low-angle shot on the snowy crest of a ridge at night, a lone grey wolf in the frame, the starry sky above. The action is already underway in the first frame. 0 to 3 seconds: the distant streak of cyan light vanishes beyond the far snowy mountains, the wolf lowers its head, and the blown snow settles slowly back onto the crest. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera sinks back down to the wolf, ending on the lone wolf standing still on the empty ridge.",
+     "visual_zh": "接上一个任务：仰拍，夜里的山梁顶上，一只孤零零的灰狼，头上是星空。0–3 秒：远处的青虹消失在雪山那边，灰狼低下头，被吹起的雪慢慢落回山梁上。镜头落回灰狼身上，停在孤狼一动不动地站在空山梁上的样子。 硬切：青虹里面往下看的视角，远远的下面是一道窄窄的结冰山谷，一队六个尸兵在谷底的深雪里僵硬地走，胳膊垂着，身后拖着一串黑黑的脚印。3–7.3 秒：尸兵一个接一个地拖着脚在雪里往前走，最后一个慢慢把灰白的脸转上来，朝着光看，眼睛里一点暗光。镜头高高地从山谷上空往前掠过这队尸兵，停在远远下面最后一个尸兵抬起的灰白脸上。",
+     "camera_zh": "",
+     "dialogue": [],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 3.0,
+       "visual_en": "Continue seamlessly from the last frame of the previous clip. A low-angle shot on the snowy crest of a ridge at night, a lone grey wolf in the frame, the starry sky above. The action is already underway in the first frame. 0 to 3 seconds: the distant streak of cyan light vanishes beyond the far snowy mountains, the wolf lowers its head, and the blown snow settles slowly back onto the crest. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera sinks back down to the wolf, ending on the lone wolf standing still on the empty ridge.",
+       "visual_zh": "接上一个任务：仰拍，夜里的山梁顶上，一只孤零零的灰狼，头上是星空。0–3 秒：远处的青虹消失在雪山那边，灰狼低下头，被吹起的雪慢慢落回山梁上。镜头落回灰狼身上，停在孤狼一动不动地站在空山梁上的样子。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 3.0,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera setup: A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; far below, a narrow frozen valley at night, and a line of six corpse soldiers ([[asset:djr2_shibing_look]]) trudging stiffly through the deep snow along the valley floor, their arms hanging, dark footprints trailing behind them. 3 to 7.3 seconds: the corpse soldiers drag their feet on through the snow one after another, and the last one slowly turns its grey face up toward the light, its eyes a dull glint. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera sweeps forward high over the valley above the line of corpse soldiers, ending on the upturned grey face of the last one far below.",
+       "visual_zh": "硬切：青虹里面往下看的视角，远远的下面是一道窄窄的结冰山谷，一队六个尸兵在谷底的深雪里僵硬地走，胳膊垂着，身后拖着一串黑黑的脚印。3–7.3 秒：尸兵一个接一个地拖着脚在雪里往前走，最后一个慢慢把灰白的脸转上来，朝着光看，眼睛里一点暗光。镜头高高地从山谷上空往前掠过这队尸兵，停在远远下面最后一个尸兵抬起的灰白脸上。",
+       "dialogue_indices": []
+      }
+     ],
+     "sound_en": "At 0.2 seconds, a faint fading whoosh far away. At 3.2 seconds, a slow, heavy crunch of feet dragging through deep snow. At 5.5 seconds, a low, hollow rasp from below. Under everything, the low, hollow howl of a cold wind over an empty snowfield. No music, no voices.",
+     "sound_zh": "第 0.2 秒，远处一声越来越轻的呼啸；第 3.2 秒，慢慢的、沉沉的脚拖过深雪的咯吱声；第 5.5 秒，下面传来一声低低的、空洞的嘶哑声。底下一直是空旷雪原上低低的、空洞的寒风声。没有音乐，没有人声。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    },
+    {
+     "title": "04｜青虹飞出山谷，朝雪山飞去，雪山上空亮起淡淡的极光；切出去：青虹缩成星星里的一个亮点",
+     "duration_seconds": 7.291666666666667,
+     "generation_seconds": 7.291666666666667,
+     "continuity": "cut",
+     "depends_on_previous": true,
+     "use_previous_episode_state": false,
+     "characters": [],
+     "asset_keys": [],
+     "image_reference_keys": [],
+     "image_prompt": "Continue seamlessly from the last frame of the previous clip. A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; the frozen valley drops away below, and ahead the enormous range of white snowy mountains rises under the Milky Way. The action is already underway in the first frame. 0 to 3.6 seconds: the valley falls behind, the snowy peaks loom larger, and a faint pale-green aurora slowly unfolds like a thin silk ribbon above them. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera climbs steeply away from the valley toward the mountains, ending with the aurora spread above the peaks ahead.",
+     "visual_zh": "接上一个任务：青虹里面往前看的视角，结冰的山谷在下面远去，前面是银河下面高大的一长排雪山。0–3.6 秒：山谷被甩在后面，雪山越来越高大，山顶上空慢慢展开一条淡淡的浅绿色极光，像一条薄薄的丝带。镜头离开山谷，陡陡地朝雪山升上去，停在前方雪山上空铺开的极光上。 硬切：超远景，深夜：一长排高大的雪山横在画面中间，上面是淡淡的浅绿色极光和银河，下面是空荡荡的黑色雪原，一道很小的青虹在辽阔的夜空里飞向雪山。3.6–7.3 秒：小小的青虹飞过雪山，缩成星星里的一个亮点，极光轻轻地飘，下面的雪原空空荡荡、一动不动。镜头远远地慢慢升高，停在辽阔寂静的夜上：雪山、极光和星星，那个亮点已经混进了星星里。",
+     "camera_zh": "",
+     "dialogue": [],
+     "shots": [
+      {
+       "start_seconds": 0.0,
+       "end_seconds": 3.6,
+       "visual_en": "Continue seamlessly from the last frame of the previous clip. A first-person view from inside the flying streak of cyan light, as if the camera rides in it: thin streams of cyan light flow back past the edges of the frame; the frozen valley drops away below, and ahead the enormous range of white snowy mountains rises under the Milky Way. The action is already underway in the first frame. 0 to 3.6 seconds: the valley falls behind, the snowy peaks loom larger, and a faint pale-green aurora slowly unfolds like a thin silk ribbon above them. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera climbs steeply away from the valley toward the mountains, ending with the aurora spread above the peaks ahead.",
+       "visual_zh": "接上一个任务：青虹里面往前看的视角，结冰的山谷在下面远去，前面是银河下面高大的一长排雪山。0–3.6 秒：山谷被甩在后面，雪山越来越高大，山顶上空慢慢展开一条淡淡的浅绿色极光，像一条薄薄的丝带。镜头离开山谷，陡陡地朝雪山升上去，停在前方雪山上空铺开的极光上。",
+       "dialogue_indices": []
+      },
+      {
+       "start_seconds": 3.6,
+       "end_seconds": 7.291666666666667,
+       "visual_en": "Hard cut to a new camera setup: An extreme wide shot at night: the enormous range of white snowy mountains across the frame, the faint pale-green aurora and the Milky Way above, the dark empty snowfield below, and a thick, blazing streak of cyan light with a brilliant white-hot head and a long, wide tail of streaming cyan light, no figure visible inside it, tiny in the vast sky, flying toward the mountains. 3.6 to 7.3 seconds: the tiny streak of cyan light flies on over the peaks and shrinks into a single point of light among the stars, the aurora rippling gently, the snowfield below empty and still. No people are visible anywhere. Cold, lonely, silent, melancholic mood of an empty northern wilderness at night: deep navy-blue night sky full of stars with the Milky Way, silver-grey snow, dark grey rock, frozen dry grass, cold blue starlight. Documentary nature-film look, realistic and finely detailed. The camera stays far back and slowly rises, ending on the vast silent night: snowy mountains, aurora and stars, the point of light gone among them.",
+       "visual_zh": "硬切：超远景，深夜：一长排高大的雪山横在画面中间，上面是淡淡的浅绿色极光和银河，下面是空荡荡的黑色雪原，一道很小的青虹在辽阔的夜空里飞向雪山。3.6–7.3 秒：小小的青虹飞过雪山，缩成星星里的一个亮点，极光轻轻地飘，下面的雪原空空荡荡、一动不动。镜头远远地慢慢升高，停在辽阔寂静的夜上：雪山、极光和星星，那个亮点已经混进了星星里。",
+       "dialogue_indices": []
+      }
+     ],
+     "sound_en": "At 0.3 seconds, a rising rush of wind around the light. At 3.8 seconds, a long whoosh fading away into silence. Under everything, the low, hollow howl of a cold wind over an empty snowfield. No music, no voices.",
+     "sound_zh": "第 0.3 秒，光的四周风声越来越大；第 3.8 秒，一声长长的呼啸渐渐远去，归于寂静。底下一直是空旷雪原上低低的、空洞的寒风声。没有音乐，没有人声。",
+     "seed": 37408,
+     "dialogue_language": "zh"
+    }
+   ]
+  }
+ ]
+}
