@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 63,
-  "completed_opening_frames": 61,
+  "completed_png_count": 64,
+  "completed_opening_frames": 62,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -889,6 +889,20 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_pearl.png": {
+      "bytes": 2348074,
+      "sha256": "0ce79e76deeff1b524c1374d8e3bdea465bedf2b9cb63748ed9660393675d2a2",
+      "blob_sha": "5a7edf7a52ec8c3064b92783e1239ff463645893",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Corpse king mouth closed with gloomy reluctant gaze left, before gold bead emission; cold sky.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_pearl.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
