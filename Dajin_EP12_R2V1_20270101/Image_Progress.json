@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 90,
-  "completed_opening_frames": 88,
+  "completed_png_count": 91,
+  "completed_opening_frames": 89,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1274,6 +1274,21 @@
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/tihun-user.webp",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r9_haze.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r9_han.png": {
+      "bytes": 2073908,
+      "sha256": "6b609460b88cf44eafeee5fa2631531fd0d0375f5b7a491dba4d46b3a305fe58",
+      "blob_sha": "b12864ba419aeaaa5f24a812b66f554613d3ab4d",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Close Han frowns toward right with single tiny olive-gold blue-muzzled monkey on screen-left shoulder.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r9_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/tihun-user.webp",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
