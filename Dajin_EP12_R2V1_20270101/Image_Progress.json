@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 53,
-  "completed_opening_frames": 51,
+  "completed_png_count": 54,
+  "completed_opening_frames": 52,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -745,6 +745,20 @@
       "kind": "opening_frame",
       "qc": "Distinct corpse reaction with both clawed hands raised separately at chest, wide eyes left; deep ochre sand haze.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s2_xy.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_s3_xy.png": {
+      "bytes": 2187183,
+      "sha256": "b76b9fa3c316a231302c483a9a2c85890a0302b7d1222be2882da0e58694d710",
+      "blob_sha": "93da2748d4929ff8dffeddc4af23027330704306",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Low-angle corpse close-up pointing one long claw forward-left, correct gaze and ominous sand fog.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s3_xy.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
