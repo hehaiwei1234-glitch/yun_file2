@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 69,
-  "completed_opening_frames": 67,
+  "completed_png_count": 70,
+  "completed_opening_frames": 68,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -971,6 +971,20 @@
       "kind": "opening_frame",
       "qc": "Pale Han flying right presses one hand to chest, bamboo tube on back; fine black qi separated around him, no ghost faces yet.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c1_seal.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_c1_sword.png": {
+      "bytes": 2172018,
+      "sha256": "7a23e555bdf9bfcb0d8a295928249daad3e44fa37340f84359f121ca51e676ab",
+      "blob_sha": "79809d6bb21fa3e8c0463b6c6ee875fbb74b3983",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han airborne medium shot lifting one sleeve, cloth/hair streaming backward, bamboo tube on back, no sword yet.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c1_sword.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
