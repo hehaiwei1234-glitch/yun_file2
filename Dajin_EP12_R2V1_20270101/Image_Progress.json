@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 50,
-  "completed_opening_frames": 48,
+  "completed_png_count": 51,
+  "completed_opening_frames": 49,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -706,6 +706,19 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/whirl.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/gourd.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_r1_gone.png": {
+      "bytes": 1706904,
+      "sha256": "4d2420a15facbb62d44b145996a7bc630b07a7d30786f04503ee83eec0bf5f17",
+      "blob_sha": "8441d69cde6c270f984615d971dfed81f8b34b8f",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Empty airborne dark-yellow sand fog closing inward, no figures or props, ochre palette.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r1_gone.png",
+      "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
     }
