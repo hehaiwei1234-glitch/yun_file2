@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 81,
-  "completed_opening_frames": 79,
+  "completed_png_count": 82,
+  "completed_opening_frames": 80,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1142,6 +1142,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r3_dayan.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/dayan.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r4_corner.png": {
+      "bytes": 2009482,
+      "sha256": "4025773fb88fce844da0e41a6a14955ea8530f81cccd7d4b380e11437139aaa2",
+      "blob_sha": "cdd7dab8d055e18da1e1ba1698b049f677130c7a",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Seated Han lifts one sleeve while sealed same silver ding still floats before him, before sending to corner.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r4_corner.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
