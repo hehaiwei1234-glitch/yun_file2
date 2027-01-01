@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 80,
-  "completed_opening_frames": 78,
+  "completed_png_count": 81,
+  "completed_opening_frames": 79,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1128,6 +1128,20 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r2_pour.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r3_dayan.png": {
+      "bytes": 2203223,
+      "sha256": "b6b2255bef02b0c50d5300d1e100ed0b8e6d0ca1a19ad233c8df5a263bc182d3",
+      "blob_sha": "af7e470d050b45c31820922ab3005554c6d018e8",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Translucent Dayan bends toward lower left, bright eyes and one hand stroking pointed white beard.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r3_dayan.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/dayan.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
