@@ -1,0 +1,20 @@
+{
+  "episode": 12,
+  "version": "R2V1",
+  "source_script_sha": "ca311feb49048b63e7585a9ddc5c52af4097befa",
+  "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
+  "new_people": 0,
+  "review_scope": "two new looks only",
+  "status": "awaiting_user_review",
+  "opening_frames_generated": 0,
+  "required_opening_frames": 93,
+  "looks": [
+    {
+      "key": "djr2_e12_ape_look.png",
+      "title": "啼魂兽·巨猿形态",
+      "review_file": "Dajin_EP12_R2V1_20270101/Look_Review/djr2_e12_ape_look.png",
+      "blob_sha": "a7662bd8503e95821f6130442de02cc938599d4e",
+      "user_approved": false
+    }
+  ]
+}
