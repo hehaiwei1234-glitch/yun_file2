@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 62,
-  "completed_opening_frames": 60,
+  "completed_png_count": 63,
+  "completed_opening_frames": 61,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -874,6 +874,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_chill.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_han2.png": {
+      "bytes": 2210443,
+      "sha256": "e586a2dbe5aaac60d7529b58f855113a900f4755c0603af3353a28ba1611be1f",
+      "blob_sha": "b4baf46f2ff36613bd938c7b3d352a1ae4f36dec",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Low-angle Han on giant shoulder, narrow black-bristle foreground, eyes right against grey cloud sky.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_han2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
