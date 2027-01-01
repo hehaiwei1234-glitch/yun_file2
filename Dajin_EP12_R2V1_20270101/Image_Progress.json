@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 67,
-  "completed_opening_frames": 65,
+  "completed_png_count": 68,
+  "completed_opening_frames": 66,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -943,6 +943,20 @@
       "kind": "opening_frame",
       "qc": "Corpse king turns sharply toward left with alarmed wide eyes, windblown green fur and cold snowy sky.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_turn.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_go.png": {
+      "bytes": 2013941,
+      "sha256": "980a1ab16db91f74b33e042022ecdbbf612e76373762391431c6b4c09b841533",
+      "blob_sha": "97b16e17592eac30dad886a7ce2e13cf6cdd1922",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Wide cold snowy sky, single corpse king with grey glow at right and large distant green cloud left, open air below.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_go.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
