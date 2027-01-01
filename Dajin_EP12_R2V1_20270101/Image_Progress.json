@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 38,
-  "completed_opening_frames": 36,
+  "completed_png_count": 39,
+  "completed_opening_frames": 37,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -530,6 +530,21 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/pill-bottle.webp",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r2_fire.png": {
+      "bytes": 2061395,
+      "sha256": "404342e36962fc3c7415132d9308ed265f12ad4bf281c82a3d955db1c6529006",
+      "blob_sha": "3d4b6255dded305670d6e52cc17f179663908854",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han chest-level hands framing open floating silver ding, correct carved prop, gaze cauldron, opening before fire.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r2_fire.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
