@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 37,
-  "completed_opening_frames": 35,
+  "completed_png_count": 38,
+  "completed_opening_frames": 36,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -515,6 +515,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c3_dayan.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/dayan.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r1_bag.png": {
+      "bytes": 2022633,
+      "sha256": "ae9f42d365b61583a048af15085e7533c8dcd66173dd62f2e58143f163b65a8e",
+      "blob_sha": "cae7368785b6ccccef67bb491452d160a5c48440",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Seven rounded celadon stoppered bottles, three jade boxes and one closed silver ding floating before seated Han, white/gold pearls aside.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r1_bag.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/pill-bottle.webp",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
