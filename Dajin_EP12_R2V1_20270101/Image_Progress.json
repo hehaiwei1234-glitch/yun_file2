@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 15,
-  "completed_opening_frames": 13,
+  "completed_png_count": 16,
+  "completed_opening_frames": 14,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -202,6 +202,20 @@
       "kind": "opening_frame",
       "qc": "Visually checked Tianfeng close shot, narrowed small eyes looking right, gaunt old face and sparse beard, current gauze/feather costume and jade ornaments, no extra spell.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_tf.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_a_nod.png": {
+      "bytes": 2221925,
+      "sha256": "bb8711dd69ecb849cec87ff0a1b39dce46f07cc05b4ca02d45240feeb30490f4",
+      "blob_sha": "bcf9903b5753f49a35aecf64b5e6bd1f5475bef7",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked distinct Tianfeng nod close shot, chin dipped and head inclined, eyes down-right toward companion, approved identity/outfit, moving hanging ornaments.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_nod.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
