@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 89,
-  "completed_opening_frames": 87,
+  "completed_png_count": 90,
+  "completed_opening_frames": 88,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1254,6 +1254,22 @@
       "kind": "opening_frame",
       "qc": "Han seated left raises one hand toward right gold sphere; one awake monkey sits inside sphere, shoulders empty.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r8_shoulder.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/tihun-user.webp",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r9_haze.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r9_spells.png": {
+      "bytes": 2420962,
+      "sha256": "2737c4b0f1a29f5f1d5ed06761e3e94ab72dfa110d96826fc0c82bfa5d87bde0",
+      "blob_sha": "7ec5162e9e9c207811fdf44b00a07c61792e54e6",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han hands form chest-level seal, single tiny monkey on screen-left shoulder, empty ornate gold sphere right, before firing spells.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r9_spells.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/tihun-user.webp",
