@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 43,
-  "completed_opening_frames": 41,
+  "completed_png_count": 44,
+  "completed_opening_frames": 42,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -600,6 +600,20 @@
       "qc": "Inner vision only: purple flame lotus cradles one white pearl in dark spiritual space; no cave furniture.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r6_lotus.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r7_toss.png": {
+      "bytes": 2056569,
+      "sha256": "4f8f96b67996bf1f99f0d8a70e3dc6abf073b2f2433c6f77bc06e08332597cbe",
+      "blob_sha": "512e5fc672845b134261523677258ec8cf771c57",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han eyes closed seated cross-legged, hands on knees and beast pouch still at waist; quiet opening state.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r7_toss.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
