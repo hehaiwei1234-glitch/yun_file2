@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 61,
-  "completed_opening_frames": 59,
+  "completed_png_count": 62,
+  "completed_opening_frames": 60,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -858,6 +858,20 @@
       "kind": "opening_frame",
       "qc": "Corpse king chest-level cupped-fist salute with both long-nailed hands, grateful gaze left, snow mountains far below.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy1.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_chill.png": {
+      "bytes": 2353328,
+      "sha256": "e1f4dd278f3ca3d685aca38cb3970dfd1827d5d32f21c68b72686787b4568b75",
+      "blob_sha": "f35c0f44efac3a4cfce27dc9456355b2a8255321",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Corpse king rigid recoil with distinct upright green neck bristles, gaze left and cold snowy sky.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_chill.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
