@@ -1,0 +1,36 @@
+{
+  "episode": 12,
+  "version": "R2V1",
+  "source_script_sha": "ca311feb49048b63e7585a9ddc5c52af4097befa",
+  "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
+  "required_png_count": 95,
+  "required_opening_frames": 93,
+  "completed_png_count": 2,
+  "completed_opening_frames": 0,
+  "status": "in_progress",
+  "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
+  "files": {
+    "djr2_e12_ape_look.png": {
+      "blob_sha": "a7662bd8503e95821f6130442de02cc938599d4e",
+      "bytes": 1873771,
+      "sha256": "b2cfad387e30ea8c650aa44008d0ea31c6d5e016a33c6dd9e7012ac6e3da1a30",
+      "width": 1672,
+      "height": 941,
+      "kind": "approved_look",
+      "user_approved": true,
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_ape_look.png",
+      "qc": "User approved this exact original. Original bytes preserved; extra golden ripples/flames apply only to future new frames."
+    },
+    "djr2_e12_jingang_look.png": {
+      "blob_sha": "ac0f1d06f14c5bef8391e977debc6adcb5e75c77",
+      "bytes": 1680244,
+      "sha256": "62d08583ffd01f6e19bd08fb05f5ea6b0c40fd4a88b35ac2075518561ba35993",
+      "width": 1672,
+      "height": 941,
+      "kind": "approved_look",
+      "user_approved": true,
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_jingang_look.png",
+      "qc": "User approved this exact original. Original bytes preserved; extra golden ripples/flames apply only to future new frames."
+    }
+  }
+}

@@ -6,7 +6,7 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "new_people": 0,
   "review_scope": "two new looks only",
-  "status": "awaiting_user_review",
+  "status": "user_approved",
   "opening_frames_generated": 0,
   "required_opening_frames": 93,
   "looks": [
@@ -17,7 +17,7 @@
       "blob_sha": "a7662bd8503e95821f6130442de02cc938599d4e",
       "bytes": 1873771,
       "sha256": "b2cfad387e30ea8c650aa44008d0ea31c6d5e016a33c6dd9e7012ac6e3da1a30",
-      "user_approved": false
+      "user_approved": true
     },
     {
       "key": "djr2_e12_jingang_look.png",
@@ -26,7 +26,10 @@
       "blob_sha": "ac0f1d06f14c5bef8391e977debc6adcb5e75c77",
       "bytes": 1680244,
       "sha256": "62d08583ffd01f6e19bd08fb05f5ea6b0c40fd4a88b35ac2075518561ba35993",
-      "user_approved": false
+      "user_approved": true
     }
-  ]
+  ],
+  "user_approval": "可以的.开始吧,后续正式画图可以留意下把金刚罩画得更加华丽些.比如有波纹啊,黄色火焰之类的.已经画了的就不用额外修改了",
+  "approval_date": "2027-01-01",
+  "future_new_frame_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images."
 }
