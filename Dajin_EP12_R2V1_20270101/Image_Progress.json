@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 13,
-  "completed_opening_frames": 11,
+  "completed_png_count": 14,
+  "completed_opening_frames": 12,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -174,6 +174,20 @@
       "kind": "opening_frame",
       "qc": "Visually checked downward close Kuangsha with flushed red face, gaze left and one hand sweeping before chest, approved costume, no invented spell.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_ks2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_a_fire.png": {
+      "bytes": 2004015,
+      "sha256": "d3550e5c7a80171cc39ef2106966010f3107dad3a902a2b48e94cefa476ab601",
+      "blob_sha": "6e3ad45eb2c3e2f4510825c24ec1a555e00f93bc",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked medium Kuangsha at right looking left toward incoming small fire streak, bright head right with tail left, clear air gap before arrival, no held talisman yet.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_fire.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
