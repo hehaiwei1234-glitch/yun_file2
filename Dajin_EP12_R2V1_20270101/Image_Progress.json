@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 56,
-  "completed_opening_frames": 54,
+  "completed_png_count": 57,
+  "completed_opening_frames": 55,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -789,6 +789,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_ks.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_a_tf2.png": {
+      "bytes": 2451605,
+      "sha256": "205f6f2dc8bc492ef46fad73f6ff5e2eda298f7426439282dddbf3a2012d572f",
+      "blob_sha": "9440c0df24abce643c2736b7da696d4383036794",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Low-angle Tianfeng close-up with clenched fist at chest, gaze right, approved gaunt old face and occult gauze/feathers.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_tf2.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
     }
