@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 9,
-  "completed_opening_frames": 7,
+  "completed_png_count": 10,
+  "completed_opening_frames": 8,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -122,6 +122,17 @@
       "kind": "opening_frame",
       "qc": "Visually checked low-angle empty black-sand fog enclosure, non-emissive grains overhead, very faint upper amber seep, no people/props/attacks.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_blackE1.png",
+      "reference_inputs": []
+    },
+    "djr2_e12_blackE2.png": {
+      "bytes": 1778127,
+      "sha256": "0ef99585a5c16085ce7ba54fbb103c1accf4ed072470cece880ca56c2eaab142",
+      "blob_sha": "debe0eb7939b55e4f267364e62a73b762607f30c",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked distinct high-angle downward empty black fog void, enclosing sand walls and near-black centre, no characters or props, faint rim amber only.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_blackE2.png",
       "reference_inputs": []
     }
   }
