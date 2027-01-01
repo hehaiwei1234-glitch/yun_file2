@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 35,
-  "completed_opening_frames": 33,
+  "completed_png_count": 36,
+  "completed_opening_frames": 34,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -485,6 +485,20 @@
       "kind": "opening_frame",
       "qc": "Han pinches gold pearl between two fingers at eye height, single black wisp rising from bead, studying gaze.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c10_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_c11_slip.png": {
+      "bytes": 2548087,
+      "sha256": "5a5f00ab61955a5ec594baceb5b47954c01180bb0bad7e4478078b0ba721a0a9",
+      "blob_sha": "479bab571d483170e88ab83da75068fccb8ca0dd",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Rear shoulder close-up of open bamboo tube, single jade slip emerging, hand reaching over shoulder; correct prop state.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c11_slip.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
