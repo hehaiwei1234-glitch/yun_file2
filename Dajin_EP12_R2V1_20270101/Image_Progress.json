@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 7,
-  "completed_opening_frames": 5,
+  "completed_png_count": 8,
+  "completed_opening_frames": 6,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -96,6 +96,19 @@
       "kind": "opening_frame",
       "qc": "Visually checked wide closing black sand walls with embedded wraith impressions and cold wisps, central empty air, no solid characters or later attacks.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s3_sand.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_s4_grains.png": {
+      "bytes": 1614200,
+      "sha256": "2a48895f92e3f0dee227428adf79d9847f39769904817c57669e4c06cc02c1a5",
+      "blob_sha": "0dba319dd77a502efc80ea11aab8874db1587958",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked macro tumbling black grains with cold vapour and tiny ghostlike internal shadow impressions, distinct depth of field, no hand or extra subjects.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s4_grains.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
