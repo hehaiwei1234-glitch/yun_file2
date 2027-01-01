@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 86,
-  "completed_opening_frames": 84,
+  "completed_png_count": 87,
+  "completed_opening_frames": 85,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1212,6 +1212,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r6_eyes.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r7_bubble.png": {
+      "bytes": 2248491,
+      "sha256": "3ac3a07f48a9ecdac09cf91b0c7c9733552138d24d791597fd30bb7b668df204",
+      "blob_sha": "761c4047e001ea224978d7ea0c003af57accd6bb",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "One olive-gold blue-muzzled Tihun curled asleep inside transparent ornate gold sphere with golden ripples and yellow rim wisps.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r7_bubble.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/tihun-user.webp",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r9_haze.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
