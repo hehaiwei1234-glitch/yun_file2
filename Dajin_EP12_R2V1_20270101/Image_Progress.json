@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 60,
-  "completed_opening_frames": 58,
+  "completed_png_count": 61,
+  "completed_opening_frames": 59,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -846,6 +846,20 @@
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_xy1.png": {
+      "bytes": 2438502,
+      "sha256": "e449a0b068f6256b0615a220a10a0f9fdfcf490ff8ba321717aa9d8f827b20a2",
+      "blob_sha": "0c5da428193d2cf1e5cdab7beb5cad255f8afd21",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Corpse king chest-level cupped-fist salute with both long-nailed hands, grateful gaze left, snow mountains far below.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy1.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
