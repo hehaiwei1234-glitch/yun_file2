@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 94,
-  "completed_opening_frames": 92,
+  "completed_png_count": 95,
+  "completed_opening_frames": 93,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1332,6 +1332,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r12_han.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r13_dayan.png": {
+      "bytes": 2335598,
+      "sha256": "939ef1c34abe3e15414e3d93b7b7ad6380143fa1774184e09febfd2cd3ba7bc5",
+      "blob_sha": "3eab56a871cf4fabe26c34b2ee3dfb6e830a11ac",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Dayan translucent elderly spirit wide eyes and mouth gaping open in shock, gaze left, exact approved face/hair/robe.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r13_dayan.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/dayan.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
