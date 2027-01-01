@@ -7,7 +7,7 @@
   "required_opening_frames": 93,
   "completed_png_count": 95,
   "completed_opening_frames": 93,
-  "status": "in_progress",
+  "status": "completed",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
     "djr2_e12_ape_look.png": {
@@ -1349,5 +1349,11 @@
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
-  }
+  },
+  "completed_date": "2027-01-01",
+  "missing_png": [],
+  "extra_png": [],
+  "unique_image_count": 95,
+  "remote_verification": "95 names, blob SHAs and byte sizes match; 95 unique SHA256; original source files and approved looks unchanged",
+  "h3_render_verified": false
 }
