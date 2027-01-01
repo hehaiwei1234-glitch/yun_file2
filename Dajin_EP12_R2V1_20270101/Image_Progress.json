@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 78,
-  "completed_opening_frames": 76,
+  "completed_png_count": 79,
+  "completed_opening_frames": 77,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1097,6 +1097,20 @@
       "kind": "opening_frame",
       "qc": "Closed carved pale jade box beside open same silver ding, both suspended; no premature powder pour.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r1_powder.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r2_pour.png": {
+      "bytes": 1826834,
+      "sha256": "db1bf5ee93c67cad6cfde2651326da9ea1f2f14b824be5b2aaf6ec356ede359e",
+      "blob_sha": "631da519aecf7d17e465dba1ad32c380038cd78d",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Open silver ding with lower half wrapped in cyan flame, upright slender ancient jade bottle beside it, before pouring.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r2_pour.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
