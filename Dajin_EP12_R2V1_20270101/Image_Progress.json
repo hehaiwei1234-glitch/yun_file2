@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 41,
-  "completed_opening_frames": 39,
+  "completed_png_count": 42,
+  "completed_opening_frames": 40,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -573,6 +573,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r4_dive.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r5_flame.png": {
+      "bytes": 2011410,
+      "sha256": "e32f1ca6fa9aca7016fc205dafaed9eba939d0d6b0fb3dcf1100087621c14787",
+      "blob_sha": "c9da9a9a4e1517f6dc84c0b051d4ce26d3624b08",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han palm up beneath floating icy white pearl, gaze pearl, no premature purple fire.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r5_flame.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
