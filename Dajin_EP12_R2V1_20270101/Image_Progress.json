@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 70,
-  "completed_opening_frames": 68,
+  "completed_png_count": 71,
+  "completed_opening_frames": 69,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -987,6 +987,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c1_sword.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_c2_flags.png": {
+      "bytes": 2423581,
+      "sha256": "da0b2a0e1975288d8c2f835d752eb3b4abea3ebc299efb2baefbfa95ddf4c7c8",
+      "blob_sha": "6e03b805c67651aec1820fce05d4977cde542483",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Exactly twelve airborne white triangular flags, six upper plus six lower, cyan trails leave Han sleeve before cave entrance; no premature barrier.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c2_flags.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/flags.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
