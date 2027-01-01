@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 17,
-  "completed_opening_frames": 15,
+  "completed_png_count": 18,
+  "completed_opening_frames": 16,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -232,6 +232,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_han.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_eyes.png": {
+      "bytes": 2746640,
+      "sha256": "d8f763ec5330324c8e106505f6782a9a394e02af8e765eebccc99c44513dee49",
+      "blob_sha": "0b2b9152987593b59f71c1cb6b4d107847c62d31",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Both fiery red eyes in tight close-up, gaze screen right, approved black bristles and blue-charcoal muzzle, cold snowy atmosphere.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_eyes.png",
+      "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
