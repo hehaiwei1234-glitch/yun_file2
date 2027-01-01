@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 23,
-  "completed_opening_frames": 21,
+  "completed_png_count": 24,
+  "completed_opening_frames": 22,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -319,6 +319,20 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_far.png": {
+      "bytes": 2241444,
+      "sha256": "1b08cbcc1ad00ff7f18efab8785dc472fdf2dd12d9536e07755b5b1bf1728972",
+      "blob_sha": "e7e0ad438f8ad7fd2ad2a5205179ddc13a499a7a",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han close portrait turning and frowning toward left horizon; correct slate-blue snowy setting.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_far.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
