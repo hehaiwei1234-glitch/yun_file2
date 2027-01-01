@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 2,
-  "completed_opening_frames": 0,
+  "completed_png_count": 3,
+  "completed_opening_frames": 1,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -31,6 +31,19 @@
       "user_approved": true,
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_jingang_look.png",
       "qc": "User approved this exact original. Original bytes preserved; extra golden ripples/flames apply only to future new frames."
+    },
+    "djr2_e12_cloudE1.png": {
+      "bytes": 1609421,
+      "sha256": "7b7c9545ef6d81229e546eaa66e75b6f6a5eefdc77ea231ccad7ad83b488126a",
+      "blob_sha": "340dfe46a4ee626dfea312393da5cbf5003139a5",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked eye-level empty demon-cloud interior, rolling ink-black smoke with muted dark-red inner glints, broad empty centre, no people/weapons/creatures.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_cloudE1.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
     }
   }
 }
