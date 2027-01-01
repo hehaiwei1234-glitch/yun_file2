@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 54,
-  "completed_opening_frames": 52,
+  "completed_png_count": 55,
+  "completed_opening_frames": 53,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -761,6 +761,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s3_xy.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_s4_han.png": {
+      "bytes": 2123677,
+      "sha256": "dfeec523c7b1e12f19c0dd89e6c1a605f3770d0e4733e4bd5908cda16dc382a9",
+      "blob_sha": "0daf1f1a227298b82bc3c853c6af09f9077b09e0",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han brow tightly furrowed gaze right, pinching a small amount of black sand with visible grains and cold wisps.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_s4_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
     }
