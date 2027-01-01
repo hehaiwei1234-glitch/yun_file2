@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 72,
-  "completed_opening_frames": 70,
+  "completed_png_count": 73,
+  "completed_opening_frames": 71,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1016,6 +1016,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c2_hide.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_c4_han.png": {
+      "bytes": 2067342,
+      "sha256": "464d0983dc8eb7db2d05bd01d5695809c0850c2c2b6736e2d2fe734ed251ef8a",
+      "blob_sha": "145f6026aaeb564d78d022836deb13b2f73e8cd3",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han calm eye-level close portrait inside rough dim cave, gaze right, no extra figures or effects.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c4_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
   }
