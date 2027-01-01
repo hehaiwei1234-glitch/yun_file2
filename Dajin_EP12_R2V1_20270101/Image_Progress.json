@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 82,
-  "completed_opening_frames": 80,
+  "completed_png_count": 83,
+  "completed_opening_frames": 81,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1157,6 +1157,19 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_r1_bag.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_r5_merge.png": {
+      "bytes": 1861962,
+      "sha256": "af4de0130d428633b8998f3578eea3faeb5313ce3bd28971a8121a7a6fdfe450",
+      "blob_sha": "d3616a53c118c67ffbc28c2ba20691b0304119b5",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Single floating white crystal bead wrapped in flowing purple cold flame with frost-flower contact, no people.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r5_merge.png",
+      "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
