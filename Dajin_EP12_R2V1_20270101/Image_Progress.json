@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 16,
-  "completed_opening_frames": 14,
+  "completed_png_count": 17,
+  "completed_opening_frames": 15,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -219,6 +219,21 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_sk_han.png": {
+      "bytes": 2197160,
+      "sha256": "0b424f229f71385fce9824f2431b70283b204ec7c4411e41d64a95e86ba5d164",
+      "blob_sha": "a20c8873fe1cc3cbad21f78af41c279488e0fea7",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked close Han Li on giant black-furred shoulder, eyes right, plain grey-blue robe, huge shoulder fur at bottom and distant snowy peaks under cold grey overcast sky, one Han only.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
   }
