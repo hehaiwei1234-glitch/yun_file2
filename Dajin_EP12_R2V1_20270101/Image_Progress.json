@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 4,
-  "completed_opening_frames": 2,
+  "completed_png_count": 5,
+  "completed_opening_frames": 3,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -56,6 +56,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r1_ks.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_r2_han.png": {
+      "bytes": 1797976,
+      "sha256": "884942ffba1a3263f61545d9b0b9a6b24f21455773c31c631bb88ea1418bcb3d",
+      "blob_sha": "7a444e6066ffd578d1fb9eea3cb0977490cf4511",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked medium Han Li with one arm raised, gaze right, a few fading gold lightning arcs, other arm lowered, plain scholar robe, ochre sand fog.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r2_han.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
     }
