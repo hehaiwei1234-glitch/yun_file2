@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 22,
-  "completed_opening_frames": 20,
+  "completed_png_count": 23,
+  "completed_opening_frames": 21,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -304,6 +304,21 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy3.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_hand.png": {
+      "bytes": 2184790,
+      "sha256": "f52448696a32e72c877cc7ae05d2b848c3d446ed16c929f0ce5fdac647ea0ff9",
+      "blob_sha": "fc05c4676e7b5bec2dc3dba5ff421193c9911259",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Han medium on giant black-bristled shoulder, one hand raised before floating gold bead, no premature grabbing effect.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_hand.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
