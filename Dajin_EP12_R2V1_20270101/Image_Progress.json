@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 68,
-  "completed_opening_frames": 66,
+  "completed_png_count": 69,
+  "completed_opening_frames": 67,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -959,6 +959,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_go.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_c1_seal.png": {
+      "bytes": 2209531,
+      "sha256": "c206bca2fd054edee6b27a24038f7715eb6cb40ee797f2dae1d409e490b8f7f1",
+      "blob_sha": "374f0c4ca0cddc3e82e4ff3ad0cbb7b5b7966328",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Pale Han flying right presses one hand to chest, bamboo tube on back; fine black qi separated around him, no ghost faces yet.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c1_seal.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
