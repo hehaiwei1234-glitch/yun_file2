@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 58,
-  "completed_opening_frames": 56,
+  "completed_png_count": 59,
+  "completed_opening_frames": 57,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -818,6 +818,19 @@
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_a_roll.png": {
+      "bytes": 2073002,
+      "sha256": "fa64631a7f11c50a46e2355edd83dcc20d689d3c511a9d2bf1e2d0d66bff8385",
+      "blob_sha": "6bbfe2edba1fde22732184b944e2eaf4b76cdbf9",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Wide snowy mountains under grey overcast, single rolling yellow sand cloud drawing upward; no figures.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_roll.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
   }
