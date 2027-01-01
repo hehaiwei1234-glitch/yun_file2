@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 75,
-  "completed_opening_frames": 73,
+  "completed_png_count": 76,
+  "completed_opening_frames": 74,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -1057,6 +1057,20 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c8_han.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
+      ]
+    },
+    "djr2_e12_c9_dayan.png": {
+      "bytes": 2333539,
+      "sha256": "675f28c3993cd9cbb51462d549551be875567ebbba49edb131c8a8ff9c9b3286",
+      "blob_sha": "5e2c7defdb58894b9a72422bfc68fd506a08f030",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Dayan leans forward with bright eyes toward left, exact elderly white-haired spirit identity and translucent robe.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_c9_dayan.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/dayan.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/indoor-pure.png"
       ]
     }
