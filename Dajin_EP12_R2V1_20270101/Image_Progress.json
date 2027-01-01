@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 20,
-  "completed_opening_frames": 18,
+  "completed_png_count": 21,
+  "completed_opening_frames": 19,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -277,6 +277,19 @@
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy2.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_bead.png": {
+      "bytes": 1855739,
+      "sha256": "4e6d5e2310756e2dddd35de772a61653bd7e407ae0f5c00e55adaa8009f99e81",
+      "blob_sha": "d1034920a3f6e592b29b12e5080c5e845d17c13c",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Single luminous gold treasure bead suspended over far snowy peaks; no figures or extra objects.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_bead.png",
+      "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
