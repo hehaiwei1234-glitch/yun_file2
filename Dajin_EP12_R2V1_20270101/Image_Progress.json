@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 18,
-  "completed_opening_frames": 16,
+  "completed_png_count": 19,
+  "completed_opening_frames": 17,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -246,6 +246,22 @@
       "qc": "Both fiery red eyes in tight close-up, gaze screen right, approved black bristles and blue-charcoal muzzle, cold snowy atmosphere.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_eyes.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_two.png": {
+      "bytes": 2166018,
+      "sha256": "45298ce180778d432189f310d2e5cb6f87ebca39763cd810d74374b1fab4a923",
+      "blob_sha": "8ded802ccc1b9c6c03c51f27174e09bd903b29ce",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Wide open-air two-party staging: colossal ape left with small Han on shoulder, corpse king right across large gap, distant snowy peaks below.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_two.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/han.png",
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/images/djr2_e12_ape_look.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
