@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 51,
-  "completed_opening_frames": 49,
+  "completed_png_count": 52,
+  "completed_opening_frames": 50,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -719,6 +719,20 @@
       "qc": "Empty airborne dark-yellow sand fog closing inward, no figures or props, ochre palette.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r1_gone.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_r2_xy.png": {
+      "bytes": 2133422,
+      "sha256": "485310aa873e0dddbaeb0b5cbd3f515fafcd91a8584e62b41f466a5703448ac8",
+      "blob_sha": "d694a23f8683b19b1583a879e8c14a5c5ad5aaed",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Corpse king wide-eyed gaze left with one long-nailed hand halted at chest, ochre airborne sand fog.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_r2_xy.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
       ]
     }
