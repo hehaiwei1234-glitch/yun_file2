@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 21,
-  "completed_opening_frames": 19,
+  "completed_png_count": 22,
+  "completed_opening_frames": 20,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -290,6 +290,20 @@
       "qc": "Single luminous gold treasure bead suspended over far snowy peaks; no figures or extra objects.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_bead.png",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
+      ]
+    },
+    "djr2_e12_sk_xy3.png": {
+      "bytes": 2256153,
+      "sha256": "2fd2cc6b41eb7a3787a18883dbf6070bac8acc110b1bee3ab826bb1ed18e8b04",
+      "blob_sha": "64a76d1f77df3ca3027fa565bfc539a1a99a1e77",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Corpse king waist-up extending one open clawed hand to left, gaze left, same approved model.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_sk_xy3.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/xuanye-corpse.png",
         "/workspace/scratch/a48672a23b37/ep12/refs/outdoor-pure.png"
       ]
     }
