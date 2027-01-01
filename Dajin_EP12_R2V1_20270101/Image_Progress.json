@@ -5,8 +5,8 @@
   "source_picture_list_sha": "9e5d8d738bce44f406e9e5ea447bcd21d40c6909",
   "required_png_count": 95,
   "required_opening_frames": 93,
-  "completed_png_count": 11,
-  "completed_opening_frames": 9,
+  "completed_png_count": 12,
+  "completed_opening_frames": 10,
   "status": "in_progress",
   "golden_bubble_policy": "Only future newly generated frames: strengthen golden ripples, flowing Buddhist glyphs and yellow flame-like aura while preserving the approved translucent spherical design; do not modify existing approved images.",
   "files": {
@@ -144,6 +144,21 @@
       "kind": "opening_frame",
       "qc": "Visually checked eye-level wide two-shot: gaunt Tianfeng left faces right, broad bearded Kuangsha right faces left, separated by several paces of empty air, both floating, approved distinct outfits.",
       "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_two.png",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
+        "/workspace/scratch/a48672a23b37/ep11/refs/sand.png"
+      ]
+    },
+    "djr2_e12_a_two2.png": {
+      "bytes": 2062003,
+      "sha256": "ea713211d7f803f2072f6b194b5f7e2eddd52a4fe6d9bba188bef0a3b8bf5f6a",
+      "blob_sha": "f1ce6fc11c81c5123ccc64c85667902357199348",
+      "width": 1672,
+      "height": 941,
+      "kind": "opening_frame",
+      "qc": "Visually checked distinct high-angle wide two-shot, visible tops of heads/shoulders, Tianfeng left and Kuangsha right with empty foggy air gap, both floating.",
+      "remote_path": "Dajin_EP12_R2V1_20270101/H3_import/djr2_e12_a_two2.png",
       "reference_inputs": [
         "/workspace/scratch/a48672a23b37/ep12/refs/tianfeng.png",
         "/workspace/scratch/a48672a23b37/ep11/refs/kuangsha.png",
