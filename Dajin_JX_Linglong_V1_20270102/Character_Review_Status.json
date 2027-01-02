@@ -61,11 +61,30 @@
       "blob_sha": "cdfcb27caa9806df2937b22c28cca13eb2f11b86",
       "width": 1672,
       "height": 941,
+      "status": "pending_user_review",
+      "commit": "b83ceb5d3691ff6949e6b766291fc4d9743e3a8f"
+    },
+    "profile": {
+      "key": "profile",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/profile.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
+      "prompt": "Edit INPUT 1, the ORIGINAL close portrait of Linglong looking DOWN-LEFT in three-quarter profile. Preserve that original face, jaw, nose, pale skin, lavender lips, purple hair strands, turquoise earrings and teardrop forehead jewel, blue robe with dark turquoise geometric trim, exact downward-left pose, original CGI styling and source colours. Remove scenery and the yellow/white watermark in the lower-right corner, use clean solid deep slate-grey-blue background. Correct ONLY the way her pale-sky-blue eye silk is hung: follow the user's ORIGINAL cloth arrangement in INPUT 2 and the matching FRONT draping study INPUT 3. It is ONE CONTINUOUS blue strip softly covering her eyes. At the outer sides, it lies directly over the smooth tapered side tips of the existing head ornament, folds over them, then the same two free fabric ends hang DOWN naturally beside/behind the hair toward the shoulders. The original tapered dark-blue lateral ornament tips support the fabric from underneath; subtly lengthen them only if necessary. Fabric makes direct contact and conceals the support at each fold. No separate new hardware and no horizontal crossbar. No hooks, rings, clips, clamps, buckles, eyelets, tied knots or curtain fittings. Show a natural light scarf fold at the near support and a descending loose tail; use correct oblique perspective, the farther support/tail can be partly hidden by her head. Keep her DOWN-LEFT source profile, do not replace it with the front pose. Allow enough margin to show the near fold and descending fabric end while remaining a close portrait. The band across the eyes has only gentle curvature, no deep curtain draping. No new hair style, no changed lip colour or face model, no spirit glow, no text or background scene.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_3_侧脸特写.webp",
+        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png"
+      ],
+      "qc": "Source down-left profile retained visually; the eye strip folds directly over tapered blue ornament tips and continues downward as free fabric tails, without hooks, clamps, rings or rods; original watermark and scene removed.",
+      "bytes": 2169454,
+      "sha256": "5bfa44840c31b3c5c6633f7c008d6b76db5d3ccd97d6d619488a7086e447256d",
+      "blob_sha": "231eacbfdd7ffb0a7fd8b3a78103e0a00728231e",
+      "width": 1364,
+      "height": 1153,
       "status": "pending_user_review"
     }
   },
   "required_review_views": 4,
-  "corrected_views_completed": 1,
+  "corrected_views_completed": 2,
   "required_total_png": 34,
   "formal_role_png_count": 1,
   "auxiliary_review_png_count": 3,
