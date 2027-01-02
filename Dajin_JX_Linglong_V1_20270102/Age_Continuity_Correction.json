@@ -1,0 +1,38 @@
+{
+  "project": "Dajin_JX_Linglong_V1_20270102",
+  "reason": "User identified juvenile facial/body drift in cave high-angle two-shot; restore approved adult Linglong identity and audit adjacent shots.",
+  "status": "corrected",
+  "reviewed_completed_linglong_frames": [
+    "djr2_jx_lj_aerial.png",
+    "djr2_jx_lj_back.png",
+    "djr2_jx_lj_side_walk.png",
+    "djr2_jx_lj_moon_cu.png",
+    "djr2_jx_hall_pool_wide.png",
+    "djr2_jx_hall_cu.png",
+    "djr2_jx_hall_soul.png",
+    "djr2_jx_cave_ll_side.png",
+    "djr2_jx_cave_hi.png",
+    "djr2_jx_cave_flare.png"
+  ],
+  "replacements": [
+    {
+      "key": "djr2_jx_cave_ll_side.png",
+      "before_sha256": "3d885e6be3d15e2b710c207e05d01dc8039db57c7c4c1b0dc5dbe0867fbd8517",
+      "after_sha256": "da128d3e7877208b98baebe70131e8b268860d64362324ec2607f4d259e1a74b",
+      "commit": "300f37b5c9059fc374c16406189c69d7aaf0220b"
+    },
+    {
+      "key": "djr2_jx_cave_hi.png",
+      "before_sha256": "a624d38a25f673255e1751f2197f24b5a71e35a77778d7b1b0a5dd5f10a8a62a",
+      "after_sha256": "f840a5410ba6e95d3e26a702a073e7bbd3dc116ca35a75646633cd0386dc6c32",
+      "commit": "97529427ceb1625cc2a79d28a5941838be61a8a9"
+    },
+    {
+      "key": "djr2_jx_cave_flare.png",
+      "before_sha256": "05029720e070ced8632d96ef4f0d389e3b015123a8f6c3f8420ec027590b3637",
+      "after_sha256": "487629edd0b2ac77226d07311fb52d0567b6567ae18876f37cc976f0b39329b0",
+      "commit": "a85c160f931b9903eab223d19fa636b84d99e838"
+    }
+  ],
+  "future_reference_rule": "All future Linglong cave shots include her approved grown-adult frontal identity reference; output camera stays side/back/profile except the one scripted frontal image."
+}
