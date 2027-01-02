@@ -1,12 +1,11 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "paused_for_environment_review",
+  "status": "single_scene_integration_after_environment_review",
   "required_png_count": 34,
   "uploaded_png_count": 2,
   "approved_character_count": 1,
-  "opening_frames_completed": 0,
+  "opening_frames_completed": 1,
   "remaining_keys": [
-    "djr2_jx_lj_aerial.png",
     "djr2_jx_lj_back.png",
     "djr2_jx_lj_side_walk.png",
     "djr2_jx_lj_hand.png",
@@ -52,12 +51,12 @@
     },
     "djr2_jx_lj_aerial.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_aerial.png",
-      "bytes": 2323996,
-      "sha256": "9c49a6769abe8d26c061e5cd561b570db34094c3da5d15d822b693704725ae6d",
-      "blob_sha": "4d796ba70ef4fa70143a29c044b6518a4cb87c9c",
-      "width": 1672,
+      "bytes": 2496342,
+      "width": 1670,
       "height": 941,
-      "status": "rejected_style_not_for_use",
+      "sha256": "67a6edf9cdf3a18c9e410313181a08ce224163fd7ebb1c5f9a22a9931080929f",
+      "blob_sha": "559a72b516ee7153aceb144427c208e8ce62ec4e",
+      "status": "completed_assistant_visual_check_user_feedback_pending",
       "scene": "spirit"
     }
   },
@@ -88,14 +87,13 @@
       "status": "approved_design_applied"
     }
   },
-  "next_action": "Use the accepted empty-meadow camera as base; normal flora remains distant scale, one intentionally gigantic glowing sacred tree at edge. Architecture deferred; do not resume old building/garden or tiered-palace scene plans.",
+  "next_action": "Current complete distant aerial adds the script palace and lone Linglong to the accepted sacred-tree meadow. Remaining 32 frames have not resumed during the scene-design discussion.",
   "review_phase": "approved_final_production",
-  "valid_formal_png_count": 1,
+  "valid_formal_png_count": 2,
   "environment_review": {
-    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_sacred_tree_meadow_v1.png",
-    "status": "pending_user_review",
-    "concept": "circular_prairie_small_flora_one_luminous_divine_tree_on_edge",
-    "sha256": "4130ad81a5d11e104ff17c3ea787a7e68e000c8ef644e2ae93dfab37e12de9c2"
+    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_palace_character_scale_v1.png",
+    "status": "palace_and_character_added_user_feedback_pending",
+    "sha256": "67a6edf9cdf3a18c9e410313181a08ce224163fd7ebb1c5f9a22a9931080929f"
   },
   "approved_environment_base": {
     "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_meadow_base.png",
