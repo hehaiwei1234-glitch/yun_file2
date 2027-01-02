@@ -2,13 +2,13 @@
   "project": "大晋篇加戏「玲珑之梦」",
   "version": "V1",
   "date": "2027-01-02",
-  "revision": 3,
-  "status": "pending_user_character_review",
+  "revision": 4,
+  "status": "pending_user_draping_sample_review",
   "character_key": "djr2_linglong_face",
   "file": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
   "requested_edit": "飘带直接搭过头饰两侧，布尾自然垂落；不使用金属挂钩/银夹/夹环/窗帘杆。四张角色参考统一深灰蓝底。",
-  "user_correction": "你不要做得跟个窗帘一样还有挂钩一样的金属挂件，直接让它挂衣服一样挂上去，然后尾部垂下来，按新发原图处理。",
-  "headgear_rule": "One continuous pale-blue silk strip is loosely draped over the existing smooth tapered side tips of the head ornament. The same fabric folds over these tips and both long free ends hang downward naturally. No hooks, clips, rings, clamps, exposed crossbars, ties or new curtain-rail hardware.",
+  "user_correction": "用户指出V3仍然悬空，要求认真对照原图中头饰与飘带的实际搭接关系。",
+  "headgear_rule": "The original crown's continuous lateral branches must physically reach beneath the cloth folds. Cloth directly rests over each smooth tip and the same free ends descend naturally. No separate hooks, clips, rings or clamps, no unsupported cloth or disconnected side pieces.",
   "reference_source": {
     "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
     "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_4_正面.webp",
@@ -48,22 +48,47 @@
   "views": {
     "front": {
       "key": "front",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/front.png",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v4/front.png",
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "prompt": "Make a precise localized edit to INPUT 1, the FRONT close portrait of Linglong. Preserve this exact source face, facial proportions, nose, jawline, pale skin, LAVENDER lips, expression, purple hair, blue forehead teardrop jewel, turquoise earrings, same silver ray crown, blue robes and dark turquoise patterned trim. Replace the background with clean plain deep slate-grey-blue. Correct the way her ONE pale-sky-blue eye silk is DRAPED, following the ORIGINAL CONSTRUCTION visible in INPUT 2, the user's full-body screenshot. The wide blue silk passes gently in front of both eyes. At each outer side it simply FOLDS OVER the smooth tapered SIDE TIP OF THE EXISTING HEAD ORNAMENT, just as a scarf is loosely laid over a clothes hanger: fabric makes direct contact with the smooth crown tip, then the SAME CONTINUOUS STRIP bends over and its long free end HANGS DOWN naturally by gravity beside and behind her hair toward her shoulders/chest. Show TWO soft trailing blue ends downward, one at each side, not floating up into empty air. Keep a light elegant shallow curved band across the eyes, not a deep draped curtain. Only subtly lengthen the existing tapered lateral crown prongs as needed to reach beneath the cloth folds; each support is mostly concealed by the fabric at the fold. Preserve the original pointed radial crown design, no separate metal construction across the face. The fabric fold over the smooth existing ornament is the ONLY support interface: no metal hooks, rings, clips, eyelets, buckles, clamps, ties, knots, exposed horizontal clothesline rods or curtain-rail hardware anywhere. The free blue fabric ends are allowed and REQUIRED to hang down after passing over the crown tips, exactly as in the user's reference. The two source images determine identity and costume; do not redesign the person. Keep chest-up FRONT view, original face scale and straight-on pose; allow width for the hanging silk ends. No background scene, text, watermark, glow or changed lip colour.",
+      "prompt": "LOCALIZED STRUCTURAL REPAIR OF IMAGE 1. The blue silk is currently STILL HANGING IN MID-AIR because its outer folds are NOT physically reached by the crown. Fix this exact defect; preserve the woman's face, lavender lips, purple hair, clothing, front view and background unchanged. LENGTHEN THE TWO LOWEST LATERAL SILVER POINTED RAYS OF HER EXISTING REAR CROWN into long, gently swept, tapering SIDE BRANCHES. Each branch must be ONE CONTINUOUS SOLID PIECE running from the existing SILVER CROWN RIM immediately behind her temple all the way outward UNDER THE SILK'S OUTER FOLD. SHOW THE UNBROKEN CROWN-TO-BRANCH CONNECTION AND THE LENGTH OF SILVER BRANCH BETWEEN HER HEAD AND THE CLOTH. The branch must ACTUALLY TOUCH AND LIFT the cloth at its outer turn, with its smooth pointed tip projecting a little OUTSIDE the turn so the supporting metal is visible. No gap between metal and cloth. The cloth is simply laid OVER that smooth crown-branch tip and folds downward under gravity as its existing long free tail, like a scarf draped over the tip of a head ornament. No clip, ring, hook, clamp, eyelet, fastener or tie. REMOVE THE TWO CURRENT DISCONNECTED SMALL BLUE TRIANGLES that are floating beside the head in image 1; replace them with the genuinely CONNECTED elongated silver crown branches just described. These are elegant flattened tapered extensions of the ORIGINAL RADIATING CROWN, not cylindrical curtain rods and not a crossbar across the head. Two separate side extensions rooted in the same existing crown rim, one on each side. Keep the shallow blue band across her eyes and the two descending silk tails; do not change the band into a curtain or add new decorative objects. Image 2 supplies the original crown's silver pointed-ray design. Image 3 supplies the loose cloth drape, but unlike its blurry crop the physical crown-to-cloth contact must be unmistakable in this close portrait. The primary visible change is a complete continuous crown branch reaching directly beneath EACH cloth fold, with both solid connections clearly readable.",
       "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png",
         "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp",
         "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
       ],
-      "qc": "Pale-blue band folds directly over the original tapered side ornament tips; two continuous fabric ends hang down behind shoulders; no visible clips, rings, hooks or exposed horizontal rods. Original face, purple hair, lavender lips and blue/turquoise clothes visually retained.",
-      "bytes": 1773353,
-      "sha256": "b32ff71d9b1d5e9673ffb3324afc001e3ac330dd63d4c298e85433b87b10f258",
-      "blob_sha": "cdfcb27caa9806df2937b22c28cca13eb2f11b86",
+      "qc": "One front sample only. Two continuous silver lateral branches visibly extend from the existing crown rim to beneath each outer cloth fold; cloth rests over the smooth branch tips and descends as long free ends, no hooks or clips. Other three V3 views are rejected and not for use. User review still required.",
+      "bytes": 1935901,
+      "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380",
+      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
       "width": 1672,
       "height": 941,
-      "status": "pending_user_review",
-      "commit": "b83ceb5d3691ff6949e6b766291fc4d9743e3a8f"
+      "status": "pending_user_review"
+    }
+  },
+  "required_review_views": 4,
+  "corrected_views_completed": 1,
+  "required_total_png": 34,
+  "formal_role_png_count": 1,
+  "auxiliary_review_png_count": 3,
+  "opening_frames_required": 33,
+  "opening_frames_generated": 0,
+  "user_approved": false,
+  "review_decision": null,
+  "global_character_board_status": "58-character board remains unchanged until approval; do not use V2 clamp design for scenes.",
+  "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
+  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
+  "next_action": "Review ONE V4 front sample first. Do not regenerate other angles or openings until user confirms the draping construction.",
+  "rejected_revisions": [
+    {
+      "revision": 2,
+      "reason": "Curtain-like metal clips and fittings"
     },
+    {
+      "revision": 3,
+      "reason": "Silk support pieces did not continuously join the crown; still floating"
+    }
+  ],
+  "rejected_auxiliary_views": {
     "profile": {
       "key": "profile",
       "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/profile.png",
@@ -80,7 +105,7 @@
       "blob_sha": "231eacbfdd7ffb0a7fd8b3a78103e0a00728231e",
       "width": 1364,
       "height": 1153,
-      "status": "pending_user_review",
+      "status": "rejected_needs_revision_do_not_use",
       "commit": "8e5912c7dff68d8030b3a9eed5a7cd1a907114f1"
     },
     "side_walk": {
@@ -99,7 +124,7 @@
       "blob_sha": "560c33a66b1cdfc334b4a5b2ab59a5320d4aad5c",
       "width": 882,
       "height": 1784,
-      "status": "pending_user_review",
+      "status": "rejected_needs_revision_do_not_use",
       "commit": "dd754886b76a18bf85b89c18deb5661a02fc57a5"
     },
     "full": {
@@ -119,20 +144,8 @@
       "blob_sha": "1c02d80cb39171afaaf20be6678a015024976cf6",
       "width": 958,
       "height": 1642,
-      "status": "pending_user_review"
+      "status": "rejected_needs_revision_do_not_use",
+      "commit": "a841987ef4b7da38431c35ab47769c6169fa2dcd"
     }
-  },
-  "required_review_views": 4,
-  "corrected_views_completed": 4,
-  "required_total_png": 34,
-  "formal_role_png_count": 1,
-  "auxiliary_review_png_count": 3,
-  "opening_frames_required": 33,
-  "opening_frames_generated": 0,
-  "user_approved": false,
-  "review_decision": null,
-  "global_character_board_status": "58-character board remains unchanged until approval; do not use V2 clamp design for scenes.",
-  "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
-  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "next_action": "Finish the four role views with the corrected draping, then await user review before generating 33 openings."
+  }
 }
