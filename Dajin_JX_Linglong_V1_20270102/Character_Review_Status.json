@@ -82,11 +82,30 @@
       "blob_sha": "0d8f453250b6e2f60064ca7c3a07361fdf6fec26",
       "width": 1412,
       "height": 1114,
+      "status": "derived_from_user_approved_design",
+      "commit": "063434ad2b2433e37945d35920635c0de3d51e17"
+    },
+    "side_walk": {
+      "key": "side_walk",
+      "path": "/workspace/scratch/a48672a23b37/linglong/final_refs/side_walk.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
+      "prompt": "Edit image 1, Linglong's original full-length SIDE walking photo facing RIGHT. Preserve her exact right-facing side pose, extended hand, figure proportions, purple hair, pale skin, lavender lips, silver ray crown, long blue robe with very wide light-blue sleeves and dark turquoise geometric trim, patterned royal-blue skirt and train. Remove scenery, railing and ground; use clean solid dark slate-grey-blue background. Entire crown, fingers, skirt and hem fit inside a tall frame. Gently restore source low-resolution detail, not a new face or outfit. Apply the user-approved head ornament and eye-silk construction shown in images 2 and 3 in correct SIDE PERSPECTIVE: two fine elongated silver side branches are continuous extensions of the rear crown rim, running uninterrupted to beneath the cloth folds. The near branch from crown root to cloth fold must be visibly connected, no gap; far branch can be naturally occluded. One pale-blue cloth strip gently spans the eyes, rests DIRECTLY over these smooth pointed branch ends, folds over them and continues as TWO LONG SOFT FREE TAILS falling naturally behind her shoulders and down her back. Slender tapered silver branches, no separate blue floating pieces, no hook, ring, clamp, clip, tie or new fittings. Keep the source face strictly in right-facing profile, not looking at the viewer; image 2 guides crown design only, never the pose. One opaque woman only. No text, watermark, floor shadow, spirit glow, new environment or costume redesign.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/linglong/review_v5/front.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-8e5c553f-d671-4250-a6ea-2da97a0bce23.png"
+      ],
+      "qc": "Full right-facing side pose; near silver crown branch continuous to cloth fold, two soft downward fabric tails; no clips, detached support pieces or scenery; source blue/turquoise costume retained visually.",
+      "bytes": 1939429,
+      "sha256": "024f03215125602cb65d7e1a88fd7064656323d2b3a7c0d35114f8d6d3603509",
+      "blob_sha": "2bde3b4c15b12d126faf970a6fe2d5557d87ba53",
+      "width": 882,
+      "height": 1784,
       "status": "derived_from_user_approved_design"
     }
   },
   "required_review_views": 4,
-  "corrected_views_completed": 2,
+  "corrected_views_completed": 3,
   "required_total_png": 34,
   "formal_role_png_count": 1,
   "auxiliary_review_png_count": 3,
