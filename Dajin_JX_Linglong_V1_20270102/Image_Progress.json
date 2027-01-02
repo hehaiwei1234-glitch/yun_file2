@@ -43,13 +43,14 @@
   "files": {
     "djr2_linglong_face.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe",
-      "sha256": "4db8a0f1d10091f06560c64c78afa1db22de3bb55ec643f75530caa27d93887b",
-      "bytes": 1587477,
+      "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
+      "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773",
+      "bytes": 1749387,
       "width": 1668,
       "height": 943,
       "status": "pending_user_review"
     }
   },
-  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274"
+  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
+  "character_revision": 2
 }

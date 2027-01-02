@@ -121,5 +121,29 @@
   "user_approved": false,
   "global_character_board_status": "Existing 58-character board remains unchanged until user review; no opening frame uses this pending portrait.",
   "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
-  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274"
+  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
+  "revision": 2,
+  "user_correction": "其他侧面参考也抠底；加长头后银色头饰，让飘带两端实际挂载在头饰上。",
+  "headgear_rule": "Two longer lateral silver crown arms physically support the two blindfold ends with visible metal clips; cloth follows gravity between anchors.",
+  "views": {
+    "front": {
+      "key": "front",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+      "prompt": "EDIT THIS EXACT PORTRAIT, retaining the same woman, face shape, pale skin, closed LAVENDER LIPS, purple hair, turquoise earrings, blue-and-turquoise robes, forehead teardrop gem, front pose, chest-up framing and dark grey-blue background. Make ONE localized mechanical correction to the SILVER REAR HEAD ORNAMENT and silk-blindfold attachment. The existing pale-blue blindfold curves broadly in front of her eyes, but its outer left and right cloth ENDS are floating unsupported. LENGTHEN THE TWO LOWER LATERAL SILVER RAYS/ARMS OF THE CROWN BEHIND HER HEAD outward and slightly forward, until the LEFT metal arm actually reaches the OUTERMOST LEFT BLUE CLOTH TIP and the RIGHT metal arm actually reaches the OUTERMOST RIGHT BLUE CLOTH TIP. Both crown extensions must be continuous rigid silver metal rooted in the existing rear crown rim. Each actual silk end must visibly be PINCHED THROUGH A SMALL METAL CLIP/EYELET AT THE END OF ITS OWN CROWN ARM; clear physical cloth-to-metal CONTACT with no gap. SILK STOPS AT THESE ATTACHMENT POINTS: no additional free cloth tip beyond the clips and no second ribbon. Keep the existing wide pale-sky-blue silk band over the eyes, its middle gently sagging between the two anchors so it looks supported by the crown. The crown remains the same elegant silver pointed-ray design, only its two lateral support arms are longer; no antlers, wings, machine apparatus or new forehead band. Show both attachment clips clearly against the clean plain dark slate-grey-blue background. Do not alter facial proportions, lips or their lavender colour, hair colour, gems, clothing, skin lighting or expression; no beautification or restyling. No text, diagram labels, watermark, halo glow or new scenery.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/review/djr2_linglong_face.png"
+      ],
+      "qc": "Both silver lateral crown supports reach the actual blindfold endpoints; visible clips and a sagging silk band; original face/lavender lips/colours retained visually.",
+      "bytes": 1749387,
+      "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773",
+      "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
+      "width": 1668,
+      "height": 943,
+      "status": "pending_user_review"
+    }
+  },
+  "corrected_views_completed": 1,
+  "required_review_views": 4,
+  "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe"
 }
