@@ -121,7 +121,8 @@
       "blob_sha": "ff88f71eb8bd680cb09e00d23eb439694d5f6c56",
       "width": 1024,
       "height": 1536,
-      "status": "derived_from_user_approved_design"
+      "status": "derived_from_user_approved_design",
+      "commit": "11db70283638aa5a02c0e3c25b44606e621dbe71"
     }
   },
   "required_review_views": 4,
@@ -137,7 +138,7 @@
     "quote": "行吧就这样.把剩下的做完",
     "scope": "Front portrait and its headgear/draping design; remaining views and openings authorized."
   },
-  "global_character_board_status": "58-character board remains unchanged until approval; do not use V2 clamp design for scenes.",
+  "global_character_board_status": "59 references, approved Linglong registered; viewed updated board.",
   "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
   "next_action": "Complete three matching auxiliary views and all 33 source opening images.",
@@ -151,7 +152,7 @@
       "reason": "Silk support pieces did not continuously join the crown; still floating"
     }
   ],
-  "review_views_completed": 0,
+  "review_views_completed": 4,
   "baseline_user_feedback": {
     "revision": 4,
     "construction_accepted": true,
@@ -176,5 +177,14 @@
       "status": "pending_user_review",
       "commit": "e41a114b65d34cc3287bd54552fbf20d183d3a76"
     }
+  },
+  "output": {
+    "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "bytes": 1900809,
+    "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
+    "sha256": "66563a46850daf399bd03000762a830f8f7622c3cf320f3c4bd9368f0918869d"
   }
 }

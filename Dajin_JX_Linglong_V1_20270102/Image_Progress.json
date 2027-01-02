@@ -1,9 +1,9 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "pending_user_character_review",
+  "status": "in_progress",
   "required_png_count": 34,
   "uploaded_png_count": 1,
-  "approved_character_count": 0,
+  "approved_character_count": 1,
   "opening_frames_completed": 0,
   "remaining_keys": [
     "djr2_jx_hall_cu.png",
@@ -54,14 +54,30 @@
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
   "character_revision": 5,
   "auxiliary_review_png_count": 3,
-  "review_views_completed": 1,
-  "user_character_approval_pending": true,
-  "review_assets": {},
-  "rejected_auxiliary_views": [
-    "linglong_profile.png",
-    "linglong_side_walk.png",
-    "linglong_full.png"
-  ],
+  "review_views_completed": 4,
+  "user_character_approval_pending": false,
+  "review_assets": {
+    "front": {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+      "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
+      "status": "user_approved"
+    },
+    "profile": {
+      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
+      "blob_sha": "0d8f453250b6e2f60064ca7c3a07361fdf6fec26",
+      "status": "approved_design_applied"
+    },
+    "side_walk": {
+      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
+      "blob_sha": "2bde3b4c15b12d126faf970a6fe2d5557d87ba53",
+      "status": "approved_design_applied"
+    },
+    "full": {
+      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
+      "blob_sha": "ff88f71eb8bd680cb09e00d23eb439694d5f6c56",
+      "status": "approved_design_applied"
+    }
+  },
   "next_action": "Await user review of the V5 slender/longer branch trial. Keep V4 as the accepted draping baseline. Only after selecting the front design, update the other three angles before opening images.",
-  "review_phase": "single_front_slender_branch_trial"
+  "review_phase": "approved_final_production"
 }
