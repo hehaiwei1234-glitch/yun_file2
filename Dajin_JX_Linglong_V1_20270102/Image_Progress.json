@@ -43,39 +43,18 @@
   "files": {
     "djr2_linglong_face.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
-      "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773",
-      "bytes": 1749387,
-      "width": 1668,
-      "height": 943,
+      "blob_sha": "cdfcb27caa9806df2937b22c28cca13eb2f11b86",
+      "sha256": "b32ff71d9b1d5e9673ffb3324afc001e3ac330dd63d4c298e85433b87b10f258",
+      "bytes": 1773353,
+      "width": 1672,
+      "height": 941,
       "status": "pending_user_review"
     }
   },
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "character_revision": 2,
+  "character_revision": 3,
   "auxiliary_review_png_count": 3,
-  "review_views_completed": 4,
+  "review_views_completed": 0,
   "user_character_approval_pending": true,
-  "review_assets": {
-    "front": {
-      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
-      "status": "pending_user_review"
-    },
-    "profile": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
-      "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
-      "status": "pending_user_review"
-    },
-    "side_walk": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
-      "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
-      "status": "pending_user_review"
-    },
-    "full": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
-      "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
-      "status": "pending_user_review"
-    }
-  }
+  "review_assets": {}
 }

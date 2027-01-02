@@ -2,18 +2,19 @@
   "project": "大晋篇加戏「玲珑之梦」",
   "version": "V1",
   "date": "2027-01-02",
+  "revision": 3,
   "status": "pending_user_character_review",
   "character_key": "djr2_linglong_face",
   "file": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+  "requested_edit": "飘带直接搭过头饰两侧，布尾自然垂落；不使用金属挂钩/银夹/夹环/窗帘杆。四张角色参考统一深灰蓝底。",
+  "user_correction": "你不要做得跟个窗帘一样还有挂钩一样的金属挂件，直接让它挂衣服一样挂上去，然后尾部垂下来，按新发原图处理。",
+  "headgear_rule": "One continuous pale-blue silk strip is loosely draped over the existing smooth tapered side tips of the head ornament. The same fabric folds over these tips and both long free ends hang downward naturally. No hooks, clips, rings, clamps, exposed crossbars, ties or new curtain-rail hardware.",
   "reference_source": {
     "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
     "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_4_正面.webp",
     "blob_sha": "198ce356ec101ab20b1d6c3bbc904dc3348c80aa"
   },
-  "requested_edit": "Four reference views on clean dark grey-blue; user additionally authorized extending the rear silver headgear to support both eye-silk ends with visible clips.",
-  "method": "Targeted image-tool editing; original view is the identity/pose/costume source. Revised front and profile are mechanical headgear guides. The full view's obscured lower robe is conservatively completed using original side view 2.",
-  "verification_scope": "Visual comparison with each supplied original; face, purple hair, lavender lips and blue/turquoise clothing retained as closely as the image editing tool permits. Does not claim byte-identical foreground pixels.",
-  "other_references_viewed": [
+  "original_reference_photos": [
     {
       "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
       "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_1_全身.png",
@@ -35,161 +36,45 @@
       "blob_sha": "198ce356ec101ab20b1d6c3bbc904dc3348c80aa"
     }
   ],
-  "output": {
-    "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-    "width": 1668,
-    "height": 943,
-    "format": "PNG",
-    "bytes": 1749387,
-    "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
-    "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773"
+  "user_draping_reference": {
+    "library_file_id": "libfile_64a29b28fa44819195ae5af4d1ef9a24",
+    "file_name": "image(20270102-045717).webp",
+    "source_image_path": "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
   },
-  "required_total_png": 34,
-  "opening_frames_required": 33,
-  "opening_frames_generated": 0,
-  "user_approved": false,
-  "global_character_board_status": "Existing 58-character board remains unchanged until user review; no opening frame uses this pending portrait.",
-  "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
-  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "revision": 2,
-  "user_correction": "其他侧面参考也抠底；加长头后银色头饰，让飘带两端实际挂载在头饰上。",
-  "headgear_rule": "Two longer lateral silver crown arms physically support the two blindfold ends with visible metal clips; cloth follows gravity between anchors.",
+  "supersedes_revision": 2,
+  "previous_revision_user_feedback": "User rejected the curtain-like metal hooks/clips and required the original loose drape with hanging tails.",
+  "method": "Localized image-tool edits from each original reference; latest user attachment guides the silk drape; V3 front is used only as a draping-construction guide in other views.",
+  "verification_scope": "Visual comparison of original identity, source pose, purple hair, lavender lips and blue/turquoise costume; no claim of byte-identical foreground pixels.",
   "views": {
     "front": {
       "key": "front",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/front.png",
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "prompt": "EDIT THIS EXACT PORTRAIT, retaining the same woman, face shape, pale skin, closed LAVENDER LIPS, purple hair, turquoise earrings, blue-and-turquoise robes, forehead teardrop gem, front pose, chest-up framing and dark grey-blue background. Make ONE localized mechanical correction to the SILVER REAR HEAD ORNAMENT and silk-blindfold attachment. The existing pale-blue blindfold curves broadly in front of her eyes, but its outer left and right cloth ENDS are floating unsupported. LENGTHEN THE TWO LOWER LATERAL SILVER RAYS/ARMS OF THE CROWN BEHIND HER HEAD outward and slightly forward, until the LEFT metal arm actually reaches the OUTERMOST LEFT BLUE CLOTH TIP and the RIGHT metal arm actually reaches the OUTERMOST RIGHT BLUE CLOTH TIP. Both crown extensions must be continuous rigid silver metal rooted in the existing rear crown rim. Each actual silk end must visibly be PINCHED THROUGH A SMALL METAL CLIP/EYELET AT THE END OF ITS OWN CROWN ARM; clear physical cloth-to-metal CONTACT with no gap. SILK STOPS AT THESE ATTACHMENT POINTS: no additional free cloth tip beyond the clips and no second ribbon. Keep the existing wide pale-sky-blue silk band over the eyes, its middle gently sagging between the two anchors so it looks supported by the crown. The crown remains the same elegant silver pointed-ray design, only its two lateral support arms are longer; no antlers, wings, machine apparatus or new forehead band. Show both attachment clips clearly against the clean plain dark slate-grey-blue background. Do not alter facial proportions, lips or their lavender colour, hair colour, gems, clothing, skin lighting or expression; no beautification or restyling. No text, diagram labels, watermark, halo glow or new scenery.",
+      "prompt": "Make a precise localized edit to INPUT 1, the FRONT close portrait of Linglong. Preserve this exact source face, facial proportions, nose, jawline, pale skin, LAVENDER lips, expression, purple hair, blue forehead teardrop jewel, turquoise earrings, same silver ray crown, blue robes and dark turquoise patterned trim. Replace the background with clean plain deep slate-grey-blue. Correct the way her ONE pale-sky-blue eye silk is DRAPED, following the ORIGINAL CONSTRUCTION visible in INPUT 2, the user's full-body screenshot. The wide blue silk passes gently in front of both eyes. At each outer side it simply FOLDS OVER the smooth tapered SIDE TIP OF THE EXISTING HEAD ORNAMENT, just as a scarf is loosely laid over a clothes hanger: fabric makes direct contact with the smooth crown tip, then the SAME CONTINUOUS STRIP bends over and its long free end HANGS DOWN naturally by gravity beside and behind her hair toward her shoulders/chest. Show TWO soft trailing blue ends downward, one at each side, not floating up into empty air. Keep a light elegant shallow curved band across the eyes, not a deep draped curtain. Only subtly lengthen the existing tapered lateral crown prongs as needed to reach beneath the cloth folds; each support is mostly concealed by the fabric at the fold. Preserve the original pointed radial crown design, no separate metal construction across the face. The fabric fold over the smooth existing ornament is the ONLY support interface: no metal hooks, rings, clips, eyelets, buckles, clamps, ties, knots, exposed horizontal clothesline rods or curtain-rail hardware anywhere. The free blue fabric ends are allowed and REQUIRED to hang down after passing over the crown tips, exactly as in the user's reference. The two source images determine identity and costume; do not redesign the person. Keep chest-up FRONT view, original face scale and straight-on pose; allow width for the hanging silk ends. No background scene, text, watermark, glow or changed lip colour.",
       "reference_inputs": [
-        "/workspace/scratch/a48672a23b37/linglong/review/djr2_linglong_face.png"
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp",
+        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
       ],
-      "qc": "Both silver lateral crown supports reach the actual blindfold endpoints; visible clips and a sagging silk band; original face/lavender lips/colours retained visually.",
-      "bytes": 1749387,
-      "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773",
-      "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
-      "width": 1668,
-      "height": 943,
-      "status": "pending_user_review",
-      "commit": "78878059459fed69287508dbd733205658b2cd93"
-    },
-    "profile": {
-      "key": "profile",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/profile.png",
-      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
-      "prompt": "Edit INPUT IMAGE 1, the original close-up of Linglong turned down toward the LEFT. Preserve THIS exact original woman's face shape, pale skin, subtle lavender lips, nose and jaw, purple hair, hair strands, blue teardrop forehead jewel, turquoise earrings, blue robe with dark turquoise geometric trim, original down-left three-quarter profile pose and original CGI texture. Carefully remove the entire scene background and the yellow/white watermark at lower right, replacing scenery with a clean uniform solid dark slate-grey-blue background matching input 2. Keep her opaque with the source colours, no violet spirit glow. INPUT IMAGE 2 is ONLY the approved-for-review MECHANICAL HEADGEAR STRUCTURE guide: a radial silver crown rooted behind her head has two longer thin rigid lateral silver arms; the pale sky-blue eye silk ends are securely clipped to the tips of these metal arms. Incorporate that same headgear attachment correction into input 1 as seen in its original down-left camera angle. The outermost ends of the one wide silk blindfold must visibly end inside small silver clips/eyelets at the arm ends, and the arms must be continuously joined to the rear crown. The silk hangs with natural slight sag between its two anchors and covers her eyes. No unsupported floating cloth ends. Do not add another ribbon. Use correct perspective: the far support may naturally be occluded by her head; the near support and actual silk-to-metal contact should be clear. Allow a small clean margin around the original portrait so the nearby extended support and silk tip are not cut off, but do not rotate her face or copy the frontal pose from input 2. The source face/lavender lip colour/hair/wardrobe and down-left pose take precedence over input 2. No stylization, facial redesign, beautification, new makeup, scene, caption, watermark or diagram.",
-      "reference_inputs": [
-        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_3_侧脸特写.webp",
-        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png"
-      ],
-      "qc": "Down-left three-quarter pose retained; lavender lips, purple hair and costume visually match source; both silk tips visibly held by extended silver arms; background and lower-right watermark removed.",
-      "bytes": 2056555,
-      "sha256": "5f75ea4036bdb3f15074b4949b31a5fe9f0d87ff28da8d0706a83053ff93411e",
-      "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
-      "width": 1364,
-      "height": 1153,
-      "status": "pending_user_review",
-      "commit": "59bdf886bedb02c51cab5ec39a8d6cfe55996c63"
-    },
-    "side_walk": {
-      "key": "side_walk",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/side_walk.png",
-      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
-      "prompt": "EDIT INPUT IMAGE 1, the low-resolution original full-length SIDE VIEW of Linglong walking to the RIGHT. Make a clean role reference by removing all rocky scenery, railings, ground and other background, replacing it with the same uniform solid dark slate-grey-blue backdrop as inputs 2 and 3. Preserve her original strictly side-facing pose, head looking RIGHT, graceful extended hand, slight body tilt, figure proportions, long purple hair, silver pointed rear crown, opaque pale skin and lavender lips, pale sky-blue blindfold, blue gown, very long wide light-blue sleeves, dark turquoise geometric patterned sleeve edging, royal-blue patterned long skirt, pale-blue trailing fabric and existing costume colours. Keep the entire figure, crown tips, fingers, skirt hem and train inside the frame with a little space, in a single tall portrait. Restore only the details lost through source low resolution; do not redesign the face or clothes. INPUTS 2 AND 3 ARE ONLY GUIDES FOR THE SAME CORRECTED CROWN SUPPORT CONSTRUCTION, not pose or framing: the radial silver rear crown has two lengthened thin silver lateral arms, continuous from its rim, and each outer end of the single wide blue eye-band is physically fastened inside a tiny silver clip/eyelet at the respective metal-arm tip. Draw these extended supports in true SIDE perspective; the near arm and silk attachment should be visible, the far arm may be occluded. The blindfold gently sags across her eyes between anchors and has NO floating outer tips and NO extra free tail at its attachment clips. Keep it tasteful and light, no bulky metal frame or new ornament design. Do not rotate her toward the camera. Do not import the frontal portrait pose or change the blue/turquoise wardrobe. A single woman only, no text, logo, watermark, ground shadow, environment, halo or spirit transparency.\nSECOND LOCAL EDIT: LOCALIZED EDIT of INPUT IMAGE 1 (the full-length woman looking RIGHT). Keep her side pose, exact face, lavender lips, purple hair, all silver crown rays, arms, hands, blue dress, turquoise geometric sleeve edging, floor-length skirt, original framing and solid dark slate-blue background unchanged. Correct only the blindfold silk construction to match inputs 2 and 3. REMOVE THE TWO LONG LOOSE BLUE STREAMERS currently hanging from the blindfold clips down her back to her waist. Those are extra unwanted cloth tails; erase both completely to the plain background while retaining the purple hair and robe. There must be ONLY ONE pale sky-blue strip in front of the eyes, with each of its two actual ends ending at the small silver clamp on a continuous rigid crown support. No long ribbon trails at the back of the head, neck or shoulder. Keep the band a little in front of the eyes as the crown-mounted gently suspended silk of the other views, not an eye patch wrapped tightly to skin. Preserve the strict right-facing side profile and otherwise all image-1 pixels/details visually. Do not use the frontal or three-quarter pose from inputs 2 and 3, which are headgear-construction guides only. No added objects, text, watermark or environment.",
-      "reference_inputs": [
-        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
-        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
-        "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png",
-        "/workspace/scratch/a48672a23b37/generated_images/exec-e4b5aee8-2c67-44b3-b28e-7e7e7272dd99.png"
-      ],
-      "qc": "Right-facing full-length side pose retained; blue/turquoise costume and lavender lips visually matched; near silver support visibly holds silk; unwanted extra loose eye-band tails removed; plain background without scenery.",
-      "bytes": 1978572,
-      "sha256": "c9da922f2286cfb914f6f8abd617abc3bb738410f32c326d3dccc1b5c042cd2e",
-      "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
-      "width": 883,
-      "height": 1782,
-      "status": "pending_user_review",
-      "commit": "fc0220b6e62cccc89e1365b77819dff473bddc2c"
-    },
-    "full": {
-      "key": "full",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/full.png",
-      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
-      "prompt": "EDIT INPUT IMAGE 1, Linglong's original FULL-BODY screenshot with hands held together at her abdomen. Make this a clean isolated character reference on a uniform solid dark slate-grey-blue background matching inputs 3 and 4. Remove the temple/room, floor, dark foreground silhouette at upper left, and the unrelated large orange-clothed person's arm/body obscuring the lower right. Exactly one woman remains. Preserve the original woman, original face shape and lavender lip colour, purple hair, pale opaque skin, turquoise earrings and teardrop forehead jewel, silver ray crown, blue/turquoise outfit and colours, original hands-together pose and same gentle almost frontal three-quarter body angle. Keep the original front costume construction: pale-blue crossover collar with dark turquoise geometric edging, dark belt/sash at waist, lighter blue overlapping front draped robe/apron panels, darker blue long skirt and long wide blue sleeves with turquoise patterned borders. Do not replace this with a new fashion design or the walking pose. Only where the orange foreground person blocks the dress, conservatively complete the missing lower-right skirt and robe fabric using INPUT 2, the other view of this same outfit, for the blue fabrics, patterns and hem. Keep all of her full crown, both hands, sleeves and long gown hem within the frame, with clean small margins. Remove the screenshot's camera roll so the reference stands upright, preserving her original torso angle and pose. Restore low-resolution details gently in the source CGI style without changing the face. INPUTS 3 AND 4 ARE ONLY HEADGEAR-STRUCTURE GUIDES: lengthen the same crown's two lateral silver arms outward from their rear-crown rim roots; the two ACTUAL ENDS of the single pale-sky-blue eye silk must be securely held in small silver clips/eyelets at those metal arm tips. The band gently sags across her eyes between these two anchors. Show continuous silver arm-to-crown connections and cloth-to-clip contact; no floating ends and no long free blindfold tails behind her back. Keep the ray crown delicate and identical in style to the originals, not a different tiara. Do not copy the pose/framing of inputs 2, 3 or 4. No other people, orange objects, scenery, ground shadows, labels, logos, watermark, glow, transparent spirit effect, makeup change, restyling or face beautification.",
-      "reference_inputs": [
-        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
-        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
-        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
-        "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png"
-      ],
-      "qc": "Original hands-together full-body pose, layered robe/apron and blue/turquoise costume preserved visually; obstructing orange foreground person and scenery removed, occluded lower skirt conservatively completed; both silver supports clip the eye-band tips; upright full-length clean backdrop.",
-      "bytes": 1777177,
-      "sha256": "c78dee3d86ad16f6846b923deaba7272133e481b2cdd48dc075d177dc3fb2ce6",
-      "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
-      "width": 1024,
-      "height": 1536,
-      "status": "pending_user_review",
-      "commit": "8b32d36645f95b3019bbec4987e19a6979e5eaf7"
+      "qc": "Pale-blue band folds directly over the original tapered side ornament tips; two continuous fabric ends hang down behind shoulders; no visible clips, rings, hooks or exposed horizontal rods. Original face, purple hair, lavender lips and blue/turquoise clothes visually retained.",
+      "bytes": 1773353,
+      "sha256": "b32ff71d9b1d5e9673ffb3324afc001e3ac330dd63d4c298e85433b87b10f258",
+      "blob_sha": "cdfcb27caa9806df2937b22c28cca13eb2f11b86",
+      "width": 1672,
+      "height": 941,
+      "status": "pending_user_review"
     }
   },
-  "corrected_views_completed": 4,
   "required_review_views": 4,
-  "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe",
-  "actual_reference_inputs_by_view": {
-    "front": [
-      "/workspace/scratch/a48672a23b37/linglong/review/djr2_linglong_face.png"
-    ],
-    "profile": [
-      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_3_侧脸特写.webp",
-      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png"
-    ],
-    "side_walk": [
-      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
-      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
-      "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png",
-      "/workspace/scratch/a48672a23b37/generated_images/exec-e4b5aee8-2c67-44b3-b28e-7e7e7272dd99.png"
-    ],
-    "full": [
-      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
-      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
-      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
-      "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png"
-    ]
-  },
-  "auxiliary_review_png_count": 3,
+  "corrected_views_completed": 1,
+  "required_total_png": 34,
   "formal_role_png_count": 1,
-  "review_views_completed": 4,
-  "output_file_verification": {
-    "method": "Remote current directory file SHA and byte size compared to locally computed Git blob SHA and bytes.",
-    "files": [
-      {
-        "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-        "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
-        "bytes": 1749387
-      },
-      {
-        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
-        "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
-        "bytes": 1777177
-      },
-      {
-        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
-        "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
-        "bytes": 2056555
-      },
-      {
-        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
-        "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
-        "bytes": 1978572
-      }
-    ],
-    "matched": true
-  },
-  "identity_verification_scope": "Visual comparison with each supplied original; face, purple hair, lavender lips and blue/turquoise clothing retained as closely as the image editing tool permits. Does not claim byte-identical foreground pixels.",
-  "additional_source_cleanup": {
-    "profile": "Remove original lower-right watermark.",
-    "full": "Remove unrelated orange foreground person; conservatively complete only occluded lower robe from source view 2; remove screenshot roll.",
-    "side_walk": "Remove scenery and extra loose blindfold tails; keep side-facing pose."
-  },
+  "auxiliary_review_png_count": 3,
+  "opening_frames_required": 33,
+  "opening_frames_generated": 0,
+  "user_approved": false,
   "review_decision": null,
-  "next_action": "Await user review of all four revised views; do not start 33 opening frames before approval."
+  "global_character_board_status": "58-character board remains unchanged until approval; do not use V2 clamp design for scenes.",
+  "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
+  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
+  "next_action": "Finish the four role views with the corrected draping, then await user review before generating 33 openings."
 }
