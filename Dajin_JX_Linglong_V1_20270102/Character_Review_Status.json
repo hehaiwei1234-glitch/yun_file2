@@ -158,10 +158,30 @@
       "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
       "width": 1364,
       "height": 1153,
+      "status": "pending_user_review",
+      "commit": "59bdf886bedb02c51cab5ec39a8d6cfe55996c63"
+    },
+    "side_walk": {
+      "key": "side_walk",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/side_walk.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
+      "prompt": "EDIT INPUT IMAGE 1, the low-resolution original full-length SIDE VIEW of Linglong walking to the RIGHT. Make a clean role reference by removing all rocky scenery, railings, ground and other background, replacing it with the same uniform solid dark slate-grey-blue backdrop as inputs 2 and 3. Preserve her original strictly side-facing pose, head looking RIGHT, graceful extended hand, slight body tilt, figure proportions, long purple hair, silver pointed rear crown, opaque pale skin and lavender lips, pale sky-blue blindfold, blue gown, very long wide light-blue sleeves, dark turquoise geometric patterned sleeve edging, royal-blue patterned long skirt, pale-blue trailing fabric and existing costume colours. Keep the entire figure, crown tips, fingers, skirt hem and train inside the frame with a little space, in a single tall portrait. Restore only the details lost through source low resolution; do not redesign the face or clothes. INPUTS 2 AND 3 ARE ONLY GUIDES FOR THE SAME CORRECTED CROWN SUPPORT CONSTRUCTION, not pose or framing: the radial silver rear crown has two lengthened thin silver lateral arms, continuous from its rim, and each outer end of the single wide blue eye-band is physically fastened inside a tiny silver clip/eyelet at the respective metal-arm tip. Draw these extended supports in true SIDE perspective; the near arm and silk attachment should be visible, the far arm may be occluded. The blindfold gently sags across her eyes between anchors and has NO floating outer tips and NO extra free tail at its attachment clips. Keep it tasteful and light, no bulky metal frame or new ornament design. Do not rotate her toward the camera. Do not import the frontal portrait pose or change the blue/turquoise wardrobe. A single woman only, no text, logo, watermark, ground shadow, environment, halo or spirit transparency.\nSECOND LOCAL EDIT: LOCALIZED EDIT of INPUT IMAGE 1 (the full-length woman looking RIGHT). Keep her side pose, exact face, lavender lips, purple hair, all silver crown rays, arms, hands, blue dress, turquoise geometric sleeve edging, floor-length skirt, original framing and solid dark slate-blue background unchanged. Correct only the blindfold silk construction to match inputs 2 and 3. REMOVE THE TWO LONG LOOSE BLUE STREAMERS currently hanging from the blindfold clips down her back to her waist. Those are extra unwanted cloth tails; erase both completely to the plain background while retaining the purple hair and robe. There must be ONLY ONE pale sky-blue strip in front of the eyes, with each of its two actual ends ending at the small silver clamp on a continuous rigid crown support. No long ribbon trails at the back of the head, neck or shoulder. Keep the band a little in front of the eyes as the crown-mounted gently suspended silk of the other views, not an eye patch wrapped tightly to skin. Preserve the strict right-facing side profile and otherwise all image-1 pixels/details visually. Do not use the frontal or three-quarter pose from inputs 2 and 3, which are headgear-construction guides only. No added objects, text, watermark or environment.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-e4b5aee8-2c67-44b3-b28e-7e7e7272dd99.png"
+      ],
+      "qc": "Right-facing full-length side pose retained; blue/turquoise costume and lavender lips visually matched; near silver support visibly holds silk; unwanted extra loose eye-band tails removed; plain background without scenery.",
+      "bytes": 1978572,
+      "sha256": "c9da922f2286cfb914f6f8abd617abc3bb738410f32c326d3dccc1b5c042cd2e",
+      "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
+      "width": 883,
+      "height": 1782,
       "status": "pending_user_review"
     }
   },
-  "corrected_views_completed": 2,
+  "corrected_views_completed": 3,
   "required_review_views": 4,
   "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe"
 }
