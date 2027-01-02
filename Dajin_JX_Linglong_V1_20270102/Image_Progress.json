@@ -1,14 +1,12 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "in_progress",
+  "status": "completed",
   "required_png_count": 34,
-  "uploaded_png_count": 33,
-  "valid_formal_png_count": 33,
+  "uploaded_png_count": 34,
+  "valid_formal_png_count": 34,
   "approved_character_count": 1,
-  "opening_frames_completed": 32,
-  "remaining_keys": [
-    "djr2_jx_dawn_ranges.png"
-  ],
+  "opening_frames_completed": 33,
+  "remaining_keys": [],
   "files": {
     "djr2_linglong_face.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
@@ -338,6 +336,16 @@
       "blob_sha": "2dc3617f116b3afc6cb183ae23be6fc32896fdb0",
       "status": "completed_assistant_visual_check",
       "scene": "cave"
+    },
+    "djr2_jx_dawn_ranges.png": {
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_dawn_ranges.png",
+      "bytes": 2191109,
+      "width": 1672,
+      "height": 941,
+      "sha256": "53d780e321d7be204dc562eb02ecbc63f933804c34c2218c2f6245f0c58b670c",
+      "blob_sha": "461ae786eb76387a847bdffc223029561adc28a4",
+      "status": "completed_assistant_visual_check",
+      "scene": "dawn"
     }
   },
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
