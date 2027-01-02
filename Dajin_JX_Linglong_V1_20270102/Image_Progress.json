@@ -2,12 +2,11 @@
   "project": "Dajin_JX_Linglong_V1_20270102",
   "status": "in_progress",
   "required_png_count": 34,
-  "uploaded_png_count": 12,
-  "valid_formal_png_count": 12,
+  "uploaded_png_count": 13,
+  "valid_formal_png_count": 13,
   "approved_character_count": 1,
-  "opening_frames_completed": 11,
+  "opening_frames_completed": 12,
   "remaining_keys": [
-    "djr2_jx_cave_gather.png",
     "djr2_jx_cave_ll_side.png",
     "djr2_jx_cave_touch.png",
     "djr2_jx_cave_hi.png",
@@ -147,6 +146,16 @@
       "height": 941,
       "sha256": "a56a1e3134f4cfa1732d8bf695902a045a4b9dbb864b3709cc3cfed155112ef5",
       "blob_sha": "215c50b1c02b84004f57443c478e58825274ec20",
+      "status": "completed_assistant_visual_check",
+      "scene": "cave"
+    },
+    "djr2_jx_cave_gather.png": {
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_gather.png",
+      "bytes": 2167835,
+      "width": 1672,
+      "height": 941,
+      "sha256": "273862a38b6135d5175a8821ebd215b88c83fadedfab2447dd7c931b488187db",
+      "blob_sha": "2cc48993ce9afe588fa3d9aa830fae6e4283112b",
       "status": "completed_assistant_visual_check",
       "scene": "cave"
     }
