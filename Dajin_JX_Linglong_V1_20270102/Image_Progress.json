@@ -1,11 +1,12 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "in_progress",
+  "status": "paused_for_environment_review",
   "required_png_count": 34,
   "uploaded_png_count": 2,
   "approved_character_count": 1,
-  "opening_frames_completed": 1,
+  "opening_frames_completed": 0,
   "remaining_keys": [
+    "djr2_jx_lj_aerial.png",
     "djr2_jx_lj_back.png",
     "djr2_jx_lj_side_walk.png",
     "djr2_jx_lj_hand.png",
@@ -56,7 +57,7 @@
       "blob_sha": "4d796ba70ef4fa70143a29c044b6518a4cb87c9c",
       "width": 1672,
       "height": 941,
-      "status": "completed",
+      "status": "rejected_style_not_for_use",
       "scene": "spirit"
     }
   },
@@ -87,6 +88,13 @@
       "status": "approved_design_applied"
     }
   },
-  "next_action": "Await user review of the V5 slender/longer branch trial. Keep V4 as the accepted draping baseline. Only after selecting the front design, update the other three angles before opening images.",
-  "review_phase": "approved_final_production"
+  "next_action": "Review the new circular garden-island / round sanctuary environment; then apply confirmed architecture and palette to the Spirit Realm frames. Do not resume the old tiered-palace scene plans.",
+  "review_phase": "approved_final_production",
+  "valid_formal_png_count": 1,
+  "environment_review": {
+    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_sanctuary_v1.png",
+    "status": "pending_user_review",
+    "concept": "circular_garden_island_single_round_sanctuary",
+    "sha256": "ac6255c63d8de3819ddf647a3649dfe3fc1e235d08ebe1fa5f4d393d21beeb8d"
+  }
 }
