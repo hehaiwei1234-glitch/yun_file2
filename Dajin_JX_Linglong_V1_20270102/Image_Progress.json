@@ -1,11 +1,12 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "single_scene_integration_after_environment_review",
+  "status": "free_environment_redesign",
   "required_png_count": 34,
   "uploaded_png_count": 2,
   "approved_character_count": 1,
-  "opening_frames_completed": 1,
+  "opening_frames_completed": 0,
   "remaining_keys": [
+    "djr2_jx_lj_aerial.png",
     "djr2_jx_lj_back.png",
     "djr2_jx_lj_side_walk.png",
     "djr2_jx_lj_hand.png",
@@ -56,7 +57,7 @@
       "height": 941,
       "sha256": "67a6edf9cdf3a18c9e410313181a08ce224163fd7ebb1c5f9a22a9931080929f",
       "blob_sha": "559a72b516ee7153aceb144427c208e8ce62ec4e",
-      "status": "completed_assistant_visual_check_user_feedback_pending",
+      "status": "rejected_environment_design_reset_not_for_use",
       "scene": "spirit"
     }
   },
@@ -87,17 +88,18 @@
       "status": "approved_design_applied"
     }
   },
-  "next_action": "Current complete distant aerial adds the script palace and lone Linglong to the accepted sacred-tree meadow. Remaining 32 frames have not resumed during the scene-design discussion.",
+  "next_action": "Continue from the freely redesigned tree/pool/colonnade sanctuary; earlier circular-plain/small-house scene plans are retired. This is environment concept work, not 33 completed opening shots.",
   "review_phase": "approved_final_production",
-  "valid_formal_png_count": 2,
+  "valid_formal_png_count": 1,
   "environment_review": {
-    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_palace_character_scale_v1.png",
-    "status": "palace_and_character_added_user_feedback_pending",
-    "sha256": "67a6edf9cdf3a18c9e410313181a08ce224163fd7ebb1c5f9a22a9931080929f"
+    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_moonroot_palace_free_design_v1.png",
+    "status": "free_design_user_feedback_pending",
+    "sha256": "dcbd59d528755b00af2e0754ea9900391aea72b558471626ac5538dd54a38700"
   },
-  "approved_environment_base": {
+  "previous_approved_environment_base": {
     "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_meadow_base.png",
     "status": "user_approved_empty_meadow_view",
     "sha256": "d10df7e7cb455f97f770f365a27764afb8d8a0483b5295edd4cad5510136d61d"
-  }
+  },
+  "environment_constraints": "User reset previous environmental restrictions; only sacred tree, vegetation, celestial bodies and script functions remain."
 }
