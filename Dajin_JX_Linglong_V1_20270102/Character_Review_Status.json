@@ -80,11 +80,30 @@
       "blob_sha": "231eacbfdd7ffb0a7fd8b3a78103e0a00728231e",
       "width": 1364,
       "height": 1153,
+      "status": "pending_user_review",
+      "commit": "8e5912c7dff68d8030b3a9eed5a7cd1a907114f1"
+    },
+    "side_walk": {
+      "key": "side_walk",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/side_walk.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
+      "prompt": "Edit INPUT 1, Linglong's ORIGINAL full-length SIDE walking reference facing RIGHT. Preserve this exact source side pose, right-facing head angle, extended hand, figure proportions, purple hair arrangement, pale skin and lavender lip colour, silver ray crown, blue/turquoise costume colours, light-blue very long wide sleeve and dark turquoise geometric trim, long royal-blue patterned skirt and train. Remove the rocky background, railings, floor and all scene elements; use clean solid deep slate-grey-blue background, one opaque woman. Keep the entire crown, hand, full skirt and hem in the frame in a tall single-character reference, with small clean margins. Restore the source's low-resolution details conservatively; do not redesign the woman or outfit. Correct the EYE-SILK DRAPING to follow the user's original construction in INPUT 2 and the front study in INPUT 3: one continuous pale-blue silk strip passes across the eyes, gently lies over the smooth tapered lateral tips of the existing blue/silver head ornament, folds directly OVER those smooth tips, and its two free ends then hang down naturally behind the shoulders/back. The silk tail is the SAME CONTINUOUS CLOTH as the eye strip, not an added separate ribbon. Match the source's two light-blue trailing ends behind her but let them descend in relaxed folds under gravity with only a small natural curve, no stiff floating tails. The near cloth fold should visibly rest on the existing ornament tip in true right-facing SIDE perspective; far fold may be hidden. Do not add metal fittings: no hook, ring, eyelet, clip, clamp, buckle, tie, knot, exposed horizontal rod or curtain rail. Use only the source's original pointed crown, subtly extend its existing lateral tips if needed, mostly covered by the cloth fold. Do not turn her toward camera or import the frontal pose from input 3. No other person, no glow, no spirit transparency, no ground shadow, text, watermark or environment.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png"
+      ],
+      "qc": "Full-length right-facing side pose and blue/turquoise costume retained visually; single eye silk draped at the side ornament and two long cloth ends hang down the back naturally, without metal clamps/hooks/rods. Background removed.",
+      "bytes": 1865029,
+      "sha256": "189436e1ec52584355650656796c030bc95de8ab6a379afe34af74fd859472ed",
+      "blob_sha": "560c33a66b1cdfc334b4a5b2ab59a5320d4aad5c",
+      "width": 882,
+      "height": 1784,
       "status": "pending_user_review"
     }
   },
   "required_review_views": 4,
-  "corrected_views_completed": 2,
+  "corrected_views_completed": 3,
   "required_total_png": 34,
   "formal_role_png_count": 1,
   "auxiliary_review_png_count": 3,
