@@ -1,30 +1,37 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
   "date": "2027-01-02",
-  "status": "pending_user_environment_review",
+  "status": "pending_user_distance_scale_review",
   "user_approved": false,
   "image": {
-    "path": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_sanctuary_v1.png",
-    "bytes": 2985781,
+    "path": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_distant_island_scale_v1.png",
+    "bytes": 2035076,
     "width": 1672,
     "height": 941,
-    "sha256": "ac6255c63d8de3819ddf647a3649dfe3fc1e235d08ebe1fa5f4d393d21beeb8d",
-    "blob_sha": "3f345d369e525ef3e3ea4880e41ae33b4f122c32"
+    "sha256": "d6d91961e97b6e98ab7a77d47c7b565c5257e1310649d917b934002ed204aa1e",
+    "blob_sha": "3f471281a17e633c15266932b08b418e6570ae5a"
   },
-  "prompt": "RADICALLY REDESIGN THE ARCHITECTURE in image 1 according to this new user-approved direction, retaining its spectacular cosmos and lush botanical mood. One cinematic 16:9 aerial-oblique environment concept, coherent realistic CGI.\nNEW GROUND PLAN: ONE single enormous perfectly CIRCULAR piece of land floats alone above the cloud ocean. Show its complete circular perimeter clearly, seen as an elegant ellipse in perspective. It is a thick ancient stone-and-natural-rock disk supporting soil, plants and paths, with vines hanging off its rounded edge. All gardens and architecture occupy this ONE continuous circular ground surface. Replace the previous separate islands, connecting bridges and tiered city entirely.\nCENTRAL ARCHITECTURE: At the exact centre stands ONE solitary monumental ROUND SANCTUARY, low and broad, inspired by the ancient Engineer ceremonial architecture and curved monumental forms of PROMETHEUS. Give it one powerful readable silhouette: a great circular stone drum, a shallow smooth curved roof with a central oculus, enormous curving wall sections, restrained sweeping ribs and an imposing tall recessed entrance. Primitive, ancient, mysterious, sacred and vastly old. One building, no stacked pagodas, no tiered skyline, no tall spires or old upright broken ring. Its clean circular geometry is the distinctive feature. It should be a convincing building standing on the garden island, not a spaceship. Use handsome MATTE PEARL-GREY AND SOFT IVORY STONE, subtle natural grain and darker graphite recesses, silver moonlit edges, elegant broad surfaces and deep shadows. No green-grey washed masonry, cyan lacquer, busy tiny decorative roofs, industrial machinery or metallic spacecraft hull. The circular ground is much wider than the single central sanctuary, leaving a broad luxuriant garden all around it.\nSURROUNDING GARDENS: A dense abundance of extraordinary flowers and unusual plants surrounds the central sanctuary on every side across the circular land: luxuriant deep jade/emerald foliage, sculptural silver-leaf ferns, curled alien-looking fronds, moon orchids, giant delicate pale-lavender and porcelain-white flowers, twisted small flowering trees, trailing vines and moss. Large diverse planted masses with organic shapes, a few quiet curving stone paths leading to the central entrance and around the garden. Rich, established, mysterious botanical life; the whole circle is a celestial garden rather than bare paving. Preserve the contrast of lush living plants against the simple heavy round sanctuary.\nCELESTIAL SURROUNDINGS: KEEP THE SKY AND RELATIVE CELESTIAL SIZES FROM IMAGE 1, NOT the later enlarged secondary-planet version. The silver-white full moon at the upper right remains COLOSSAL and exceptionally BRIGHT, about 60 percent of frame height, glowing over the island with readable craters. The reddish small moon at upper left and blue-green small planet near upper middle stay SMALL, each only about 9-11 percent of image height as in image 1. A dense sky of countless fine stars surrounds the island, with a faint star-rich band. A very distant small subdued golden sun may glimmer low at the far-left cloud horizon, providing a subtle warm counterpoint while the scene stays a deep cold NIGHT. The great moon, smaller worlds, stars and distant sun together suggest an ancient realm surrounded by the heavens. Keep open star-filled space around the circular island.\nCOLOUR: Keep the SKYRIM-like cool night atmosphere the user requested: deep navy, slate-blue clouds, silvery lunar light and dark natural greens, with restrained tiny amber entrance light. The new sanctuary itself has tasteful pale ivory/pearl-grey stone, not the disliked greenish wall colour of image 1. Strong readable forms, tactile materials, cinematic depth and quiet religious mystery. Adjust camera and composition freely so the COMPLETE ROUND ISLAND and SINGLE ROUND CENTRAL BUILDING read immediately against the enormous moon.\nExactly one tiny distant Linglong may be on the garden path near the entrance, less than 3 percent of frame height, seen only from the back or side. Image 2 supplies only her purple hair, blue/turquoise costume and silver crown; do not copy the studio background or make a portrait. No text, watermark, HUD, people crowd, extra buildings, pagoda tiers, diagram or collage.",
+  "prompt": "Create the user's intended DISTANT ESTABLISHING VIEW from this image: a whole floating circular tract of green land seen far away, with ONE SMALL BUILDING in its middle. This image now has appropriately fine distant grassland texture; PRESERVE THAT SMALL TEXTURE SCALE, do not bring back close-up garden plants.\nCAMERA AND SCALE: pull the camera farther back so the ENTIRE circular floating landmass occupies only about 55-60 percent of the frame WIDTH, with ample cloud-filled air visible around every side and beneath it. It is a distant one-kilometre-wide flat prairie, not a foreground platform. Its circular top appears elliptical in the elevated oblique view. Keep one consistent viewpoint and perspective over the land, rock underside and building.\nONE BUILDING AS A DISTANT SCALE ANCHOR: place ONE simple low ROUND STONE SANCTUARY at the centre, broadly inspired by ancient Prometheus-like curved monumental forms. Its total footprint is only about ONE TENTH of the island diameter, about 100 metres across on the kilometre-wide land. It has pale ivory-grey curved stone walls and a shallow rounded roof, with one tiny darker entrance. Show it as a small believable distant building mass, roughly 6 percent of the full frame width and only a few percent of frame height. The user will design its architectural details later. Do not enlarge it into a palace filling the island, and do not add other buildings, towers, plazas or architecture.\nTHE GROUND: the remaining broad expanse is green natural grassland. Grass blades and individual flowers are BELOW PIXEL SIZE at this viewing distance. Vegetation appears ONLY as fine granular green land cover and faint soft irregular pale lavender/white patches from distant flower GROUPS. No recognizable individual leaf, petal, stem, clump of tall grass, bush or tree anywhere, even at the nearest rim. Maintain the reference's corrected distance-scale surface rather than decorative flower beds. Do not add landscaping borders, formal flower rings, paving, paths, giant blooms or foreground plants. No people or animals. The natural rock-and-soil underside of the island is visible above the clouds, with distant geological texture, no constructed wall.\nKEEP THE EXISTING SKY: colossal brilliant silver full moon at right, small red moon at upper left and small blue-green planet near upper middle, countless fine stars, faint golden sun low at left, cool navy and silver Skyrim-like night palette and deep cloud ocean. These distant celestial objects keep approximately their current apparent angular sizes while the island is framed farther away. Single coherent cinematic 16:9 landscape. The composition must immediately read as A DISTANT FLOATING GREEN LANDSCAPE WITH ONE SMALL CENTRAL BUILDING, and the vegetation should be a surface colour/texture, not something photographed close up. No text, numbers, labels, border or collage.",
   "actual_reference_inputs": [
-    "/workspace/scratch/a48672a23b37/generated_images/exec-65ad79da-4e72-40f1-9434-7fb552377e6b.png",
-    "/workspace/scratch/a48672a23b37/generated_images/exec-d1ee034b-c5bf-4b3f-a0b0-95a70c71f2c8.png"
+    "/workspace/scratch/a48672a23b37/generated_images/exec-c5d6950a-e6ec-42d8-8db8-579bec14f9a8.png"
   ],
-  "user_direction": {
-    "architecture": "普罗米修斯式圆形、古老厚重的单体主殿；一整块圆形地面悬浮云海，中央一座圆形房子，周围大量奇花异草。",
-    "colour": "建筑改珍珠灰/浅象牙石色，延续上古卷轴5冷峻夜色。",
-    "sky": "巨大而明亮的主月、漫天繁星，其他星球采用第一张较小尺寸，四周日月星辰。",
-    "relative_sizes": "用户允许调整参考图大小比例。"
+  "latest_user_direction": "远处镜头拍摄到空中悬浮的一块圆形平地，上面一座建筑，地表绿绿的花草；先统一远近与大小，建筑细节后设计。",
+  "rejected_previous_design": {
+    "path": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_sanctuary_v1.png",
+    "reason": "User rejected inconsistent camera, person, building and vegetation scale."
   },
-  "character_design": "Approved Linglong V5 remains unchanged; no character approval requested again.",
-  "scope": "One revised environment concept only; bulk opening generation remains paused until environment design is agreed. Original source JSON/MD unchanged.",
-  "previous_opening_status": "Previously uploaded traditional tiered-palace aerial is rejected for style and not a valid completed opening frame.",
-  "source_script_sha": "c776712306a3ff6e8f6b06cbc03d26597132e1fa",
-  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274"
+  "rejected_meadow_trial": {
+    "local_path": "/workspace/scratch/a48672a23b37/generated_images/exec-467d0236-7f94-4d9d-88d8-c33104d2414c.png",
+    "reason": "Individual flowers/grass tufts were still drawn at close-up garden scale despite the distant landscape."
+  },
+  "corrected_environment_base": {
+    "local_path": "/workspace/scratch/a48672a23b37/generated_images/exec-c5d6950a-e6ec-42d8-8db8-579bec14f9a8.png",
+    "status": "fine distant grassland texture, architecture absent"
+  },
+  "scale_intent": "Whole far-away circular landmass, one small central round building; low vegetation appears only as fine green land-cover texture and faint flower-group colour patches, never recognizable large individual plants.",
+  "building_status": "Only a simple distant size/position placeholder; detailed architectural design is deferred.",
+  "previous_character_design": "Linglong V5 remains user approved; no new character work in this environment study.",
+  "batch_status": "Opening batch stays paused; 0/33 valid openings, 1/1 approved role portrait; candidates are not formal opening delivery.",
+  "source_script_changed": false,
+  "source_picture_list_changed": false
 }
