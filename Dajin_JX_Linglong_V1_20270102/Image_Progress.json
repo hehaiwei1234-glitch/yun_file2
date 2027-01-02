@@ -1,6 +1,6 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "paused_for_environment_scale_review",
+  "status": "paused_for_environment_review",
   "required_png_count": 34,
   "uploaded_png_count": 2,
   "approved_character_count": 1,
@@ -88,13 +88,18 @@
       "status": "approved_design_applied"
     }
   },
-  "next_action": "First settle the distant camera/terrain/building/vegetation scale. Architecture detail deferred; do not resume old palace/garden scene plans.",
+  "next_action": "Use the accepted empty-meadow camera as base; normal flora remains distant scale, one intentionally gigantic glowing sacred tree at edge. Architecture deferred; do not resume old building/garden or tiered-palace scene plans.",
   "review_phase": "approved_final_production",
   "valid_formal_png_count": 1,
   "environment_review": {
-    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_distant_island_scale_v1.png",
-    "status": "pending_user_distance_scale_review",
-    "concept": "distant_floating_green_plain_with_one_small_building",
-    "sha256": "d6d91961e97b6e98ab7a77d47c7b565c5257e1310649d917b934002ed204aa1e"
+    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_sacred_tree_meadow_v1.png",
+    "status": "pending_user_review",
+    "concept": "circular_prairie_small_flora_one_luminous_divine_tree_on_edge",
+    "sha256": "4130ad81a5d11e104ff17c3ea787a7e68e000c8ef644e2ae93dfab37e12de9c2"
+  },
+  "approved_environment_base": {
+    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_meadow_base.png",
+    "status": "user_approved_empty_meadow_view",
+    "sha256": "d10df7e7cb455f97f770f365a27764afb8d8a0483b5295edd4cad5510136d61d"
   }
 }
