@@ -1,0 +1,24 @@
+{
+  "status": "published_verified",
+  "repository": "hehaiwei1234-glitch/yun_file2",
+  "tag": "dajin-jx-linglong-v1-20270102",
+  "release_url": "https://github.com/hehaiwei1234-glitch/yun_file2/releases/tag/dajin-jx-linglong-v1-20270102",
+  "release_id": 507447793,
+  "asset": {
+    "id": 988796020,
+    "name": "Dajin_JX_Linglong_V1_20270102_H3_import.zip",
+    "bytes": 78315400,
+    "sha256": "89c8a11bba7c8c2389bfd0fc40b0b1f95ea5d566c054228c178e470f345c0f68",
+    "url": "https://github.com/hehaiwei1234-glitch/yun_file2/releases/download/dajin-jx-linglong-v1-20270102/Dajin_JX_Linglong_V1_20270102_H3_import.zip"
+  },
+  "checksum_url": "https://github.com/hehaiwei1234-glitch/yun_file2/releases/download/dajin-jx-linglong-v1-20270102/SHA256SUMS.txt",
+  "png_count": 34,
+  "approved_image_commit": "36e88f255d5c681dc494863227095e3a7c265d09",
+  "workflow_commit": "63013f116efe30b43b246785d6497ea45f6b35ab",
+  "workflow_run_id": 53279026939,
+  "server_target_directory": "/root/rivermind-fs",
+  "download_connections": 16,
+  "extract": false,
+  "server_download_executed": false,
+  "download_command": "mkdir -p /root/rivermind-fs && aria2c -c -x16 -s16 -k1M --file-allocation=none --auto-file-renaming=false -d /root/rivermind-fs -o Dajin_JX_Linglong_V1_20270102_H3_import.zip \"https://github.com/hehaiwei1234-glitch/yun_file2/releases/download/dajin-jx-linglong-v1-20270102/Dajin_JX_Linglong_V1_20270102_H3_import.zip\""
+}
