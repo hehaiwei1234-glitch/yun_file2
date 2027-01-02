@@ -1,12 +1,12 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
-  "status": "free_environment_redesign",
+  "status": "in_progress",
   "required_png_count": 34,
   "uploaded_png_count": 2,
+  "valid_formal_png_count": 2,
   "approved_character_count": 1,
-  "opening_frames_completed": 0,
+  "opening_frames_completed": 1,
   "remaining_keys": [
-    "djr2_jx_lj_aerial.png",
     "djr2_jx_lj_back.png",
     "djr2_jx_lj_side_walk.png",
     "djr2_jx_lj_hand.png",
@@ -48,58 +48,34 @@
       "bytes": 1900809,
       "width": 1672,
       "height": 941,
-      "status": "pending_user_review"
+      "status": "user_approved"
     },
     "djr2_jx_lj_aerial.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_aerial.png",
-      "bytes": 2496342,
-      "width": 1670,
+      "bytes": 2739058,
+      "width": 1672,
       "height": 941,
-      "sha256": "67a6edf9cdf3a18c9e410313181a08ce224163fd7ebb1c5f9a22a9931080929f",
-      "blob_sha": "559a72b516ee7153aceb144427c208e8ce62ec4e",
-      "status": "rejected_environment_design_reset_not_for_use",
+      "sha256": "8351a1c5f31942fc4b8a1f1128fbb8a5749443eb8353bde05bc3fde0855f4859",
+      "blob_sha": "018309079630854196c5bde3e7d833010ebd4d88",
+      "status": "completed_assistant_visual_check",
       "scene": "spirit"
     }
   },
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "character_revision": 5,
+  "source_script_sha": "c776712306a3ff6e8f6b06cbc03d26597132e1fa",
+  "approved_environment": {
+    "path": "Dajin_JX_Linglong_V1_20270102/Approved_Environment/linglong_moonroot_style.png",
+    "source_review_path": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_moonroot_palace_free_design_v1.png",
+    "sha256": "dcbd59d528755b00af2e0754ea9900391aea72b558471626ac5538dd54a38700",
+    "blob_sha": "5e665aafa92fa6bb623e30efde98035d4eb58ffc",
+    "user_approved": true
+  },
+  "colour_policy": {
+    "spirit": "All 10 use the approved moonroot palace image as environment/colour input.",
+    "cave": "All 21 use indoor-pure.png; no Spirit Realm image.",
+    "dawn": "Both 2 use outdoor-pure.png; no Spirit Realm image."
+  },
   "auxiliary_review_png_count": 3,
   "review_views_completed": 4,
-  "user_character_approval_pending": false,
-  "review_assets": {
-    "front": {
-      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
-      "status": "user_approved"
-    },
-    "profile": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
-      "blob_sha": "0d8f453250b6e2f60064ca7c3a07361fdf6fec26",
-      "status": "approved_design_applied"
-    },
-    "side_walk": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
-      "blob_sha": "2bde3b4c15b12d126faf970a6fe2d5557d87ba53",
-      "status": "approved_design_applied"
-    },
-    "full": {
-      "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
-      "blob_sha": "ff88f71eb8bd680cb09e00d23eb439694d5f6c56",
-      "status": "approved_design_applied"
-    }
-  },
-  "next_action": "Continue from the freely redesigned tree/pool/colonnade sanctuary; earlier circular-plain/small-house scene plans are retired. This is environment concept work, not 33 completed opening shots.",
-  "review_phase": "approved_final_production",
-  "valid_formal_png_count": 1,
-  "environment_review": {
-    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_moonroot_palace_free_design_v1.png",
-    "status": "free_design_user_feedback_pending",
-    "sha256": "dcbd59d528755b00af2e0754ea9900391aea72b558471626ac5538dd54a38700"
-  },
-  "previous_approved_environment_base": {
-    "image": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_circular_meadow_base.png",
-    "status": "user_approved_empty_meadow_view",
-    "sha256": "d10df7e7cb455f97f770f365a27764afb8d8a0483b5295edd4cad5510136d61d"
-  },
-  "environment_constraints": "User reset previous environmental restrictions; only sacred tree, vegetation, celestial bodies and script functions remain."
+  "user_character_approval_pending": false
 }
