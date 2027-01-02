@@ -2,12 +2,11 @@
   "project": "Dajin_JX_Linglong_V1_20270102",
   "status": "in_progress",
   "required_png_count": 34,
-  "uploaded_png_count": 7,
-  "valid_formal_png_count": 7,
+  "uploaded_png_count": 8,
+  "valid_formal_png_count": 8,
   "approved_character_count": 1,
-  "opening_frames_completed": 6,
+  "opening_frames_completed": 7,
   "remaining_keys": [
-    "djr2_jx_pool_han.png",
     "djr2_jx_hall_cu.png",
     "djr2_jx_hall_soul.png",
     "djr2_jx_sea_dive.png",
@@ -102,6 +101,16 @@
       "height": 941,
       "sha256": "18e96a67025cc875c3132ff8e9ff35fb35ee5ccb092f08dd4ca6e3d74e2f921b",
       "blob_sha": "4bed3aeef7780f52901d2286303b732bc68b2b87",
+      "status": "completed_assistant_visual_check",
+      "scene": "spirit"
+    },
+    "djr2_jx_pool_han.png": {
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_pool_han.png",
+      "bytes": 2035233,
+      "width": 1672,
+      "height": 941,
+      "sha256": "b987da3423fcfcb209eef00a7ac2cf3cfcbb83162a1230450847c064b010ab19",
+      "blob_sha": "3f106ba00294037f0ce8406f883904bd26a919f0",
       "status": "completed_assistant_visual_check",
       "scene": "spirit"
     }
