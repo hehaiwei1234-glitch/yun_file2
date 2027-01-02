@@ -43,31 +43,25 @@
   "files": {
     "djr2_linglong_face.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
-      "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380",
-      "bytes": 1935901,
+      "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
+      "sha256": "66563a46850daf399bd03000762a830f8f7622c3cf320f3c4bd9368f0918869d",
+      "bytes": 1900809,
       "width": 1672,
       "height": 941,
       "status": "pending_user_review"
     }
   },
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "character_revision": 4,
+  "character_revision": 5,
   "auxiliary_review_png_count": 3,
   "review_views_completed": 1,
   "user_character_approval_pending": true,
-  "review_assets": {
-    "front": {
-      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
-      "status": "pending_user_review"
-    }
-  },
+  "review_assets": {},
   "rejected_auxiliary_views": [
     "linglong_profile.png",
     "linglong_side_walk.png",
     "linglong_full.png"
   ],
-  "next_action": "User review of V4 front draping sample; three other V3 views are rejected and must not be used.",
-  "review_phase": "single_front_draping_sample"
+  "next_action": "Await user review of the V5 slender/longer branch trial. Keep V4 as the accepted draping baseline. Only after selecting the front design, update the other three angles before opening images.",
+  "review_phase": "single_front_slender_branch_trial"
 }

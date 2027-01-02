@@ -2,12 +2,12 @@
   "project": "大晋篇加戏「玲珑之梦」",
   "version": "V1",
   "date": "2027-01-02",
-  "revision": 4,
-  "status": "pending_user_draping_sample_review",
+  "revision": 5,
+  "status": "pending_user_slender_branch_trial_review",
   "character_key": "djr2_linglong_face",
   "file": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-  "requested_edit": "飘带直接搭过头饰两侧，布尾自然垂落；不使用金属挂钩/银夹/夹环/窗帘杆。四张角色参考统一深灰蓝底。",
-  "user_correction": "用户指出V3仍然悬空，要求认真对照原图中头饰与飘带的实际搭接关系。",
+  "requested_edit": "只将托住飘带的两侧金属侧枝再削细、拉长；保持V4的连续连接与直接搭挂结构。",
+  "user_correction": "嗯，这次还行，就是这根金属可以再细长一点，试试。",
   "headgear_rule": "The original crown's continuous lateral branches must physically reach beneath the cloth folds. Cloth directly rests over each smooth tip and the same free ends descend naturally. No separate hooks, clips, rings or clamps, no unsupported cloth or disconnected side pieces.",
   "reference_source": {
     "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
@@ -52,22 +52,19 @@
   "views": {
     "front": {
       "key": "front",
-      "path": "/workspace/scratch/a48672a23b37/linglong/review_v4/front.png",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v5/front.png",
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-      "prompt": "LOCALIZED STRUCTURAL REPAIR OF IMAGE 1. The blue silk is currently STILL HANGING IN MID-AIR because its outer folds are NOT physically reached by the crown. Fix this exact defect; preserve the woman's face, lavender lips, purple hair, clothing, front view and background unchanged. LENGTHEN THE TWO LOWEST LATERAL SILVER POINTED RAYS OF HER EXISTING REAR CROWN into long, gently swept, tapering SIDE BRANCHES. Each branch must be ONE CONTINUOUS SOLID PIECE running from the existing SILVER CROWN RIM immediately behind her temple all the way outward UNDER THE SILK'S OUTER FOLD. SHOW THE UNBROKEN CROWN-TO-BRANCH CONNECTION AND THE LENGTH OF SILVER BRANCH BETWEEN HER HEAD AND THE CLOTH. The branch must ACTUALLY TOUCH AND LIFT the cloth at its outer turn, with its smooth pointed tip projecting a little OUTSIDE the turn so the supporting metal is visible. No gap between metal and cloth. The cloth is simply laid OVER that smooth crown-branch tip and folds downward under gravity as its existing long free tail, like a scarf draped over the tip of a head ornament. No clip, ring, hook, clamp, eyelet, fastener or tie. REMOVE THE TWO CURRENT DISCONNECTED SMALL BLUE TRIANGLES that are floating beside the head in image 1; replace them with the genuinely CONNECTED elongated silver crown branches just described. These are elegant flattened tapered extensions of the ORIGINAL RADIATING CROWN, not cylindrical curtain rods and not a crossbar across the head. Two separate side extensions rooted in the same existing crown rim, one on each side. Keep the shallow blue band across her eyes and the two descending silk tails; do not change the band into a curtain or add new decorative objects. Image 2 supplies the original crown's silver pointed-ray design. Image 3 supplies the loose cloth drape, but unlike its blurry crop the physical crown-to-cloth contact must be unmistakable in this close portrait. The primary visible change is a complete continuous crown branch reaching directly beneath EACH cloth fold, with both solid connections clearly readable.",
+      "prompt": "Make ONE SMALL LOCALIZED REFINEMENT to this exact portrait. Only adjust the TWO LONG CURVED SILVER SIDE BRANCHES that support the blue silk, one extending left and one right from the rear crown at temple height. Make these existing two silver branches more SLENDER AND ELONGATED: reduce their maximum thickness by about 40 percent and extend their outer tapered needle-like points about 12 percent farther outward, for a finer, more delicate elegant silhouette. Retain their original smooth shallow curvature, silver material and clearly continuous connection into the rear crown rim. Keep the CURRENT SILK SUPPORT AND DRAPE exactly: each branch still physically touches and carries the fabric at its existing outer fold; the blue silk simply rests over the smooth branch, then its same two free ends hang downward. The slightly longer metal tips may project a little farther beyond the existing cloth folds. Do not introduce any separation between crown, branch and fabric; no floating parts, hooks, rings, clips, clamps or new hardware. Do not change the other crown rays. Preserve the EXACT same woman's face shape, facial proportions, lavender lips and lip colour, pale skin, purple hair, forehead gem, earrings, blue/turquoise clothing, pose, original image framing and dark grey-blue background. Preserve the eye-band width and height, cloth folds and hanging tails; do not widen or reposition the blindfold. Only thin and lengthen the two silver supporting branches, keeping everything else visually unchanged.",
       "reference_inputs": [
-        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png",
-        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp",
-        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
+        "/workspace/scratch/a48672a23b37/linglong/review_v4/front.png"
       ],
-      "qc": "One front sample only. Two continuous silver lateral branches visibly extend from the existing crown rim to beneath each outer cloth fold; cloth rests over the smooth branch tips and descends as long free ends, no hooks or clips. Other three V3 views are rejected and not for use. User review still required.",
-      "bytes": 1935901,
-      "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380",
-      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
+      "qc": "Only the two silver support branches were made visibly slimmer and their tips extended outward. Crown-root continuity and direct fabric contact remain visible, no fittings added. Face, lavender lips, purple hair, clothing and silk draping visually retained. Trial pending user review; V4 construction accepted as baseline.",
+      "bytes": 1900809,
+      "sha256": "66563a46850daf399bd03000762a830f8f7622c3cf320f3c4bd9368f0918869d",
+      "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
       "width": 1672,
       "height": 941,
-      "status": "pending_user_review",
-      "commit": "e41a114b65d34cc3287bd54552fbf20d183d3a76"
+      "status": "pending_user_review"
     }
   },
   "required_review_views": 4,
@@ -82,7 +79,7 @@
   "global_character_board_status": "58-character board remains unchanged until approval; do not use V2 clamp design for scenes.",
   "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
   "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274",
-  "next_action": "Review ONE V4 front sample first. Do not regenerate other angles or openings until user confirms the draping construction.",
+  "next_action": "Await user review of the V5 slender/longer branch trial. Keep V4 as the accepted draping baseline. Only after selecting the front design, update the other three angles before opening images.",
   "rejected_revisions": [
     {
       "revision": 2,
@@ -153,17 +150,30 @@
       "commit": "a841987ef4b7da38431c35ab47769c6169fa2dcd"
     }
   },
-  "output": {
-    "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
-    "width": 1672,
-    "height": 941,
-    "format": "PNG",
-    "bytes": 1935901,
-    "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
-    "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380"
-  },
-  "output_file_verification": {
-    "front_remote_blob_and_size_matched": true
-  },
-  "review_views_completed": 1
+  "review_views_completed": 0,
+  "baseline_user_feedback": {
+    "revision": 4,
+    "construction_accepted": true,
+    "quote": "嗯,这次还行",
+    "further_request": "金属可以再细长一点，试试",
+    "baseline_front": {
+      "key": "front",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v4/front.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+      "prompt": "LOCALIZED STRUCTURAL REPAIR OF IMAGE 1. The blue silk is currently STILL HANGING IN MID-AIR because its outer folds are NOT physically reached by the crown. Fix this exact defect; preserve the woman's face, lavender lips, purple hair, clothing, front view and background unchanged. LENGTHEN THE TWO LOWEST LATERAL SILVER POINTED RAYS OF HER EXISTING REAR CROWN into long, gently swept, tapering SIDE BRANCHES. Each branch must be ONE CONTINUOUS SOLID PIECE running from the existing SILVER CROWN RIM immediately behind her temple all the way outward UNDER THE SILK'S OUTER FOLD. SHOW THE UNBROKEN CROWN-TO-BRANCH CONNECTION AND THE LENGTH OF SILVER BRANCH BETWEEN HER HEAD AND THE CLOTH. The branch must ACTUALLY TOUCH AND LIFT the cloth at its outer turn, with its smooth pointed tip projecting a little OUTSIDE the turn so the supporting metal is visible. No gap between metal and cloth. The cloth is simply laid OVER that smooth crown-branch tip and folds downward under gravity as its existing long free tail, like a scarf draped over the tip of a head ornament. No clip, ring, hook, clamp, eyelet, fastener or tie. REMOVE THE TWO CURRENT DISCONNECTED SMALL BLUE TRIANGLES that are floating beside the head in image 1; replace them with the genuinely CONNECTED elongated silver crown branches just described. These are elegant flattened tapered extensions of the ORIGINAL RADIATING CROWN, not cylindrical curtain rods and not a crossbar across the head. Two separate side extensions rooted in the same existing crown rim, one on each side. Keep the shallow blue band across her eyes and the two descending silk tails; do not change the band into a curtain or add new decorative objects. Image 2 supplies the original crown's silver pointed-ray design. Image 3 supplies the loose cloth drape, but unlike its blurry crop the physical crown-to-cloth contact must be unmistakable in this close portrait. The primary visible change is a complete continuous crown branch reaching directly beneath EACH cloth fold, with both solid connections clearly readable.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png",
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp",
+        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
+      ],
+      "qc": "One front sample only. Two continuous silver lateral branches visibly extend from the existing crown rim to beneath each outer cloth fold; cloth rests over the smooth branch tips and descends as long free ends, no hooks or clips. Other three V3 views are rejected and not for use. User review still required.",
+      "bytes": 1935901,
+      "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380",
+      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
+      "width": 1672,
+      "height": 941,
+      "status": "pending_user_review",
+      "commit": "e41a114b65d34cc3287bd54552fbf20d183d3a76"
+    }
+  }
 }
