@@ -178,10 +178,30 @@
       "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
       "width": 883,
       "height": 1782,
+      "status": "pending_user_review",
+      "commit": "fc0220b6e62cccc89e1365b77819dff473bddc2c"
+    },
+    "full": {
+      "key": "full",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/full.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
+      "prompt": "EDIT INPUT IMAGE 1, Linglong's original FULL-BODY screenshot with hands held together at her abdomen. Make this a clean isolated character reference on a uniform solid dark slate-grey-blue background matching inputs 3 and 4. Remove the temple/room, floor, dark foreground silhouette at upper left, and the unrelated large orange-clothed person's arm/body obscuring the lower right. Exactly one woman remains. Preserve the original woman, original face shape and lavender lip colour, purple hair, pale opaque skin, turquoise earrings and teardrop forehead jewel, silver ray crown, blue/turquoise outfit and colours, original hands-together pose and same gentle almost frontal three-quarter body angle. Keep the original front costume construction: pale-blue crossover collar with dark turquoise geometric edging, dark belt/sash at waist, lighter blue overlapping front draped robe/apron panels, darker blue long skirt and long wide blue sleeves with turquoise patterned borders. Do not replace this with a new fashion design or the walking pose. Only where the orange foreground person blocks the dress, conservatively complete the missing lower-right skirt and robe fabric using INPUT 2, the other view of this same outfit, for the blue fabrics, patterns and hem. Keep all of her full crown, both hands, sleeves and long gown hem within the frame, with clean small margins. Remove the screenshot's camera roll so the reference stands upright, preserving her original torso angle and pose. Restore low-resolution details gently in the source CGI style without changing the face. INPUTS 3 AND 4 ARE ONLY HEADGEAR-STRUCTURE GUIDES: lengthen the same crown's two lateral silver arms outward from their rear-crown rim roots; the two ACTUAL ENDS of the single pale-sky-blue eye silk must be securely held in small silver clips/eyelets at those metal arm tips. The band gently sags across her eyes between these two anchors. Show continuous silver arm-to-crown connections and cloth-to-clip contact; no floating ends and no long free blindfold tails behind her back. Keep the ray crown delicate and identical in style to the originals, not a different tiara. Do not copy the pose/framing of inputs 2, 3 or 4. No other people, orange objects, scenery, ground shadows, labels, logos, watermark, glow, transparent spirit effect, makeup change, restyling or face beautification.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png"
+      ],
+      "qc": "Original hands-together full-body pose, layered robe/apron and blue/turquoise costume preserved visually; obstructing orange foreground person and scenery removed, occluded lower skirt conservatively completed; both silver supports clip the eye-band tips; upright full-length clean backdrop.",
+      "bytes": 1777177,
+      "sha256": "c78dee3d86ad16f6846b923deaba7272133e481b2cdd48dc075d177dc3fb2ce6",
+      "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
+      "width": 1024,
+      "height": 1536,
       "status": "pending_user_review"
     }
   },
-  "corrected_views_completed": 3,
+  "corrected_views_completed": 4,
   "required_review_views": 4,
   "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe"
 }
