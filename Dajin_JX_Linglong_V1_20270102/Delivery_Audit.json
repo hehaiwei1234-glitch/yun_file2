@@ -1,0 +1,586 @@
+{
+  "project": "Dajin_JX_Linglong_V1_20270102",
+  "status": "passed",
+  "required": 34,
+  "remote_png": 34,
+  "unique_sha256": 34,
+  "source_unchanged": true,
+  "source_hashes": {
+    "readme": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
+    "list": "864c595854af7b2764e86e4a59c7f6852df2c274",
+    "script": "c776712306a3ff6e8f6b06cbc03d26597132e1fa"
+  },
+  "source_script_opening_keys": [
+    "djr2_jx_cave_flare.png",
+    "djr2_jx_cave_gather.png",
+    "djr2_jx_cave_han.png",
+    "djr2_jx_cave_han_look.png",
+    "djr2_jx_cave_han_think.png",
+    "djr2_jx_cave_han_wake.png",
+    "djr2_jx_cave_hi.png",
+    "djr2_jx_cave_ll_fade.png",
+    "djr2_jx_cave_ll_front.png",
+    "djr2_jx_cave_ll_side.png",
+    "djr2_jx_cave_ll_side2.png",
+    "djr2_jx_cave_ots.png",
+    "djr2_jx_cave_three.png",
+    "djr2_jx_cave_touch.png",
+    "djr2_jx_cave_two.png",
+    "djr2_jx_cave_wake_mid.png",
+    "djr2_jx_cave_yy_ask.png",
+    "djr2_jx_cave_yy_call.png",
+    "djr2_jx_cave_yy_lost.png",
+    "djr2_jx_cave_yy_reach.png",
+    "djr2_jx_cave_yy_tell.png",
+    "djr2_jx_dawn_hill.png",
+    "djr2_jx_dawn_ranges.png",
+    "djr2_jx_hall_cu.png",
+    "djr2_jx_hall_pool_wide.png",
+    "djr2_jx_hall_soul.png",
+    "djr2_jx_lj_aerial.png",
+    "djr2_jx_lj_back.png",
+    "djr2_jx_lj_hand.png",
+    "djr2_jx_lj_moon_cu.png",
+    "djr2_jx_lj_side_walk.png",
+    "djr2_jx_pool_han.png",
+    "djr2_jx_sea_dive.png"
+  ],
+  "source_picture_list_keys": [
+    "djr2_jx_cave_flare.png",
+    "djr2_jx_cave_gather.png",
+    "djr2_jx_cave_han.png",
+    "djr2_jx_cave_han_look.png",
+    "djr2_jx_cave_han_think.png",
+    "djr2_jx_cave_han_wake.png",
+    "djr2_jx_cave_hi.png",
+    "djr2_jx_cave_ll_fade.png",
+    "djr2_jx_cave_ll_front.png",
+    "djr2_jx_cave_ll_side.png",
+    "djr2_jx_cave_ll_side2.png",
+    "djr2_jx_cave_ots.png",
+    "djr2_jx_cave_three.png",
+    "djr2_jx_cave_touch.png",
+    "djr2_jx_cave_two.png",
+    "djr2_jx_cave_wake_mid.png",
+    "djr2_jx_cave_yy_ask.png",
+    "djr2_jx_cave_yy_call.png",
+    "djr2_jx_cave_yy_lost.png",
+    "djr2_jx_cave_yy_reach.png",
+    "djr2_jx_cave_yy_tell.png",
+    "djr2_jx_dawn_hill.png",
+    "djr2_jx_dawn_ranges.png",
+    "djr2_jx_hall_cu.png",
+    "djr2_jx_hall_pool_wide.png",
+    "djr2_jx_hall_soul.png",
+    "djr2_jx_lj_aerial.png",
+    "djr2_jx_lj_back.png",
+    "djr2_jx_lj_hand.png",
+    "djr2_jx_lj_moon_cu.png",
+    "djr2_jx_lj_side_walk.png",
+    "djr2_jx_pool_han.png",
+    "djr2_jx_sea_dive.png",
+    "djr2_linglong_face.png"
+  ],
+  "scene_counts": {
+    "spirit": 10,
+    "cave": 21,
+    "dawn": 2
+  },
+  "remote_files": [
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_flare.png",
+      "blob_sha": "f4e45e144426bfad8253f4cbf6e5bc1e2248b2cb",
+      "bytes": 2231975
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_gather.png",
+      "blob_sha": "2cc48993ce9afe588fa3d9aa830fae6e4283112b",
+      "bytes": 2167835
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_han.png",
+      "blob_sha": "215c50b1c02b84004f57443c478e58825274ec20",
+      "bytes": 2215080
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_han_look.png",
+      "blob_sha": "b9ad0ec0c30a810fe3f54a812affd40d97e18a2f",
+      "bytes": 2059989
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_han_think.png",
+      "blob_sha": "2dc3617f116b3afc6cb183ae23be6fc32896fdb0",
+      "bytes": 2205884
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_han_wake.png",
+      "blob_sha": "dda4a11ed2512ce0885af8f5762f1db098c1bfd6",
+      "bytes": 2040735
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_hi.png",
+      "blob_sha": "24d9bf08e6f2b37079d3520b4bd5da3ffdfda724",
+      "bytes": 2540207
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_ll_fade.png",
+      "blob_sha": "3e1d1e8306609a62464e920549f5699c36bdb575",
+      "bytes": 2126882
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_ll_front.png",
+      "blob_sha": "1ce963ad5fd28921c4b0770c361661345c0b2856",
+      "bytes": 2132024
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_ll_side.png",
+      "blob_sha": "5693fd71c82f723386145a5ebce5013e1da306f1",
+      "bytes": 2202052
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_ll_side2.png",
+      "blob_sha": "90b7335aa814b4fba1ae5bd2303255a6e888929c",
+      "bytes": 2106763
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_ots.png",
+      "blob_sha": "252b9376506e08c0e512338ca2d4e0df4bd1634a",
+      "bytes": 2314084
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_three.png",
+      "blob_sha": "94ba86de454774234bf1907eddef556acbee5b6c",
+      "bytes": 2388365
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_touch.png",
+      "blob_sha": "2230a1ad32ed3fdaec189e30c67e5807bcf173a9",
+      "bytes": 2186371
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_two.png",
+      "blob_sha": "7c3a94b5bf53e8704e6c77d9bf47327b1dd82463",
+      "bytes": 2273972
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_wake_mid.png",
+      "blob_sha": "7b3ef8f5b73bc89f137ff9755e599ab3f2e88220",
+      "bytes": 2063426
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_ask.png",
+      "blob_sha": "5ab38d9a920bf6777fe5c21e5524e1cff51d54ce",
+      "bytes": 2222654
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_call.png",
+      "blob_sha": "c5fc112f1f7fb3be150fc028eae6e33463b609f9",
+      "bytes": 2387972
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_lost.png",
+      "blob_sha": "0e0c5ead2c3cd28e40ae545726413fec304485cb",
+      "bytes": 2163787
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_reach.png",
+      "blob_sha": "204c6e33da0b8faeedb0034f219a367b77649cfe",
+      "bytes": 2394466
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_tell.png",
+      "blob_sha": "2e006d23ea2a9d29d0c7ecb0692d83e584f8eefc",
+      "bytes": 2262619
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_dawn_hill.png",
+      "blob_sha": "5febdf91d0591ae61eb51d7a1f1d9d9d0d3b8529",
+      "bytes": 2588247
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_dawn_ranges.png",
+      "blob_sha": "461ae786eb76387a847bdffc223029561adc28a4",
+      "bytes": 2191109
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_hall_cu.png",
+      "blob_sha": "ff75018c507d06ad569b678830f4396d982ef109",
+      "bytes": 2506605
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_hall_pool_wide.png",
+      "blob_sha": "4bed3aeef7780f52901d2286303b732bc68b2b87",
+      "bytes": 2747623
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_hall_soul.png",
+      "blob_sha": "8cd2b2f52c28cdfd4670825ed111b21a40561a89",
+      "bytes": 2669646
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_aerial.png",
+      "blob_sha": "018309079630854196c5bde3e7d833010ebd4d88",
+      "bytes": 2739058
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_back.png",
+      "blob_sha": "428787a6e3b9f57c5865a1f381012f21a6919adf",
+      "bytes": 2615116
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_hand.png",
+      "blob_sha": "e80969cf02dfc4dabfca903b71fbca350b1160e1",
+      "bytes": 2261249
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_moon_cu.png",
+      "blob_sha": "e93f50d5639c3a733679ed1a5c9d6034ee7f7a7a",
+      "bytes": 2487235
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_side_walk.png",
+      "blob_sha": "aa4dd93825b1e2ab8bcad68e533ddb8922055a50",
+      "bytes": 2562783
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_pool_han.png",
+      "blob_sha": "3f106ba00294037f0ce8406f883904bd26a919f0",
+      "bytes": 2035233
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_sea_dive.png",
+      "blob_sha": "67a8d8b5385eb32a73034d5e428455457d375a47",
+      "bytes": 2318731
+    },
+    {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+      "blob_sha": "a4990b3b65944c873da290dfeb45953529d8aed9",
+      "bytes": 1900809
+    }
+  ],
+  "remote_tree_sha": "18ab0403b9f69763c9634fcac06a3a39ceaa9984",
+  "source_checkpoint": "6284eff1891df74636580064093eb8d6c10f8166",
+  "output_progress_sha": "36c04029d909408089a3693fc0dc4713ed3352b8",
+  "approved_character_sha256": "66563a46850daf399bd03000762a830f8f7622c3cf320f3c4bd9368f0918869d",
+  "age_correction": {
+    "project": "Dajin_JX_Linglong_V1_20270102",
+    "reason": "User identified juvenile facial/body drift in cave high-angle two-shot; restore approved adult Linglong identity and audit adjacent shots.",
+    "status": "corrected",
+    "reviewed_completed_linglong_frames": [
+      "djr2_jx_lj_aerial.png",
+      "djr2_jx_lj_back.png",
+      "djr2_jx_lj_side_walk.png",
+      "djr2_jx_lj_moon_cu.png",
+      "djr2_jx_hall_pool_wide.png",
+      "djr2_jx_hall_cu.png",
+      "djr2_jx_hall_soul.png",
+      "djr2_jx_cave_ll_side.png",
+      "djr2_jx_cave_hi.png",
+      "djr2_jx_cave_flare.png"
+    ],
+    "replacements": [
+      {
+        "key": "djr2_jx_cave_ll_side.png",
+        "before_sha256": "3d885e6be3d15e2b710c207e05d01dc8039db57c7c4c1b0dc5dbe0867fbd8517",
+        "after_sha256": "da128d3e7877208b98baebe70131e8b268860d64362324ec2607f4d259e1a74b",
+        "commit": "300f37b5c9059fc374c16406189c69d7aaf0220b"
+      },
+      {
+        "key": "djr2_jx_cave_hi.png",
+        "before_sha256": "a624d38a25f673255e1751f2197f24b5a71e35a77778d7b1b0a5dd5f10a8a62a",
+        "after_sha256": "f840a5410ba6e95d3e26a702a073e7bbd3dc116ca35a75646633cd0386dc6c32",
+        "commit": "97529427ceb1625cc2a79d28a5941838be61a8a9"
+      },
+      {
+        "key": "djr2_jx_cave_flare.png",
+        "before_sha256": "05029720e070ced8632d96ef4f0d389e3b015123a8f6c3f8420ec027590b3637",
+        "after_sha256": "487629edd0b2ac77226d07311fb52d0567b6567ae18876f37cc976f0b39329b0",
+        "commit": "a85c160f931b9903eab223d19fa636b84d99e838"
+      }
+    ],
+    "future_reference_rule": "All future Linglong cave shots include her approved grown-adult frontal identity reference; output camera stays side/back/profile except the one scripted frontal image."
+  },
+  "checks": {
+    "all_source_names_present": true,
+    "no_extra_formal_png": true,
+    "no_duplicate_image_bytes": true,
+    "remote_blob_hash_and_size_match": true,
+    "exact_source_prompt_prefix_preserved": true,
+    "spirit_approved_style_ref_count": 10,
+    "cave_indoor_pure_ref_count": 21,
+    "dawn_outdoor_pure_ref_count": 2,
+    "no_spirit_input_in_human_world": true,
+    "local_png_bytes_dimensions_hashes_verified": 33,
+    "approved_portrait_unchanged": true,
+    "approved_environment_and_colour_reference_hashes_verified": true,
+    "all_referenced_local_images_exist": true,
+    "source_raw_json_and_list_unchanged": true
+  },
+  "h3_import_or_video_render_verified": false,
+  "local_frames": [
+    {
+      "key": "djr2_jx_cave_flare.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2231975,
+      "sha256": "487629edd0b2ac77226d07311fb52d0567b6567ae18876f37cc976f0b39329b0",
+      "blob_sha": "f4e45e144426bfad8253f4cbf6e5bc1e2248b2cb"
+    },
+    {
+      "key": "djr2_jx_cave_gather.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2167835,
+      "sha256": "273862a38b6135d5175a8821ebd215b88c83fadedfab2447dd7c931b488187db",
+      "blob_sha": "2cc48993ce9afe588fa3d9aa830fae6e4283112b"
+    },
+    {
+      "key": "djr2_jx_cave_han.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2215080,
+      "sha256": "a56a1e3134f4cfa1732d8bf695902a045a4b9dbb864b3709cc3cfed155112ef5",
+      "blob_sha": "215c50b1c02b84004f57443c478e58825274ec20"
+    },
+    {
+      "key": "djr2_jx_cave_han_look.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2059989,
+      "sha256": "8c9612779c5690ac6929073ed2410600f6825b831872d2bc53e52d67c5f79252",
+      "blob_sha": "b9ad0ec0c30a810fe3f54a812affd40d97e18a2f"
+    },
+    {
+      "key": "djr2_jx_cave_han_think.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2205884,
+      "sha256": "49092beeacc8105f51ae6a21411dab3509077e97644ea9ed8efa2aa2f9c72189",
+      "blob_sha": "2dc3617f116b3afc6cb183ae23be6fc32896fdb0"
+    },
+    {
+      "key": "djr2_jx_cave_han_wake.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2040735,
+      "sha256": "2cf0122d5a1a4e07100ad7814d26ccc922f6f308d83ac7070ddc8f5ebf015002",
+      "blob_sha": "dda4a11ed2512ce0885af8f5762f1db098c1bfd6"
+    },
+    {
+      "key": "djr2_jx_cave_hi.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2540207,
+      "sha256": "f840a5410ba6e95d3e26a702a073e7bbd3dc116ca35a75646633cd0386dc6c32",
+      "blob_sha": "24d9bf08e6f2b37079d3520b4bd5da3ffdfda724"
+    },
+    {
+      "key": "djr2_jx_cave_ll_fade.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2126882,
+      "sha256": "c07b32d6c8db322e51ba5b7b08d36e9659933f72aad4e296ada5a69f352a4351",
+      "blob_sha": "3e1d1e8306609a62464e920549f5699c36bdb575"
+    },
+    {
+      "key": "djr2_jx_cave_ll_front.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2132024,
+      "sha256": "d18df5e1517f9940566d609d83ac918e1a0cbda96d8da5aa8d8bcb4ad079830e",
+      "blob_sha": "1ce963ad5fd28921c4b0770c361661345c0b2856"
+    },
+    {
+      "key": "djr2_jx_cave_ll_side.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2202052,
+      "sha256": "da128d3e7877208b98baebe70131e8b268860d64362324ec2607f4d259e1a74b",
+      "blob_sha": "5693fd71c82f723386145a5ebce5013e1da306f1"
+    },
+    {
+      "key": "djr2_jx_cave_ll_side2.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2106763,
+      "sha256": "926c511e5fca32d69957af81cb831c2bda090eebed2eb802ccc53b0690082f6e",
+      "blob_sha": "90b7335aa814b4fba1ae5bd2303255a6e888929c"
+    },
+    {
+      "key": "djr2_jx_cave_ots.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2314084,
+      "sha256": "74cabb8942bb8c1e6d56b2c52b53edabd876bedced4d025e6a238a169bc7d27d",
+      "blob_sha": "252b9376506e08c0e512338ca2d4e0df4bd1634a"
+    },
+    {
+      "key": "djr2_jx_cave_three.png",
+      "width": 1671,
+      "height": 941,
+      "bytes": 2388365,
+      "sha256": "f5c9d8dc42ebef5dc9230dfe364a0243a7b29b1c8c4e13991478845884542480",
+      "blob_sha": "94ba86de454774234bf1907eddef556acbee5b6c"
+    },
+    {
+      "key": "djr2_jx_cave_touch.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2186371,
+      "sha256": "6e7a73526981cbe4014952c0141c89666140bf28e015d58acb3cf5202b3a1e2a",
+      "blob_sha": "2230a1ad32ed3fdaec189e30c67e5807bcf173a9"
+    },
+    {
+      "key": "djr2_jx_cave_two.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2273972,
+      "sha256": "2785b35a6cd6619e92179e852febf9aca0b5edb1d5ac56faf24929983b4228f1",
+      "blob_sha": "7c3a94b5bf53e8704e6c77d9bf47327b1dd82463"
+    },
+    {
+      "key": "djr2_jx_cave_wake_mid.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2063426,
+      "sha256": "871a8bf34408cda6f9644d5a5dda5ed8861e7d6000ee9d91afd9cd118bb42871",
+      "blob_sha": "7b3ef8f5b73bc89f137ff9755e599ab3f2e88220"
+    },
+    {
+      "key": "djr2_jx_cave_yy_ask.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2222654,
+      "sha256": "32bb4d1f002f7ff2a580835ac45ed035f9b018a05889ffdd31239f38eb85cbd8",
+      "blob_sha": "5ab38d9a920bf6777fe5c21e5524e1cff51d54ce"
+    },
+    {
+      "key": "djr2_jx_cave_yy_call.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2387972,
+      "sha256": "44e812d4e235410bc83732861423088708d76d129aee9e4995d47391362d443b",
+      "blob_sha": "c5fc112f1f7fb3be150fc028eae6e33463b609f9"
+    },
+    {
+      "key": "djr2_jx_cave_yy_lost.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2163787,
+      "sha256": "cdd676bb8977aba30d5a4d3b9e7839f53d8bb299800b8d8e6c663d6564c99589",
+      "blob_sha": "0e0c5ead2c3cd28e40ae545726413fec304485cb"
+    },
+    {
+      "key": "djr2_jx_cave_yy_reach.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2394466,
+      "sha256": "a75460adfe63e24f24636eb47a148da206116c81543de6677006c606dbde18f7",
+      "blob_sha": "204c6e33da0b8faeedb0034f219a367b77649cfe"
+    },
+    {
+      "key": "djr2_jx_cave_yy_tell.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2262619,
+      "sha256": "02c452e07c543aaccdce9a4d24cebbbcf81594206e4df77404d5c8c73768042e",
+      "blob_sha": "2e006d23ea2a9d29d0c7ecb0692d83e584f8eefc"
+    },
+    {
+      "key": "djr2_jx_dawn_hill.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2588247,
+      "sha256": "41989b3baf9ec4937979eebec7afb1a8d20ff3a4498d08d4a6f8625adc5d2c51",
+      "blob_sha": "5febdf91d0591ae61eb51d7a1f1d9d9d0d3b8529"
+    },
+    {
+      "key": "djr2_jx_dawn_ranges.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2191109,
+      "sha256": "53d780e321d7be204dc562eb02ecbc63f933804c34c2218c2f6245f0c58b670c",
+      "blob_sha": "461ae786eb76387a847bdffc223029561adc28a4"
+    },
+    {
+      "key": "djr2_jx_hall_cu.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2506605,
+      "sha256": "bf352da9497d6e1d3b4dbe420daeb9e34476498ecf759c96b65d4197cf79d778",
+      "blob_sha": "ff75018c507d06ad569b678830f4396d982ef109"
+    },
+    {
+      "key": "djr2_jx_hall_pool_wide.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2747623,
+      "sha256": "18e96a67025cc875c3132ff8e9ff35fb35ee5ccb092f08dd4ca6e3d74e2f921b",
+      "blob_sha": "4bed3aeef7780f52901d2286303b732bc68b2b87"
+    },
+    {
+      "key": "djr2_jx_hall_soul.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2669646,
+      "sha256": "9d440c21cc0316f54b9fd1e86df0f53187088b3eb301d5a66280f1f833d1165e",
+      "blob_sha": "8cd2b2f52c28cdfd4670825ed111b21a40561a89"
+    },
+    {
+      "key": "djr2_jx_lj_aerial.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2739058,
+      "sha256": "8351a1c5f31942fc4b8a1f1128fbb8a5749443eb8353bde05bc3fde0855f4859",
+      "blob_sha": "018309079630854196c5bde3e7d833010ebd4d88"
+    },
+    {
+      "key": "djr2_jx_lj_back.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2615116,
+      "sha256": "5f98fff888ead0962484e02f8c0e7d82ddce979dd227e8a2f4191a7d3b64d27e",
+      "blob_sha": "428787a6e3b9f57c5865a1f381012f21a6919adf"
+    },
+    {
+      "key": "djr2_jx_lj_hand.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2261249,
+      "sha256": "7c61abc12820c8b6e2738bfe471a11b0a5f1c75b32ab1887969e21b48d1c6331",
+      "blob_sha": "e80969cf02dfc4dabfca903b71fbca350b1160e1"
+    },
+    {
+      "key": "djr2_jx_lj_moon_cu.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2487235,
+      "sha256": "e4c33b614b97def5bd3c6d8044c3100c46dd3d6246dc28bc14b4b1549ae66faa",
+      "blob_sha": "e93f50d5639c3a733679ed1a5c9d6034ee7f7a7a"
+    },
+    {
+      "key": "djr2_jx_lj_side_walk.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2562783,
+      "sha256": "24f54cb57d8022c7edfe0e2e2176128af2e91d8a714421b7b89ed60ef348a744",
+      "blob_sha": "aa4dd93825b1e2ab8bcad68e533ddb8922055a50"
+    },
+    {
+      "key": "djr2_jx_pool_han.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2035233,
+      "sha256": "b987da3423fcfcb209eef00a7ac2cf3cfcbb83162a1230450847c064b010ab19",
+      "blob_sha": "3f106ba00294037f0ce8406f883904bd26a919f0"
+    },
+    {
+      "key": "djr2_jx_sea_dive.png",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2318731,
+      "sha256": "5907926524999943775ada255f5641a12a5250efa50203eea097831a1d70b67c",
+      "blob_sha": "67a8d8b5385eb32a73034d5e428455457d375a47"
+    }
+  ]
+}

@@ -1,8 +1,9 @@
 {
   "project": "Dajin_JX_Linglong_V1_20270102",
   "date": "2027-01-02",
-  "status": "user_approved_in_production",
+  "status": "completed",
   "user_approved": true,
+  "approval_scope": "Environment/style and Linglong V5 portrait approved by user. Opening frames checked by assistant; no claim of individual user approval.",
   "quote": "可以可以可以，请按照这个质量完成稿子里面的图片。灵界色调保持当前图，人界按之前约定室内/室外色调。",
   "approved_environment": {
     "path": "Dajin_JX_Linglong_V1_20270102/Approved_Environment/linglong_moonroot_style.png",
@@ -16,6 +17,15 @@
     "cave": "All 21 use indoor-pure.png; no Spirit Realm image.",
     "dawn": "Both 2 use outdoor-pure.png; no Spirit Realm image."
   },
-  "character_design": "Approved Linglong V5 unchanged; Han Li and Silver Moon use their own current portraits.",
-  "source_files_unchanged": true
+  "character_design": "Approved adult Linglong V5 unchanged; mature facial/body identity restored in three cave shots after user correction. Han Li and Silver Moon use their own current portraits.",
+  "source_files_unchanged": true,
+  "formal_png_completed": 34,
+  "opening_frames_completed": 33,
+  "opening_counts": {
+    "spirit": 10,
+    "cave": 21,
+    "dawn": 2
+  },
+  "missing_keys": [],
+  "h3_import_or_video_render_verified": false
 }
