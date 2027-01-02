@@ -1,0 +1,125 @@
+{
+  "project": "大晋篇加戏「玲珑之梦」",
+  "version": "V1",
+  "date": "2027-01-02",
+  "status": "pending_user_character_review",
+  "character_key": "djr2_linglong_face",
+  "file": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+  "reference_source": {
+    "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
+    "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_4_正面.webp",
+    "blob_sha": "198ce356ec101ab20b1d6c3bbc904dc3348c80aa"
+  },
+  "requested_edit": "Replace background only with clean solid deep grey-blue; preserve the supplied person, costume, colour and framing.",
+  "method": "Image generation tool in background-only edit mode, with original front image as the only tool image input.",
+  "verification_scope": "PNG format and byte SHA verified; visual comparison of identity, purple hair, lavender lips, blindfold, crown and clothing. Does not claim byte-identical foreground pixels.",
+  "actual_reference_inputs": [
+    "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp"
+  ],
+  "other_references_viewed": [
+    {
+      "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
+      "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_1_全身.png",
+      "blob_sha": "6c8c301ae5fffa2c1bc0bf27922c87c986956cb5"
+    },
+    {
+      "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
+      "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_2_侧身走.png",
+      "blob_sha": "324ef7f985c025a8033f6738ac4d8e4bf22b2cc3"
+    },
+    {
+      "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
+      "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_3_侧脸特写.webp",
+      "blob_sha": "879c03db00aa59a4f7a29965f15c86c8bddac681"
+    },
+    {
+      "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
+      "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_4_正面.webp",
+      "blob_sha": "198ce356ec101ab20b1d6c3bbc904dc3348c80aa"
+    }
+  ],
+  "output": {
+    "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+    "width": 1668,
+    "height": 943,
+    "format": "PNG",
+    "bytes": 1587477,
+    "blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe",
+    "sha256": "4db8a0f1d10091f06560c64c78afa1db22de3bb55ec643f75530caa27d93887b",
+    "background_samples": [
+      [
+        [
+          20,
+          20
+        ],
+        [
+          26,
+          37,
+          52
+        ]
+      ],
+      [
+        [
+          20,
+          471
+        ],
+        [
+          25,
+          38,
+          51
+        ]
+      ],
+      [
+        [
+          20,
+          923
+        ],
+        [
+          25,
+          37,
+          51
+        ]
+      ],
+      [
+        [
+          1648,
+          20
+        ],
+        [
+          26,
+          37,
+          52
+        ]
+      ],
+      [
+        [
+          1648,
+          471
+        ],
+        [
+          27,
+          39,
+          52
+        ]
+      ],
+      [
+        [
+          1648,
+          923
+        ],
+        [
+          27,
+          38,
+          53
+        ]
+      ]
+    ]
+  },
+  "required_total_png": 34,
+  "opening_frames_required": 33,
+  "opening_frames_generated": 0,
+  "user_approved": false,
+  "global_character_board_status": "Existing 58-character board remains unchanged until user review; no opening frame uses this pending portrait.",
+  "source_readme_sha": "98598f3c558080e2b062d349db9f6ce1d271f9bd",
+  "source_picture_list_sha": "864c595854af7b2764e86e4a59c7f6852df2c274"
+}
