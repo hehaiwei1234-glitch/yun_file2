@@ -99,11 +99,31 @@
       "blob_sha": "560c33a66b1cdfc334b4a5b2ab59a5320d4aad5c",
       "width": 882,
       "height": 1784,
+      "status": "pending_user_review",
+      "commit": "dd754886b76a18bf85b89c18deb5661a02fc57a5"
+    },
+    "full": {
+      "key": "full",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v3/full.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
+      "prompt": "Edit INPUT 1, Linglong's ORIGINAL FULL-BODY screenshot, a woman with her hands held together at her abdomen. Remove the room/floor, the dark foreground silhouette upper-left and the unrelated large orange-clothed person's arm/body covering the lower-right. Place this SAME single woman on a clean plain solid deep slate-grey-blue background matching input 3. Preserve the original figure proportions, original almost frontal three-quarter pose with hands together, face shape, pale skin, lavender lips, purple long hair, blue forehead teardrop jewel, turquoise earrings, silver radial crown and the original blue/turquoise wardrobe. Preserve costume structure from image 1: pale-blue crossed collar edged in dark turquoise geometric pattern, dark sash at waist, blue overlapping apron/robe panels in front, long wide sleeves edged with turquoise geometric trim, darker blue patterned floor-length skirt. Conservatively complete ONLY the obscured lower-right robe/skirt by using image 2 of the same outfit; do not import its walking pose or redesign the gown. Remove camera roll so her upright reference is usable, retain original body angle and hands-together pose. Keep crown tips, hands, sleeves, entire gown hem inside the frame with a little margin. Restore source low-resolution details gently in the source CGI style, preserving the source person and colours. THE EYE-SILK HANGING METHOD MUST FOLLOW THE USER'S ORIGINAL IMAGE 4 AND FRONT STUDY 3: ONE CONTINUOUS pale-sky-blue strip gently spans across her eyes; at each outer side the fabric simply lies over and folds around the smooth tapered lateral point of the existing head ornament; after passing over that point, the same free end continues DOWN in a relaxed long tail beside/behind the shoulder toward the waist. Two long hanging blue ends, light soft natural folds, visible against the dark background. Only subtly extend the original head ornament's tapered side tips under those cloth folds; maintain the original silver ray crown and dark-blue side tips. Cloth-to-ornament direct contact, fabric mostly conceals the support. No separate metal fittings: no hooks, rings, eyelets, clamps, clips, buckles, tie knots, exposed horizontal crossbars or curtain rails. Avoid a deep swag; match the original shallow graceful eye-band. Do not change her face or lavender lip colour, no extra person, no orange object, no scene, no spirit transparency, halo, text or watermark.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-97acd0f7-c064-4582-b8fb-e903bf8f6941.png",
+        "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
+      ],
+      "qc": "Source hands-together full-body pose, layered robe and blue/turquoise colours visually preserved; original foreground obstruction removed; eye strip directly folds over original tapered side ornament tips, both free fabric ends descend behind shoulders, without fittings, clips or hooks.",
+      "bytes": 1714414,
+      "sha256": "3c0fd0358e9830787dbd6fead942d1f46be0feece4b882ef22c19f9e56e25867",
+      "blob_sha": "1c02d80cb39171afaaf20be6678a015024976cf6",
+      "width": 958,
+      "height": 1642,
       "status": "pending_user_review"
     }
   },
   "required_review_views": 4,
-  "corrected_views_completed": 3,
+  "corrected_views_completed": 4,
   "required_total_png": 34,
   "formal_role_png_count": 1,
   "auxiliary_review_png_count": 3,
