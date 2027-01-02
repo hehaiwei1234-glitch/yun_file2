@@ -140,10 +140,28 @@
       "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
       "width": 1668,
       "height": 943,
+      "status": "pending_user_review",
+      "commit": "78878059459fed69287508dbd733205658b2cd93"
+    },
+    "profile": {
+      "key": "profile",
+      "path": "/workspace/scratch/a48672a23b37/linglong/review_v2/profile.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
+      "prompt": "Edit INPUT IMAGE 1, the original close-up of Linglong turned down toward the LEFT. Preserve THIS exact original woman's face shape, pale skin, subtle lavender lips, nose and jaw, purple hair, hair strands, blue teardrop forehead jewel, turquoise earrings, blue robe with dark turquoise geometric trim, original down-left three-quarter profile pose and original CGI texture. Carefully remove the entire scene background and the yellow/white watermark at lower right, replacing scenery with a clean uniform solid dark slate-grey-blue background matching input 2. Keep her opaque with the source colours, no violet spirit glow. INPUT IMAGE 2 is ONLY the approved-for-review MECHANICAL HEADGEAR STRUCTURE guide: a radial silver crown rooted behind her head has two longer thin rigid lateral silver arms; the pale sky-blue eye silk ends are securely clipped to the tips of these metal arms. Incorporate that same headgear attachment correction into input 1 as seen in its original down-left camera angle. The outermost ends of the one wide silk blindfold must visibly end inside small silver clips/eyelets at the arm ends, and the arms must be continuously joined to the rear crown. The silk hangs with natural slight sag between its two anchors and covers her eyes. No unsupported floating cloth ends. Do not add another ribbon. Use correct perspective: the far support may naturally be occluded by her head; the near support and actual silk-to-metal contact should be clear. Allow a small clean margin around the original portrait so the nearby extended support and silk tip are not cut off, but do not rotate her face or copy the frontal pose from input 2. The source face/lavender lip colour/hair/wardrobe and down-left pose take precedence over input 2. No stylization, facial redesign, beautification, new makeup, scene, caption, watermark or diagram.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_3_侧脸特写.webp",
+        "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png"
+      ],
+      "qc": "Down-left three-quarter pose retained; lavender lips, purple hair and costume visually match source; both silk tips visibly held by extended silver arms; background and lower-right watermark removed.",
+      "bytes": 2056555,
+      "sha256": "5f75ea4036bdb3f15074b4949b31a5fe9f0d87ff28da8d0706a83053ff93411e",
+      "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
+      "width": 1364,
+      "height": 1153,
       "status": "pending_user_review"
     }
   },
-  "corrected_views_completed": 1,
+  "corrected_views_completed": 2,
   "required_review_views": 4,
   "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe"
 }
