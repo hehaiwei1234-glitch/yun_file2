@@ -177,11 +177,11 @@
     },
     "djr2_jx_cave_hi.png": {
       "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_hi.png",
-      "bytes": 2361283,
+      "bytes": 2540207,
       "width": 1672,
       "height": 941,
-      "sha256": "a624d38a25f673255e1751f2197f24b5a71e35a77778d7b1b0a5dd5f10a8a62a",
-      "blob_sha": "72df02d30f6ac3d99b73fd6d5a9e23f39669f9b9",
+      "sha256": "f840a5410ba6e95d3e26a702a073e7bbd3dc116ca35a75646633cd0386dc6c32",
+      "blob_sha": "24d9bf08e6f2b37079d3520b4bd5da3ffdfda724",
       "status": "completed_assistant_visual_check",
       "scene": "cave"
     },
