@@ -2,12 +2,11 @@
   "project": "Dajin_JX_Linglong_V1_20270102",
   "status": "in_progress",
   "required_png_count": 34,
-  "uploaded_png_count": 24,
-  "valid_formal_png_count": 24,
+  "uploaded_png_count": 25,
+  "valid_formal_png_count": 25,
   "approved_character_count": 1,
-  "opening_frames_completed": 23,
+  "opening_frames_completed": 24,
   "remaining_keys": [
-    "djr2_jx_cave_yy_reach.png",
     "djr2_jx_dawn_hill.png",
     "djr2_jx_cave_han_wake.png",
     "djr2_jx_cave_wake_mid.png",
@@ -255,6 +254,16 @@
       "height": 941,
       "sha256": "c07b32d6c8db322e51ba5b7b08d36e9659933f72aad4e296ada5a69f352a4351",
       "blob_sha": "3e1d1e8306609a62464e920549f5699c36bdb575",
+      "status": "completed_assistant_visual_check",
+      "scene": "cave"
+    },
+    "djr2_jx_cave_yy_reach.png": {
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_cave_yy_reach.png",
+      "bytes": 2394466,
+      "width": 1672,
+      "height": 941,
+      "sha256": "a75460adfe63e24f24636eb47a148da206116c81543de6677006c606dbde18f7",
+      "blob_sha": "204c6e33da0b8faeedb0034f219a367b77649cfe",
       "status": "completed_assistant_visual_check",
       "scene": "cave"
     }
