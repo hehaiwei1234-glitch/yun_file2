@@ -2,12 +2,11 @@
   "project": "Dajin_JX_Linglong_V1_20270102",
   "status": "in_progress",
   "required_png_count": 34,
-  "uploaded_png_count": 4,
-  "valid_formal_png_count": 4,
+  "uploaded_png_count": 5,
+  "valid_formal_png_count": 5,
   "approved_character_count": 1,
-  "opening_frames_completed": 3,
+  "opening_frames_completed": 4,
   "remaining_keys": [
-    "djr2_jx_lj_hand.png",
     "djr2_jx_lj_moon_cu.png",
     "djr2_jx_hall_pool_wide.png",
     "djr2_jx_pool_han.png",
@@ -75,6 +74,16 @@
       "height": 941,
       "sha256": "24f54cb57d8022c7edfe0e2e2176128af2e91d8a714421b7b89ed60ef348a744",
       "blob_sha": "aa4dd93825b1e2ab8bcad68e533ddb8922055a50",
+      "status": "completed_assistant_visual_check",
+      "scene": "spirit"
+    },
+    "djr2_jx_lj_hand.png": {
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_jx_lj_hand.png",
+      "bytes": 2261249,
+      "width": 1672,
+      "height": 941,
+      "sha256": "7c61abc12820c8b6e2738bfe471a11b0a5f1c75b32ab1887969e21b48d1c6331",
+      "blob_sha": "e80969cf02dfc4dabfca903b71fbca350b1160e1",
       "status": "completed_assistant_visual_check",
       "scene": "spirit"
     }
