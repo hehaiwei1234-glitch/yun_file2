@@ -1,0 +1,21 @@
+{
+  "project": "Dajin_JX_Linglong_V1_20270102",
+  "date": "2027-01-02",
+  "status": "user_approved_in_production",
+  "user_approved": true,
+  "quote": "可以可以可以，请按照这个质量完成稿子里面的图片。灵界色调保持当前图，人界按之前约定室内/室外色调。",
+  "approved_environment": {
+    "path": "Dajin_JX_Linglong_V1_20270102/Approved_Environment/linglong_moonroot_style.png",
+    "source_review_path": "Dajin_JX_Linglong_V1_20270102/Environment_Review/linglong_moonroot_palace_free_design_v1.png",
+    "sha256": "dcbd59d528755b00af2e0754ea9900391aea72b558471626ac5538dd54a38700",
+    "blob_sha": "5e665aafa92fa6bb623e30efde98035d4eb58ffc",
+    "user_approved": true
+  },
+  "colour_policy": {
+    "spirit": "All 10 use the approved moonroot palace image as environment/colour input.",
+    "cave": "All 21 use indoor-pure.png; no Spirit Realm image.",
+    "dawn": "Both 2 use outdoor-pure.png; no Spirit Realm image."
+  },
+  "character_design": "Approved Linglong V5 unchanged; Han Li and Silver Moon use their own current portraits.",
+  "source_files_unchanged": true
+}
