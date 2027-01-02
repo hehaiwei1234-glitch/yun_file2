@@ -10,12 +10,9 @@
     "path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_4_正面.webp",
     "blob_sha": "198ce356ec101ab20b1d6c3bbc904dc3348c80aa"
   },
-  "requested_edit": "Replace background only with clean solid deep grey-blue; preserve the supplied person, costume, colour and framing.",
-  "method": "Image generation tool in background-only edit mode, with original front image as the only tool image input.",
-  "verification_scope": "PNG format and byte SHA verified; visual comparison of identity, purple hair, lavender lips, blindfold, crown and clothing. Does not claim byte-identical foreground pixels.",
-  "actual_reference_inputs": [
-    "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_4_正面.webp"
-  ],
+  "requested_edit": "Four reference views on clean dark grey-blue; user additionally authorized extending the rear silver headgear to support both eye-silk ends with visible clips.",
+  "method": "Targeted image-tool editing; original view is the identity/pose/costume source. Revised front and profile are mechanical headgear guides. The full view's obscured lower robe is conservatively completed using original side view 2.",
+  "verification_scope": "Visual comparison with each supplied original; face, purple hair, lavender lips and blue/turquoise clothing retained as closely as the image editing tool permits. Does not claim byte-identical foreground pixels.",
   "other_references_viewed": [
     {
       "repo": "hehaiwei1234-glitch/GPT-H3-Workspace",
@@ -43,77 +40,9 @@
     "width": 1668,
     "height": 943,
     "format": "PNG",
-    "bytes": 1587477,
-    "blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe",
-    "sha256": "4db8a0f1d10091f06560c64c78afa1db22de3bb55ec643f75530caa27d93887b",
-    "background_samples": [
-      [
-        [
-          20,
-          20
-        ],
-        [
-          26,
-          37,
-          52
-        ]
-      ],
-      [
-        [
-          20,
-          471
-        ],
-        [
-          25,
-          38,
-          51
-        ]
-      ],
-      [
-        [
-          20,
-          923
-        ],
-        [
-          25,
-          37,
-          51
-        ]
-      ],
-      [
-        [
-          1648,
-          20
-        ],
-        [
-          26,
-          37,
-          52
-        ]
-      ],
-      [
-        [
-          1648,
-          471
-        ],
-        [
-          27,
-          39,
-          52
-        ]
-      ],
-      [
-        [
-          1648,
-          923
-        ],
-        [
-          27,
-          38,
-          53
-        ]
-      ]
-    ]
+    "bytes": 1749387,
+    "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
+    "sha256": "b23796a2e963c8c5847ba57264826cb5bf6a4904d897c7e2f46fd25c783f1773"
   },
   "required_total_png": 34,
   "opening_frames_required": 33,
@@ -198,10 +127,69 @@
       "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
       "width": 1024,
       "height": 1536,
-      "status": "pending_user_review"
+      "status": "pending_user_review",
+      "commit": "8b32d36645f95b3019bbec4987e19a6979e5eaf7"
     }
   },
   "corrected_views_completed": 4,
   "required_review_views": 4,
-  "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe"
+  "previous_front_blob_sha": "f1f1edf255e1740c79d0f2a621bc576ade2b62fe",
+  "actual_reference_inputs_by_view": {
+    "front": [
+      "/workspace/scratch/a48672a23b37/linglong/review/djr2_linglong_face.png"
+    ],
+    "profile": [
+      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_3_侧脸特写.webp",
+      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png"
+    ],
+    "side_walk": [
+      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+      "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png",
+      "/workspace/scratch/a48672a23b37/generated_images/exec-e4b5aee8-2c67-44b3-b28e-7e7e7272dd99.png"
+    ],
+    "full": [
+      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
+      "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+      "/workspace/scratch/a48672a23b37/linglong/review_v2/front.png",
+      "/workspace/scratch/a48672a23b37/generated_images/exec-db2c06e9-e3cb-4fbb-828a-cb41caf67f79.png"
+    ]
+  },
+  "auxiliary_review_png_count": 3,
+  "formal_role_png_count": 1,
+  "review_views_completed": 4,
+  "output_file_verification": {
+    "method": "Remote current directory file SHA and byte size compared to locally computed Git blob SHA and bytes.",
+    "files": [
+      {
+        "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+        "blob_sha": "7f1f15f73eec3469dfd03f52b27ec2efe49beee0",
+        "bytes": 1749387
+      },
+      {
+        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
+        "blob_sha": "94fff442f2adce7c4209e834d68385259af446a5",
+        "bytes": 1777177
+      },
+      {
+        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_profile.png",
+        "blob_sha": "9609b8b84f78ac54d6bf7781e92ad05eef655303",
+        "bytes": 2056555
+      },
+      {
+        "path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_side_walk.png",
+        "blob_sha": "5643ccb1bf4823f5af131dccf21b52b202e0194e",
+        "bytes": 1978572
+      }
+    ],
+    "matched": true
+  },
+  "identity_verification_scope": "Visual comparison with each supplied original; face, purple hair, lavender lips and blue/turquoise clothing retained as closely as the image editing tool permits. Does not claim byte-identical foreground pixels.",
+  "additional_source_cleanup": {
+    "profile": "Remove original lower-right watermark.",
+    "full": "Remove unrelated orange foreground person; conservatively complete only occluded lower robe from source view 2; remove screenshot roll.",
+    "side_walk": "Remove scenery and extra loose blindfold tails; keep side-facing pose."
+  },
+  "review_decision": null,
+  "next_action": "Await user review of all four revised views; do not start 33 opening frames before approval."
 }
