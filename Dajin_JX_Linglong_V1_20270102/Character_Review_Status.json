@@ -101,11 +101,31 @@
       "blob_sha": "2bde3b4c15b12d126faf970a6fe2d5557d87ba53",
       "width": 882,
       "height": 1784,
+      "status": "derived_from_user_approved_design",
+      "commit": "2165964b98d40872e2837055e53c6d1caf1cf954"
+    },
+    "full": {
+      "key": "full",
+      "path": "/workspace/scratch/a48672a23b37/linglong/final_refs/full.png",
+      "remote_path": "Dajin_JX_Linglong_V1_20270102/Character_Review/linglong_full.png",
+      "prompt": "Edit image 1, the ORIGINAL full-body view of Linglong with both hands together at her abdomen. Preserve the same almost-front three-quarter torso pose, hands, figure, source face and lavender lips, purple hair, turquoise earrings and forehead gem, original blue/turquoise clothes: pale-blue crossed collar with turquoise geometric edging, dark sash, overlapping light-blue apron/robe panels, long wide bordered sleeves and darker patterned blue floor-length skirt. Remove temple/floor, upper-left dark silhouette and unrelated orange-clothed foreground person's arm/body obscuring the lower right. Conservatively complete only the occluded lower robe/hem using original image 2 of the same outfit. Remove screenshot camera roll, keep the woman upright in her same pose, entire crown/hand/sleeves/gown inside frame with small margins. Single opaque character, clean solid dark slate-grey-blue background, original CGI style and source colours. Incorporate USER-APPROVED V5 crown-and-silk design from image 3, with oblique construction also shown in image 4: two SLENDER ELONGATED smoothly curved silver lateral crown branches must be visibly CONTINUOUS from the rear crown rim to directly beneath the outer folds of the pale-sky-blue eye band. The same silk simply rests over each smooth tapered branch tip, folds over it, then its two free ends hang down beside/behind her shoulders toward her waist. Clearly joined branch roots and physical metal-to-cloth contact, no unsupported floating pieces. Fine tapered metal, no hook/ring/clip/clamp/buckle/tie or curtain fittings. Keep the original silver radial crown and exact original costume construction; do not copy another input's pose or design a new face. No extra people or orange objects, text, watermark, scenery, glow or spirit transparency.",
+      "reference_inputs": [
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_1_全身.png",
+        "/workspace/scratch/a48672a23b37/linglong/refs/玲珑_2_侧身走.png",
+        "/workspace/scratch/a48672a23b37/linglong/review_v5/front.png",
+        "/workspace/scratch/a48672a23b37/generated_images/exec-8e5c553f-d671-4250-a6ea-2da97a0bce23.png"
+      ],
+      "qc": "Full body with hands together, original layered blue/turquoise costume; slim crown branches physically support directly draped silk and downward tails; source occluder removed and hidden robe reconstructed conservatively. Applies user-approved V5 design.",
+      "bytes": 1821252,
+      "sha256": "561376b0d3909a23270b138889c9b4b9707b6b14752beb57bde6fb95bf56617c",
+      "blob_sha": "ff88f71eb8bd680cb09e00d23eb439694d5f6c56",
+      "width": 1024,
+      "height": 1536,
       "status": "derived_from_user_approved_design"
     }
   },
   "required_review_views": 4,
-  "corrected_views_completed": 3,
+  "corrected_views_completed": 4,
   "required_total_png": 34,
   "formal_role_png_count": 1,
   "auxiliary_review_png_count": 3,
