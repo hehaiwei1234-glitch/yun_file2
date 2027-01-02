@@ -56,11 +56,18 @@
   "auxiliary_review_png_count": 3,
   "review_views_completed": 1,
   "user_character_approval_pending": true,
-  "review_assets": {},
+  "review_assets": {
+    "front": {
+      "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+      "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
+      "status": "pending_user_review"
+    }
+  },
   "rejected_auxiliary_views": [
     "linglong_profile.png",
     "linglong_side_walk.png",
     "linglong_full.png"
   ],
-  "next_action": "User review of V4 front draping sample; three other V3 views are rejected and must not be used."
+  "next_action": "User review of V4 front draping sample; three other V3 views are rejected and must not be used.",
+  "review_phase": "single_front_draping_sample"
 }

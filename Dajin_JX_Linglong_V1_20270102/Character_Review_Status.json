@@ -39,7 +39,11 @@
   "user_draping_reference": {
     "library_file_id": "libfile_64a29b28fa44819195ae5af4d1ef9a24",
     "file_name": "image(20270102-045717).webp",
-    "source_image_path": "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp"
+    "source_image_path": "/workspace/scratch/a48672a23b37/library-read-9bxmblnx/image(20270102-045717).webp",
+    "repository": "hehaiwei1234-glitch/GPT-H3-Workspace",
+    "repository_path": "交付成果/大晋篇/加戏_玲珑之梦_V1_Claude稿_待GPT画图_20270102/参考图/玲珑_飘带挂法_用户指定_20270102.webp",
+    "blob_sha": "d6418ca1b27d42a10aff9535e2ba32a40ed64ad6",
+    "sha256": "79f98b1212a8c8b709ee949bca7a6a3f3c91317158c3ec73126e69fae4779f9e"
   },
   "supersedes_revision": 2,
   "previous_revision_user_feedback": "User rejected the curtain-like metal hooks/clips and required the original loose drape with hanging tails.",
@@ -62,7 +66,8 @@
       "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
       "width": 1672,
       "height": 941,
-      "status": "pending_user_review"
+      "status": "pending_user_review",
+      "commit": "e41a114b65d34cc3287bd54552fbf20d183d3a76"
     }
   },
   "required_review_views": 4,
@@ -147,5 +152,18 @@
       "status": "rejected_needs_revision_do_not_use",
       "commit": "a841987ef4b7da38431c35ab47769c6169fa2dcd"
     }
-  }
+  },
+  "output": {
+    "path": "Dajin_JX_Linglong_V1_20270102/H3_import/djr2_linglong_face.png",
+    "width": 1672,
+    "height": 941,
+    "format": "PNG",
+    "bytes": 1935901,
+    "blob_sha": "80a30eca222ac0ffe945ae1620c8c904d8434970",
+    "sha256": "57279fad4106c5f5f044e77e1f24cf05fbeb7501b481bcda24aeb382f2a38380"
+  },
+  "output_file_verification": {
+    "front_remote_blob_and_size_matched": true
+  },
+  "review_views_completed": 1
 }
